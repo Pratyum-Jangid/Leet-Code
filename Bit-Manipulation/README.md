@@ -17,3 +17,4 @@ Filed under their main topic, but they use this one too.
 | # | Problem | Filed under | Difficulty | Status |
 | --- | --- | --- | --- | --- |
 | 2438 | [Range Product Queries of Powers](../Array/2438-range-product-queries-of-powers/README.md) | Array | Medium | Solved |
+| 3370 | [Smallest Number With All Set Bits](../Math/3370-smallest-number-with-all-set-bits/README.md) | Math | Easy | Solved |

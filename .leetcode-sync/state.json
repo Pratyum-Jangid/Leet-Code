@@ -586,6 +586,281 @@
       "submissions": [
         {"id":1749312381,"status":"Accepted","lang":"c","timestamp":1756229100,"runtime":"3 ms","memory":"9.5 MB"}
       ]
+    },
+    "reverse-vowels-of-a-string": {
+      "id": "345",
+      "title": "Reverse Vowels of a String",
+      "slug": "reverse-vowels-of-a-string",
+      "difficulty": "Easy",
+      "tags": ["Two Pointers","String"],
+      "topic": "Two Pointers",
+      "dir": "Two-Pointers/0345-reverse-vowels-of-a-string",
+      "first_attempt_at": 1757929377,
+      "last_attempt_at": 1757929377,
+      "solved_at": 1757929377,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":1771422610,"status":"Accepted","lang":"cpp","timestamp":1757929377,"runtime":"0 ms","memory":"10.3 MB"}
+      },
+      "submissions": [
+        {"id":1771422610,"status":"Accepted","lang":"cpp","timestamp":1757929377,"runtime":"0 ms","memory":"10.3 MB"}
+      ]
+    },
+    "reverse-words-in-a-string": {
+      "id": "151",
+      "title": "Reverse Words in a String",
+      "slug": "reverse-words-in-a-string",
+      "difficulty": "Medium",
+      "tags": ["Two Pointers","String"],
+      "topic": "Two Pointers",
+      "dir": "Two-Pointers/0151-reverse-words-in-a-string",
+      "first_attempt_at": 1758013105,
+      "last_attempt_at": 1783254819,
+      "solved_at": 1758013105,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2056899205,"status":"Accepted","lang":"cpp","timestamp":1783254819,"runtime":"3 ms","memory":"10.9 MB"}
+      },
+      "submissions": [
+        {"id":1772532606,"status":"Accepted","lang":"cpp","timestamp":1758013105,"runtime":null,"memory":null},
+        {"id":2052778616,"status":"Accepted","lang":"cpp","timestamp":1782934341,"runtime":null,"memory":null},
+        {"id":2056899205,"status":"Accepted","lang":"cpp","timestamp":1783254819,"runtime":"3 ms","memory":"10.9 MB"}
+      ]
+    },
+    "merge-two-sorted-lists": {
+      "id": "21",
+      "title": "Merge Two Sorted Lists",
+      "slug": "merge-two-sorted-lists",
+      "difficulty": "Easy",
+      "tags": ["Linked List","Recursion"],
+      "topic": "Linked List",
+      "dir": "Linked-List/0021-merge-two-sorted-lists",
+      "first_attempt_at": 1758130930,
+      "last_attempt_at": 1758130930,
+      "solved_at": 1758130930,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":1774173932,"status":"Accepted","lang":"cpp","timestamp":1758130930,"runtime":"0 ms","memory":"19.4 MB"}
+      },
+      "submissions": [
+        {"id":1774173932,"status":"Accepted","lang":"cpp","timestamp":1758130930,"runtime":"0 ms","memory":"19.4 MB"}
+      ]
+    },
+    "product-of-array-except-self": {
+      "id": "238",
+      "title": "Product of Array Except Self",
+      "slug": "product-of-array-except-self",
+      "difficulty": "Medium",
+      "tags": ["Array","Prefix Sum"],
+      "topic": "Array",
+      "dir": "Array/0238-product-of-array-except-self",
+      "first_attempt_at": 1760190123,
+      "last_attempt_at": 1760190123,
+      "solved_at": 1760190123,
+      "languages": {
+        "c": {"file":"solution.c","id":1798274910,"status":"Accepted","lang":"c","timestamp":1760190123,"runtime":"0 ms","memory":"30.3 MB"}
+      },
+      "submissions": [
+        {"id":1798274910,"status":"Accepted","lang":"c","timestamp":1760190123,"runtime":"0 ms","memory":"30.3 MB"}
+      ]
+    },
+    "increasing-triplet-subsequence": {
+      "id": "334",
+      "title": "Increasing Triplet Subsequence",
+      "slug": "increasing-triplet-subsequence",
+      "difficulty": "Medium",
+      "tags": ["Array","Greedy","Longest Increasing Subsequence"],
+      "topic": "Array",
+      "dir": "Array/0334-increasing-triplet-subsequence",
+      "first_attempt_at": 1760192667,
+      "last_attempt_at": 1760192667,
+      "solved_at": 1760192667,
+      "languages": {
+        "c": {"file":"solution.c","id":1798309106,"status":"Accepted","lang":"c","timestamp":1760192667,"runtime":"4 ms","memory":"26.2 MB"}
+      },
+      "submissions": [
+        {"id":1798309106,"status":"Accepted","lang":"c","timestamp":1760192667,"runtime":"4 ms","memory":"26.2 MB"}
+      ]
+    },
+    "equal-score-substrings": {
+      "id": "3707",
+      "title": "Equal Score Substrings",
+      "slug": "equal-score-substrings",
+      "difficulty": "Easy",
+      "tags": ["String","Prefix Sum"],
+      "topic": "String",
+      "dir": "String/3707-equal-score-substrings",
+      "first_attempt_at": 1760193548,
+      "last_attempt_at": 1760193548,
+      "solved_at": 1760193548,
+      "languages": {
+        "c": {"file":"solution.c","id":1798336014,"status":"Accepted","lang":"c","timestamp":1760193548,"runtime":"0 ms","memory":"7.9 MB"}
+      },
+      "submissions": [
+        {"id":1798336014,"status":"Accepted","lang":"c","timestamp":1760193548,"runtime":"0 ms","memory":"7.9 MB"}
+      ]
+    },
+    "longest-fibonacci-subarray": {
+      "id": "3708",
+      "title": "Longest Fibonacci Subarray",
+      "slug": "longest-fibonacci-subarray",
+      "difficulty": "Medium",
+      "tags": ["Array"],
+      "topic": "Array",
+      "dir": "Array/3708-longest-fibonacci-subarray",
+      "first_attempt_at": 1760194098,
+      "last_attempt_at": 1760194098,
+      "solved_at": 1760194098,
+      "languages": {
+        "c": {"file":"solution.c","id":1798359759,"status":"Accepted","lang":"c","timestamp":1760194098,"runtime":"4 ms","memory":"17 MB"}
+      },
+      "submissions": [
+        {"id":1798359759,"status":"Accepted","lang":"c","timestamp":1760194098,"runtime":"4 ms","memory":"17 MB"}
+      ]
+    },
+    "design-exam-scores-tracker": {
+      "id": "3709",
+      "title": "Design Exam Scores Tracker",
+      "slug": "design-exam-scores-tracker",
+      "difficulty": "Medium",
+      "tags": ["Array","Binary Search","Design","Prefix Sum"],
+      "topic": "Array",
+      "dir": "Array/3709-design-exam-scores-tracker",
+      "first_attempt_at": 1760194752,
+      "last_attempt_at": 1760194752,
+      "solved_at": 1760194752,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":1798384499,"status":"Accepted","lang":"cpp","timestamp":1760194752,"runtime":"87 ms","memory":"290.6 MB"}
+      },
+      "submissions": [
+        {"id":1798384499,"status":"Accepted","lang":"cpp","timestamp":1760194752,"runtime":"87 ms","memory":"290.6 MB"}
+      ]
+    },
+    "smallest-missing-non-negative-integer-after-operations": {
+      "id": "2598",
+      "title": "Smallest Missing Non-negative Integer After Operations",
+      "slug": "smallest-missing-non-negative-integer-after-operations",
+      "difficulty": "Medium",
+      "tags": ["Array","Hash Table","Math","Greedy"],
+      "topic": "Array",
+      "dir": "Array/2598-smallest-missing-non-negative-integer-after-operations",
+      "first_attempt_at": 1760632947,
+      "last_attempt_at": 1760632947,
+      "solved_at": 1760632947,
+      "languages": {
+        "c": {"file":"solution.c","id":1803544497,"status":"Accepted","lang":"c","timestamp":1760632947,"runtime":"15 ms","memory":"20.3 MB"}
+      },
+      "submissions": [
+        {"id":1803544497,"status":"Accepted","lang":"c","timestamp":1760632947,"runtime":"15 ms","memory":"20.3 MB"}
+      ]
+    },
+    "smallest-number-with-all-set-bits": {
+      "id": "3370",
+      "title": "Smallest Number With All Set Bits",
+      "slug": "smallest-number-with-all-set-bits",
+      "difficulty": "Easy",
+      "tags": ["Math","Bit Manipulation"],
+      "topic": "Math",
+      "dir": "Math/3370-smallest-number-with-all-set-bits",
+      "first_attempt_at": 1761720823,
+      "last_attempt_at": 1761721119,
+      "solved_at": 1761720823,
+      "languages": {
+        "c": {"file":"solution.c","id":1814780737,"status":"Accepted","lang":"c","timestamp":1761721119,"runtime":"0 ms","memory":"8.2 MB"}
+      },
+      "submissions": [
+        {"id":1814776924,"status":"Accepted","lang":"c","timestamp":1761720823,"runtime":null,"memory":null},
+        {"id":1814780737,"status":"Accepted","lang":"c","timestamp":1761721119,"runtime":"0 ms","memory":"8.2 MB"}
+      ]
+    },
+    "unique-email-addresses": {
+      "id": "929",
+      "title": "Unique Email Addresses",
+      "slug": "unique-email-addresses",
+      "difficulty": "Easy",
+      "tags": ["Array","Hash Table","String"],
+      "topic": "Array",
+      "dir": "Array/0929-unique-email-addresses",
+      "first_attempt_at": 1761737417,
+      "last_attempt_at": 1761737417,
+      "solved_at": 1761737417,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":1814959283,"status":"Accepted","lang":"cpp","timestamp":1761737417,"runtime":"4 ms","memory":"18.4 MB"}
+      },
+      "submissions": [
+        {"id":1814959283,"status":"Accepted","lang":"cpp","timestamp":1761737417,"runtime":"4 ms","memory":"18.4 MB"}
+      ]
+    },
+    "minimum-number-of-increments-on-subarrays-to-form-a-target-array": {
+      "id": "1526",
+      "title": "Minimum Number of Increments on Subarrays to Form a Target Array",
+      "slug": "minimum-number-of-increments-on-subarrays-to-form-a-target-array",
+      "difficulty": "Hard",
+      "tags": ["Array","Dynamic Programming","Stack","Greedy","Monotonic Stack"],
+      "topic": "Array",
+      "dir": "Array/1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array",
+      "first_attempt_at": 1761831804,
+      "last_attempt_at": 1761831804,
+      "solved_at": 1761831804,
+      "languages": {
+        "c": {"file":"solution.c","id":1815974514,"status":"Accepted","lang":"c","timestamp":1761831804,"runtime":"3 ms","memory":"15.5 MB"}
+      },
+      "submissions": [
+        {"id":1815974514,"status":"Accepted","lang":"c","timestamp":1761831804,"runtime":"3 ms","memory":"15.5 MB"}
+      ]
+    },
+    "the-two-sneaky-numbers-of-digitville": {
+      "id": "3289",
+      "title": "The Two Sneaky Numbers of Digitville",
+      "slug": "the-two-sneaky-numbers-of-digitville",
+      "difficulty": "Easy",
+      "tags": ["Array","Hash Table","Math"],
+      "topic": "Array",
+      "dir": "Array/3289-the-two-sneaky-numbers-of-digitville",
+      "first_attempt_at": 1761934227,
+      "last_attempt_at": 1761934233,
+      "solved_at": 1761934227,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":1817089413,"status":"Accepted","lang":"cpp","timestamp":1761934233,"runtime":"0 ms","memory":"26.1 MB"}
+      },
+      "submissions": [
+        {"id":1817089344,"status":"Accepted","lang":"cpp","timestamp":1761934227,"runtime":null,"memory":null},
+        {"id":1817089413,"status":"Accepted","lang":"cpp","timestamp":1761934233,"runtime":"0 ms","memory":"26.1 MB"}
+      ]
+    },
+    "find-missing-elements": {
+      "id": "3731",
+      "title": "Find Missing Elements",
+      "slug": "find-missing-elements",
+      "difficulty": "Easy",
+      "tags": ["Array","Hash Table","Sorting"],
+      "topic": "Array",
+      "dir": "Array/3731-find-missing-elements",
+      "first_attempt_at": 1762093629,
+      "last_attempt_at": 1785855598,
+      "solved_at": 1762093629,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2094156592,"status":"Accepted","lang":"cpp","timestamp":1785855598,"runtime":"4 ms","memory":"32.6 MB"}
+      },
+      "submissions": [
+        {"id":1818694887,"status":"Accepted","lang":"cpp","timestamp":1762093629,"runtime":null,"memory":null},
+        {"id":2094156592,"status":"Accepted","lang":"cpp","timestamp":1785855598,"runtime":"4 ms","memory":"32.6 MB"}
+      ]
+    },
+    "find-x-sum-of-all-k-long-subarrays-i": {
+      "id": "3318",
+      "title": "Find X-Sum of All K-Long Subarrays I",
+      "slug": "find-x-sum-of-all-k-long-subarrays-i",
+      "difficulty": "Easy",
+      "tags": ["Array","Hash Table","Sliding Window","Heap (Priority Queue)"],
+      "topic": "Array",
+      "dir": "Array/3318-find-x-sum-of-all-k-long-subarrays-i",
+      "first_attempt_at": 1762283539,
+      "last_attempt_at": 1762283539,
+      "solved_at": 1762283539,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":1820857789,"status":"Accepted","lang":"cpp","timestamp":1762283539,"runtime":"20 ms","memory":"37.1 MB"}
+      },
+      "submissions": [
+        {"id":1820857789,"status":"Accepted","lang":"cpp","timestamp":1762283539,"runtime":"20 ms","memory":"37.1 MB"}
+      ]
     }
   }
 }
