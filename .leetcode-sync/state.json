@@ -861,6 +861,278 @@
       "submissions": [
         {"id":1820857789,"status":"Accepted","lang":"cpp","timestamp":1762283539,"runtime":"20 ms","memory":"37.1 MB"}
       ]
+    },
+    "ones-and-zeroes": {
+      "id": "474",
+      "title": "Ones and Zeroes",
+      "slug": "ones-and-zeroes",
+      "difficulty": "Medium",
+      "tags": ["Array","String","Dynamic Programming","Knapsack Problem","0-1 Knapsack"],
+      "topic": "Array",
+      "dir": "Array/0474-ones-and-zeroes",
+      "first_attempt_at": 1762852522,
+      "last_attempt_at": 1762852522,
+      "solved_at": 1762852522,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":1826757216,"status":"Accepted","lang":"cpp","timestamp":1762852522,"runtime":"49 ms","memory":"13.8 MB"}
+      },
+      "submissions": [
+        {"id":1826757216,"status":"Accepted","lang":"cpp","timestamp":1762852522,"runtime":"49 ms","memory":"13.8 MB"}
+      ]
+    },
+    "sort-characters-by-frequency": {
+      "id": "451",
+      "title": "Sort Characters By Frequency",
+      "slug": "sort-characters-by-frequency",
+      "difficulty": "Medium",
+      "tags": ["Hash Table","String","Sorting","Heap (Priority Queue)","Bucket Sort","Counting"],
+      "topic": "Hash Table",
+      "dir": "Hash-Table/0451-sort-characters-by-frequency",
+      "first_attempt_at": 1762856530,
+      "last_attempt_at": 1783080346,
+      "solved_at": 1762856530,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2054628320,"status":"Accepted","lang":"cpp","timestamp":1783080346,"runtime":"4 ms","memory":"11.4 MB"}
+      },
+      "submissions": [
+        {"id":1826799802,"status":"Accepted","lang":"cpp","timestamp":1762856530,"runtime":null,"memory":null},
+        {"id":2054628320,"status":"Accepted","lang":"cpp","timestamp":1783080346,"runtime":"4 ms","memory":"11.4 MB"}
+      ]
+    },
+    "sort-an-array": {
+      "id": "912",
+      "title": "Sort an Array",
+      "slug": "sort-an-array",
+      "difficulty": "Medium",
+      "tags": ["Array","Divide and Conquer","Sorting","Heap (Priority Queue)","Merge Sort","Bucket Sort","Radix Sort","Counting Sort"],
+      "topic": "Array",
+      "dir": "Array/0912-sort-an-array",
+      "first_attempt_at": 1762857178,
+      "last_attempt_at": 1762857178,
+      "solved_at": 1762857178,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":1826806133,"status":"Accepted","lang":"cpp","timestamp":1762857178,"runtime":"395 ms","memory":"185.6 MB"}
+      },
+      "submissions": [
+        {"id":1826806133,"status":"Accepted","lang":"cpp","timestamp":1762857178,"runtime":"395 ms","memory":"185.6 MB"}
+      ]
+    },
+    "maximum-gap": {
+      "id": "164",
+      "title": "Maximum Gap",
+      "slug": "maximum-gap",
+      "difficulty": "Medium",
+      "tags": ["Array","Sorting","Bucket Sort","Radix Sort","Pigeonhole Principle"],
+      "topic": "Array",
+      "dir": "Array/0164-maximum-gap",
+      "first_attempt_at": 1762859233,
+      "last_attempt_at": 1762859233,
+      "solved_at": 1762859233,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":1826825650,"status":"Accepted","lang":"cpp","timestamp":1762859233,"runtime":"36 ms","memory":"85.8 MB"}
+      },
+      "submissions": [
+        {"id":1826825650,"status":"Accepted","lang":"cpp","timestamp":1762859233,"runtime":"36 ms","memory":"85.8 MB"}
+      ]
+    },
+    "maximum-product-of-three-elements-after-one-replacement": {
+      "id": "3732",
+      "title": "Maximum Product of Three Elements After One Replacement",
+      "slug": "maximum-product-of-three-elements-after-one-replacement",
+      "difficulty": "Medium",
+      "tags": ["Array","Math","Greedy","Sorting"],
+      "topic": "Array",
+      "dir": "Array/3732-maximum-product-of-three-elements-after-one-replacement",
+      "first_attempt_at": 1762869347,
+      "last_attempt_at": 1762869347,
+      "solved_at": 1762869347,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":1826933937,"status":"Accepted","lang":"cpp","timestamp":1762869347,"runtime":"39 ms","memory":"124.3 MB"}
+      },
+      "submissions": [
+        {"id":1826933937,"status":"Accepted","lang":"cpp","timestamp":1762869347,"runtime":"39 ms","memory":"124.3 MB"}
+      ]
+    },
+    "query-kth-smallest-trimmed-number": {
+      "id": "2343",
+      "title": "Query Kth Smallest Trimmed Number",
+      "slug": "query-kth-smallest-trimmed-number",
+      "difficulty": "Medium",
+      "tags": ["Array","String","Divide and Conquer","Sorting","Heap (Priority Queue)","Radix Sort","Quickselect"],
+      "topic": "Array",
+      "dir": "Array/2343-query-kth-smallest-trimmed-number",
+      "first_attempt_at": 1762885963,
+      "last_attempt_at": 1762885963,
+      "solved_at": 1762885963,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":1827189500,"status":"Accepted","lang":"cpp","timestamp":1762885963,"runtime":"1209 ms","memory":"381.1 MB"}
+      },
+      "submissions": [
+        {"id":1827189500,"status":"Accepted","lang":"cpp","timestamp":1762885963,"runtime":"1209 ms","memory":"381.1 MB"}
+      ]
+    },
+    "minimum-number-of-operations-to-make-all-array-elements-equal-to-1": {
+      "id": "2654",
+      "title": "Minimum Number of Operations to Make All Array Elements Equal to 1",
+      "slug": "minimum-number-of-operations-to-make-all-array-elements-equal-to-1",
+      "difficulty": "Medium",
+      "tags": ["Array","Math","Number Theory","Euclidean Algorithm","Greatest Common Divisor"],
+      "topic": "Array",
+      "dir": "Array/2654-minimum-number-of-operations-to-make-all-array-elements-equal-to-1",
+      "first_attempt_at": 1762939220,
+      "last_attempt_at": 1762939220,
+      "solved_at": 1762939220,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":1827683060,"status":"Accepted","lang":"cpp","timestamp":1762939220,"runtime":"0 ms","memory":"31.7 MB"}
+      },
+      "submissions": [
+        {"id":1827683060,"status":"Accepted","lang":"cpp","timestamp":1762939220,"runtime":"0 ms","memory":"31.7 MB"}
+      ]
+    },
+    "number-of-smooth-descent-periods-of-a-stock": {
+      "id": "2110",
+      "title": "Number of Smooth Descent Periods of a Stock",
+      "slug": "number-of-smooth-descent-periods-of-a-stock",
+      "difficulty": "Medium",
+      "tags": ["Array","Math","Two Pointers","Dynamic Programming","Sliding Window"],
+      "topic": "Array",
+      "dir": "Array/2110-number-of-smooth-descent-periods-of-a-stock",
+      "first_attempt_at": 1765804816,
+      "last_attempt_at": 1765804816,
+      "solved_at": 1765804816,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":1856249876,"status":"Accepted","lang":"cpp","timestamp":1765804816,"runtime":"0 ms","memory":"107 MB"}
+      },
+      "submissions": [
+        {"id":1856249876,"status":"Accepted","lang":"cpp","timestamp":1765804816,"runtime":"0 ms","memory":"107 MB"}
+      ]
+    },
+    "goal-parser-interpretation": {
+      "id": "1678",
+      "title": "Goal Parser Interpretation",
+      "slug": "goal-parser-interpretation",
+      "difficulty": "Easy",
+      "tags": ["String"],
+      "topic": "String",
+      "dir": "String/1678-goal-parser-interpretation",
+      "first_attempt_at": 1766329808,
+      "last_attempt_at": 1766329808,
+      "solved_at": 1766329808,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":1861645860,"status":"Accepted","lang":"cpp","timestamp":1766329808,"runtime":"0 ms","memory":"8.1 MB"}
+      },
+      "submissions": [
+        {"id":1861645860,"status":"Accepted","lang":"cpp","timestamp":1766329808,"runtime":"0 ms","memory":"8.1 MB"}
+      ]
+    },
+    "minimum-pair-removal-to-sort-array-i": {
+      "id": "3507",
+      "title": "Minimum Pair Removal to Sort Array I",
+      "slug": "minimum-pair-removal-to-sort-array-i",
+      "difficulty": "Easy",
+      "tags": ["Array","Hash Table","Linked List","Heap (Priority Queue)","Simulation","Doubly-Linked List","Ordered Set"],
+      "topic": "Array",
+      "dir": "Array/3507-minimum-pair-removal-to-sort-array-i",
+      "first_attempt_at": 1769099404,
+      "last_attempt_at": 1769099404,
+      "solved_at": 1769099404,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":1893476890,"status":"Accepted","lang":"cpp","timestamp":1769099404,"runtime":"8 ms","memory":"29.5 MB"}
+      },
+      "submissions": [
+        {"id":1893476890,"status":"Accepted","lang":"cpp","timestamp":1769099404,"runtime":"8 ms","memory":"29.5 MB"}
+      ]
+    },
+    "number-of-lines-to-write-string": {
+      "id": "806",
+      "title": "Number of Lines To Write String",
+      "slug": "number-of-lines-to-write-string",
+      "difficulty": "Easy",
+      "tags": ["Array","String"],
+      "topic": "Array",
+      "dir": "Array/0806-number-of-lines-to-write-string",
+      "first_attempt_at": 1769275028,
+      "last_attempt_at": 1769275028,
+      "solved_at": 1769275028,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":1895571452,"status":"Accepted","lang":"cpp","timestamp":1769275028,"runtime":"0 ms","memory":"9 MB"}
+      },
+      "submissions": [
+        {"id":1895571452,"status":"Accepted","lang":"cpp","timestamp":1769275028,"runtime":"0 ms","memory":"9 MB"}
+      ]
+    },
+    "minimize-maximum-pair-sum-in-array": {
+      "id": "1877",
+      "title": "Minimize Maximum Pair Sum in Array",
+      "slug": "minimize-maximum-pair-sum-in-array",
+      "difficulty": "Medium",
+      "tags": ["Array","Two Pointers","Greedy","Sorting"],
+      "topic": "Array",
+      "dir": "Array/1877-minimize-maximum-pair-sum-in-array",
+      "first_attempt_at": 1769342620,
+      "last_attempt_at": 1769342620,
+      "solved_at": 1769342620,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":1896446329,"status":"Accepted","lang":"cpp","timestamp":1769342620,"runtime":"183 ms","memory":"100.1 MB"}
+      },
+      "submissions": [
+        {"id":1896446329,"status":"Accepted","lang":"cpp","timestamp":1769342620,"runtime":"183 ms","memory":"100.1 MB"}
+      ]
+    },
+    "longest-zigzag-path-in-a-binary-tree": {
+      "id": "1372",
+      "title": "Longest ZigZag Path in a Binary Tree",
+      "slug": "longest-zigzag-path-in-a-binary-tree",
+      "difficulty": "Medium",
+      "tags": ["Dynamic Programming","Tree","Depth-First Search","Binary Tree","DP on Trees"],
+      "topic": "Dynamic Programming",
+      "dir": "Dynamic-Programming/1372-longest-zigzag-path-in-a-binary-tree",
+      "first_attempt_at": 1769357584,
+      "last_attempt_at": 1769357584,
+      "solved_at": 1769357584,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":1896667250,"status":"Accepted","lang":"cpp","timestamp":1769357584,"runtime":"0 ms","memory":"95.6 MB"}
+      },
+      "submissions": [
+        {"id":1896667250,"status":"Accepted","lang":"cpp","timestamp":1769357584,"runtime":"0 ms","memory":"95.6 MB"}
+      ]
+    },
+    "minimum-difference-between-highest-and-lowest-of-k-scores": {
+      "id": "1984",
+      "title": "Minimum Difference Between Highest and Lowest of K Scores",
+      "slug": "minimum-difference-between-highest-and-lowest-of-k-scores",
+      "difficulty": "Easy",
+      "tags": ["Array","Sliding Window","Sorting"],
+      "topic": "Array",
+      "dir": "Array/1984-minimum-difference-between-highest-and-lowest-of-k-scores",
+      "first_attempt_at": 1769422583,
+      "last_attempt_at": 1769422583,
+      "solved_at": 1769422583,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":1897455358,"status":"Accepted","lang":"cpp","timestamp":1769422583,"runtime":"4 ms","memory":"17.4 MB"}
+      },
+      "submissions": [
+        {"id":1897455358,"status":"Accepted","lang":"cpp","timestamp":1769422583,"runtime":"4 ms","memory":"17.4 MB"}
+      ]
+    },
+    "interleaving-string": {
+      "id": "97",
+      "title": "Interleaving String",
+      "slug": "interleaving-string",
+      "difficulty": "Medium",
+      "tags": ["String","Dynamic Programming"],
+      "topic": "String",
+      "dir": "String/0097-interleaving-string",
+      "first_attempt_at": 1769424089,
+      "last_attempt_at": 1773257635,
+      "solved_at": 1769424089,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":1945396169,"status":"Accepted","lang":"cpp","timestamp":1773257635,"runtime":"0 ms","memory":"9.2 MB"}
+      },
+      "submissions": [
+        {"id":1897477841,"status":"Accepted","lang":"cpp","timestamp":1769424089,"runtime":null,"memory":null},
+        {"id":1945396169,"status":"Accepted","lang":"cpp","timestamp":1773257635,"runtime":"0 ms","memory":"9.2 MB"}
+      ]
     }
   }
 }

@@ -23,6 +23,9 @@ Filed under their main topic, but they use this one too.
 | # | Problem | Filed under | Difficulty | Status |
 | --- | --- | --- | --- | --- |
 | 2 | [Add Two Numbers](../Linked-List/0002-add-two-numbers/README.md) | Linked List | Medium | Solved |
+| 2110 | [Number of Smooth Descent Periods of a Stock](../Array/2110-number-of-smooth-descent-periods-of-a-stock/README.md) | Array | Medium | Solved |
 | 2348 | [Number of Zero-Filled Subarrays](../Array/2348-number-of-zero-filled-subarrays/README.md) | Array | Medium | Solved |
 | 2598 | [Smallest Missing Non-negative Integer After Operations](../Array/2598-smallest-missing-non-negative-integer-after-operations/README.md) | Array | Medium | Solved |
+| 2654 | [Minimum Number of Operations to Make All Array Elements Equal to 1](../Array/2654-minimum-number-of-operations-to-make-all-array-elements-equal-to-1/README.md) | Array | Medium | Solved |
 | 3289 | [The Two Sneaky Numbers of Digitville](../Array/3289-the-two-sneaky-numbers-of-digitville/README.md) | Array | Easy | Solved |
+| 3732 | [Maximum Product of Three Elements After One Replacement](../Array/3732-maximum-product-of-three-elements-after-one-replacement/README.md) | Array | Medium | Solved |

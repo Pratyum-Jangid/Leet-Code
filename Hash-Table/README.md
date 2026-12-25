@@ -4,11 +4,12 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 2 | 2 | 0 | 0 | 2 | 0 |
+| 3 | 3 | 0 | 0 | 3 | 0 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
 | 3 | [Longest Substring Without Repeating Characters](../Hash-Table/0003-longest-substring-without-repeating-characters/README.md) | Medium | Solved | 2 | c, cpp | 2025-07-16 |
+| 451 | [Sort Characters By Frequency](../Hash-Table/0451-sort-characters-by-frequency/README.md) | Medium | Solved | 2 | cpp | 2025-11-11 |
 | 3137 | [Minimum Number of Operations to Make Word K-Periodic](../Hash-Table/3137-minimum-number-of-operations-to-make-word-k-periodic/README.md) | Medium | Solved | 1 | python | 2025-08-09 |
 
 ## Also tagged Hash Table
@@ -24,4 +25,5 @@ Filed under their main topic, but they use this one too.
 | 3289 | [The Two Sneaky Numbers of Digitville](../Array/3289-the-two-sneaky-numbers-of-digitville/README.md) | Array | Easy | Solved |
 | 3318 | [Find X-Sum of All K-Long Subarrays I](../Array/3318-find-x-sum-of-all-k-long-subarrays-i/README.md) | Array | Easy | Solved |
 | 3487 | [Maximum Unique Subarray Sum After Deletion](../Array/3487-maximum-unique-subarray-sum-after-deletion/README.md) | Array | Easy | Solved |
+| 3507 | [Minimum Pair Removal to Sort Array I](../Array/3507-minimum-pair-removal-to-sort-array-i/README.md) | Array | Easy | Solved |
 | 3731 | [Find Missing Elements](../Array/3731-find-missing-elements/README.md) | Array | Easy | Solved |

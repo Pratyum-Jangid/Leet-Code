@@ -1,0 +1,57 @@
+# [912. Sort an Array](https://leetcode.com/problems/sort-an-array/)
+
+[Array](../README.md) / [All problems](../../README.md)
+
+| Difficulty | Status | Submissions | First tried | Solved on |
+| --- | --- | --- | --- | --- |
+| Medium | Solved | 1 | 2025-11-11 | 2025-11-11 |
+
+**Topics:** Array, Divide and Conquer, Sorting, Heap (Priority Queue), Merge Sort, Bucket Sort, Radix Sort, Counting Sort
+
+## My code
+
+| Language | Result | Runtime | Memory | Date |
+| --- | --- | --- | --- | --- |
+| [cpp](solution.cpp) | Accepted | 395 ms | 185.6 MB | 2025-11-11 |
+
+## Submission history
+
+| Date | Result | Language | Runtime | Memory |
+| --- | --- | --- | --- | --- |
+| 2025-11-11 | Accepted | cpp | 395 ms | 185.6 MB |
+
+## Problem
+
+<details>
+<summary>Show description</summary>
+
+<p>Given an array of integers <code>nums</code>, sort the array in ascending order and return it.</p>
+
+<p>You must solve the problem <strong>without using any built-in</strong> functions in <code>O(nlog(n))</code> time complexity and with the smallest space complexity possible.</p>
+
+<p>&nbsp;</p>
+<p><strong class="example">Example 1:</strong></p>
+
+<pre>
+<strong>Input:</strong> nums = [5,2,3,1]
+<strong>Output:</strong> [1,2,3,5]
+<strong>Explanation:</strong> After sorting the array, the positions of some numbers are not changed (for example, 2 and 3), while the positions of other numbers are changed (for example, 1 and 5).
+</pre>
+
+<p><strong class="example">Example 2:</strong></p>
+
+<pre>
+<strong>Input:</strong> nums = [5,1,1,2,0,0]
+<strong>Output:</strong> [0,0,1,1,2,5]
+<strong>Explanation:</strong> Note that the values of nums are not necessarily unique.
+</pre>
+
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
+
+<ul>
+	<li><code>1 &lt;= nums.length &lt;= 5 * 10<sup>4</sup></code></li>
+	<li><code>-5 * 10<sup>4</sup> &lt;= nums[i] &lt;= 5 * 10<sup>4</sup></code></li>
+</ul>
+
+</details>

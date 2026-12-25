@@ -15,3 +15,12 @@
 | 392 | [Is Subsequence](../Two-Pointers/0392-is-subsequence/README.md) | Easy | Solved | 3 | cpp, python | 2025-08-04 |
 | 443 | [String Compression](../Two-Pointers/0443-string-compression/README.md) | Medium | Solved | 2 | cpp, python | 2025-08-06 |
 | 1768 | [Merge Strings Alternately](../Two-Pointers/1768-merge-strings-alternately/README.md) | Easy | Solved | 1 | c | 2025-08-19 |
+
+## Also tagged Two Pointers
+
+Filed under their main topic, but they use this one too.
+
+| # | Problem | Filed under | Difficulty | Status |
+| --- | --- | --- | --- | --- |
+| 1877 | [Minimize Maximum Pair Sum in Array](../Array/1877-minimize-maximum-pair-sum-in-array/README.md) | Array | Medium | Solved |
+| 2110 | [Number of Smooth Descent Periods of a Stock](../Array/2110-number-of-smooth-descent-periods-of-a-stock/README.md) | Array | Medium | Solved |
