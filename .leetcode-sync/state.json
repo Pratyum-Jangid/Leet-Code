@@ -304,6 +304,288 @@
         {"id":1721979682,"status":"Accepted","lang":"python","timestamp":1754231375,"runtime":"4 ms","memory":"12.4 MB"},
         {"id":2164236122,"status":"Accepted","lang":"cpp","timestamp":1791291444,"runtime":"1 ms","memory":"9.8 MB"}
       ]
+    },
+    "reverse-bits": {
+      "id": "190",
+      "title": "Reverse Bits",
+      "slug": "reverse-bits",
+      "difficulty": "Easy",
+      "tags": ["Divide and Conquer","Bit Manipulation"],
+      "topic": "Bit Manipulation",
+      "dir": "Bit-Manipulation/0190-reverse-bits",
+      "first_attempt_at": 1754232778,
+      "last_attempt_at": 1769800119,
+      "solved_at": 1754232778,
+      "languages": {
+        "python": {"file":"solution_python2.py","id":1722004203,"status":"Accepted","lang":"python","timestamp":1754232850,"runtime":"18 ms","memory":"12.6 MB"},
+        "python3": {"file":"solution.py","id":1902344583,"status":"Accepted","lang":"python3","timestamp":1769800119,"runtime":"53 ms","memory":"19.1 MB"}
+      },
+      "submissions": [
+        {"id":1722003057,"status":"Accepted","lang":"python","timestamp":1754232778,"runtime":null,"memory":null},
+        {"id":1722004203,"status":"Accepted","lang":"python","timestamp":1754232850,"runtime":"18 ms","memory":"12.6 MB"},
+        {"id":1902344583,"status":"Accepted","lang":"python3","timestamp":1769800119,"runtime":"53 ms","memory":"19.1 MB"}
+      ]
+    },
+    "is-subsequence": {
+      "id": "392",
+      "title": "Is Subsequence",
+      "slug": "is-subsequence",
+      "difficulty": "Easy",
+      "tags": ["Two Pointers","String","Dynamic Programming"],
+      "topic": "Two Pointers",
+      "dir": "Two-Pointers/0392-is-subsequence",
+      "first_attempt_at": 1754314886,
+      "last_attempt_at": 1773069259,
+      "solved_at": 1754314886,
+      "languages": {
+        "python": {"file":"solution_python2.py","id":1723102932,"status":"Accepted","lang":"python","timestamp":1754314925,"runtime":"2 ms","memory":"12.9 MB"},
+        "cpp": {"file":"solution.cpp","id":1942982964,"status":"Accepted","lang":"cpp","timestamp":1773069259,"runtime":"0 ms","memory":"8.5 MB"}
+      },
+      "submissions": [
+        {"id":1723102173,"status":"Accepted","lang":"python","timestamp":1754314886,"runtime":null,"memory":null},
+        {"id":1723102932,"status":"Accepted","lang":"python","timestamp":1754314925,"runtime":"2 ms","memory":"12.9 MB"},
+        {"id":1942982964,"status":"Accepted","lang":"cpp","timestamp":1773069259,"runtime":"0 ms","memory":"8.5 MB"}
+      ]
+    },
+    "string-compression": {
+      "id": "443",
+      "title": "String Compression",
+      "slug": "string-compression",
+      "difficulty": "Medium",
+      "tags": ["Two Pointers","String"],
+      "topic": "Two Pointers",
+      "dir": "Two-Pointers/0443-string-compression",
+      "first_attempt_at": 1754497489,
+      "last_attempt_at": 1761722458,
+      "solved_at": 1754497489,
+      "languages": {
+        "python": {"file":"solution_python2.py","id":1725887197,"status":"Accepted","lang":"python","timestamp":1754497489,"runtime":"2 ms","memory":"12.6 MB"},
+        "cpp": {"file":"solution.cpp","id":1814797176,"status":"Accepted","lang":"cpp","timestamp":1761722458,"runtime":"0 ms","memory":"14 MB"}
+      },
+      "submissions": [
+        {"id":1725887197,"status":"Accepted","lang":"python","timestamp":1754497489,"runtime":"2 ms","memory":"12.6 MB"},
+        {"id":1814797176,"status":"Accepted","lang":"cpp","timestamp":1761722458,"runtime":"0 ms","memory":"14 MB"}
+      ]
+    },
+    "generate-tag-for-video-caption": {
+      "id": "3582",
+      "title": "Generate Tag for Video Caption",
+      "slug": "generate-tag-for-video-caption",
+      "difficulty": "Easy",
+      "tags": ["String","Simulation"],
+      "topic": "String",
+      "dir": "String/3582-generate-tag-for-video-caption",
+      "first_attempt_at": 1754722050,
+      "last_attempt_at": 1754722050,
+      "solved_at": 1754722050,
+      "languages": {
+        "c": {"file":"solution.c","id":1728676916,"status":"Accepted","lang":"c","timestamp":1754722050,"runtime":"0 ms","memory":"8.3 MB"}
+      },
+      "submissions": [
+        {"id":1728676916,"status":"Accepted","lang":"c","timestamp":1754722050,"runtime":"0 ms","memory":"8.3 MB"}
+      ]
+    },
+    "minimum-number-of-operations-to-make-word-k-periodic": {
+      "id": "3137",
+      "title": "Minimum Number of Operations to Make Word K-Periodic",
+      "slug": "minimum-number-of-operations-to-make-word-k-periodic",
+      "difficulty": "Medium",
+      "tags": ["Hash Table","String","Counting"],
+      "topic": "Hash Table",
+      "dir": "Hash-Table/3137-minimum-number-of-operations-to-make-word-k-periodic",
+      "first_attempt_at": 1754742185,
+      "last_attempt_at": 1754742185,
+      "solved_at": 1754742185,
+      "languages": {
+        "python": {"file":"solution_python2.py","id":1728932291,"status":"Accepted","lang":"python","timestamp":1754742185,"runtime":"95 ms","memory":"15.2 MB"}
+      },
+      "submissions": [
+        {"id":1728932291,"status":"Accepted","lang":"python","timestamp":1754742185,"runtime":"95 ms","memory":"15.2 MB"}
+      ]
+    },
+    "range-product-queries-of-powers": {
+      "id": "2438",
+      "title": "Range Product Queries of Powers",
+      "slug": "range-product-queries-of-powers",
+      "difficulty": "Medium",
+      "tags": ["Array","Bit Manipulation","Prefix Sum"],
+      "topic": "Array",
+      "dir": "Array/2438-range-product-queries-of-powers",
+      "first_attempt_at": 1754922189,
+      "last_attempt_at": 1754922189,
+      "solved_at": 1754922189,
+      "languages": {
+        "c": {"file":"solution.c","id":1731311925,"status":"Accepted","lang":"c","timestamp":1754922189,"runtime":"13 ms","memory":"81.5 MB"}
+      },
+      "submissions": [
+        {"id":1731311925,"status":"Accepted","lang":"c","timestamp":1754922189,"runtime":"13 ms","memory":"81.5 MB"}
+      ]
+    },
+    "minimum-operations-to-write-the-letter-y-on-a-grid": {
+      "id": "3071",
+      "title": "Minimum Operations to Write the Letter Y on a Grid",
+      "slug": "minimum-operations-to-write-the-letter-y-on-a-grid",
+      "difficulty": "Medium",
+      "tags": ["Array","Hash Table","Matrix","Counting"],
+      "topic": "Array",
+      "dir": "Array/3071-minimum-operations-to-write-the-letter-y-on-a-grid",
+      "first_attempt_at": 1755007203,
+      "last_attempt_at": 1755007203,
+      "solved_at": 1755007203,
+      "languages": {
+        "python": {"file":"solution_python2.py","id":1732509384,"status":"Accepted","lang":"python","timestamp":1755007203,"runtime":"31 ms","memory":"12.7 MB"}
+      },
+      "submissions": [
+        {"id":1732509384,"status":"Accepted","lang":"python","timestamp":1755007203,"runtime":"31 ms","memory":"12.7 MB"}
+      ]
+    },
+    "power-of-three": {
+      "id": "326",
+      "title": "Power of Three",
+      "slug": "power-of-three",
+      "difficulty": "Easy",
+      "tags": ["Math","Recursion"],
+      "topic": "Math",
+      "dir": "Math/0326-power-of-three",
+      "first_attempt_at": 1755101280,
+      "last_attempt_at": 1755101280,
+      "solved_at": 1755101280,
+      "languages": {
+        "c": {"file":"solution.c","id":1733943310,"status":"Accepted","lang":"c","timestamp":1755101280,"runtime":"2 ms","memory":"8.4 MB"}
+      },
+      "submissions": [
+        {"id":1733943310,"status":"Accepted","lang":"c","timestamp":1755101280,"runtime":"2 ms","memory":"8.4 MB"}
+      ]
+    },
+    "new-21-game": {
+      "id": "837",
+      "title": "New 21 Game",
+      "slug": "new-21-game",
+      "difficulty": "Medium",
+      "tags": ["Math","Dynamic Programming","Sliding Window","Probability and Statistics"],
+      "topic": "Math",
+      "dir": "Math/0837-new-21-game",
+      "first_attempt_at": 1755451074,
+      "last_attempt_at": 1755451074,
+      "solved_at": 1755451074,
+      "languages": {
+        "c": {"file":"solution.c","id":1738787912,"status":"Accepted","lang":"c","timestamp":1755451074,"runtime":"0 ms","memory":"7.9 MB"}
+      },
+      "submissions": [
+        {"id":1738787912,"status":"Accepted","lang":"c","timestamp":1755451074,"runtime":"0 ms","memory":"7.9 MB"}
+      ]
+    },
+    "delete-node-in-a-linked-list": {
+      "id": "237",
+      "title": "Delete Node in a Linked List",
+      "slug": "delete-node-in-a-linked-list",
+      "difficulty": "Medium",
+      "tags": ["Linked List"],
+      "topic": "Linked List",
+      "dir": "Linked-List/0237-delete-node-in-a-linked-list",
+      "first_attempt_at": 1755526939,
+      "last_attempt_at": 1783371941,
+      "solved_at": 1755526939,
+      "languages": {
+        "c": {"file":"solution.c","id":2058545964,"status":"Accepted","lang":"c","timestamp":1783371941,"runtime":"5 ms","memory":"11.6 MB"}
+      },
+      "submissions": [
+        {"id":1739702552,"status":"Accepted","lang":"c","timestamp":1755526939,"runtime":null,"memory":null},
+        {"id":1739714675,"status":"Accepted","lang":"c","timestamp":1755527593,"runtime":null,"memory":null},
+        {"id":1903515873,"status":"Accepted","lang":"c","timestamp":1769884758,"runtime":null,"memory":null},
+        {"id":2058545699,"status":"Accepted","lang":"c","timestamp":1783371900,"runtime":null,"memory":null},
+        {"id":2058545964,"status":"Accepted","lang":"c","timestamp":1783371941,"runtime":"5 ms","memory":"11.6 MB"}
+      ]
+    },
+    "number-of-zero-filled-subarrays": {
+      "id": "2348",
+      "title": "Number of Zero-Filled Subarrays",
+      "slug": "number-of-zero-filled-subarrays",
+      "difficulty": "Medium",
+      "tags": ["Array","Math"],
+      "topic": "Array",
+      "dir": "Array/2348-number-of-zero-filled-subarrays",
+      "first_attempt_at": 1755617558,
+      "last_attempt_at": 1755617558,
+      "solved_at": 1755617558,
+      "languages": {
+        "c": {"file":"solution.c","id":1741015864,"status":"Accepted","lang":"c","timestamp":1755617558,"runtime":"2 ms","memory":"17.5 MB"}
+      },
+      "submissions": [
+        {"id":1741015864,"status":"Accepted","lang":"c","timestamp":1755617558,"runtime":"2 ms","memory":"17.5 MB"}
+      ]
+    },
+    "merge-strings-alternately": {
+      "id": "1768",
+      "title": "Merge Strings Alternately",
+      "slug": "merge-strings-alternately",
+      "difficulty": "Easy",
+      "tags": ["Two Pointers","String"],
+      "topic": "Two Pointers",
+      "dir": "Two-Pointers/1768-merge-strings-alternately",
+      "first_attempt_at": 1755618635,
+      "last_attempt_at": 1755618635,
+      "solved_at": 1755618635,
+      "languages": {
+        "c": {"file":"solution.c","id":1741037227,"status":"Accepted","lang":"c","timestamp":1755618635,"runtime":"0 ms","memory":"8.3 MB"}
+      },
+      "submissions": [
+        {"id":1741037227,"status":"Accepted","lang":"c","timestamp":1755618635,"runtime":"0 ms","memory":"8.3 MB"}
+      ]
+    },
+    "greatest-common-divisor-of-strings": {
+      "id": "1071",
+      "title": "Greatest Common Divisor of Strings",
+      "slug": "greatest-common-divisor-of-strings",
+      "difficulty": "Easy",
+      "tags": ["Math","String","Euclidean Algorithm","Greatest Common Divisor"],
+      "topic": "Math",
+      "dir": "Math/1071-greatest-common-divisor-of-strings",
+      "first_attempt_at": 1755786279,
+      "last_attempt_at": 1755786279,
+      "solved_at": 1755786279,
+      "languages": {
+        "c": {"file":"solution.c","id":1743285579,"status":"Accepted","lang":"c","timestamp":1755786279,"runtime":"0 ms","memory":"8.6 MB"}
+      },
+      "submissions": [
+        {"id":1743285579,"status":"Accepted","lang":"c","timestamp":1755786279,"runtime":"0 ms","memory":"8.6 MB"}
+      ]
+    },
+    "kids-with-the-greatest-number-of-candies": {
+      "id": "1431",
+      "title": "Kids With the Greatest Number of Candies",
+      "slug": "kids-with-the-greatest-number-of-candies",
+      "difficulty": "Easy",
+      "tags": ["Array"],
+      "topic": "Array",
+      "dir": "Array/1431-kids-with-the-greatest-number-of-candies",
+      "first_attempt_at": 1756227326,
+      "last_attempt_at": 1756227326,
+      "solved_at": 1756227326,
+      "languages": {
+        "c": {"file":"solution.c","id":1749272090,"status":"Accepted","lang":"c","timestamp":1756227326,"runtime":"0 ms","memory":"9.7 MB"}
+      },
+      "submissions": [
+        {"id":1749272090,"status":"Accepted","lang":"c","timestamp":1756227326,"runtime":"0 ms","memory":"9.7 MB"}
+      ]
+    },
+    "can-place-flowers": {
+      "id": "605",
+      "title": "Can Place Flowers",
+      "slug": "can-place-flowers",
+      "difficulty": "Easy",
+      "tags": ["Array","Greedy"],
+      "topic": "Array",
+      "dir": "Array/0605-can-place-flowers",
+      "first_attempt_at": 1756229100,
+      "last_attempt_at": 1756229100,
+      "solved_at": 1756229100,
+      "languages": {
+        "c": {"file":"solution.c","id":1749312381,"status":"Accepted","lang":"c","timestamp":1756229100,"runtime":"3 ms","memory":"9.5 MB"}
+      },
+      "submissions": [
+        {"id":1749312381,"status":"Accepted","lang":"c","timestamp":1756229100,"runtime":"3 ms","memory":"9.5 MB"}
+      ]
     }
   }
 }

@@ -1,0 +1,19 @@
+# Bit Manipulation
+
+[All topics](../README.md)
+
+| Problems | Solved | Attempted | Easy | Medium | Hard |
+| --- | --- | --- | --- | --- | --- |
+| 1 | 1 | 0 | 1 | 0 | 0 |
+
+| # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
+| --- | --- | --- | --- | --- | --- | --- |
+| 190 | [Reverse Bits](../Bit-Manipulation/0190-reverse-bits/README.md) | Easy | Solved | 3 | python, python3 | 2025-08-03 |
+
+## Also tagged Bit Manipulation
+
+Filed under their main topic, but they use this one too.
+
+| # | Problem | Filed under | Difficulty | Status |
+| --- | --- | --- | --- | --- |
+| 2438 | [Range Product Queries of Powers](../Array/2438-range-product-queries-of-powers/README.md) | Array | Medium | Solved |
