@@ -4,19 +4,21 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 20 | 20 | 0 | 10 | 9 | 1 |
+| 23 | 23 | 0 | 10 | 12 | 1 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
 | 8 | [String to Integer (atoi)](../String/0008-string-to-integer-atoi/README.md) | Medium | Solved | 2 | cpp | 2026-07-05 |
 | 22 | [Generate Parentheses](../String/0022-generate-parentheses/README.md) | Medium | Solved | 1 | cpp | 2026-07-15 |
 | 97 | [Interleaving String](../String/0097-interleaving-string/README.md) | Medium | Solved | 2 | cpp | 2026-01-26 |
+| 316 | [Remove Duplicate Letters](../String/0316-remove-duplicate-letters/README.md) | Medium | Solved | 2 | cpp | 2026-07-19 |
 | 394 | [Decode String](../String/0394-decode-string/README.md) | Medium | Solved | 2 | cpp | 2026-04-06 |
 | 649 | [Dota2 Senate](../String/0649-dota2-senate/README.md) | Medium | Solved | 2 | cpp | 2026-04-12 |
 | 796 | [Rotate String](../String/0796-rotate-string/README.md) | Easy | Solved | 1 | cpp | 2026-07-02 |
 | 921 | [Minimum Add to Make Parentheses Valid](../String/0921-minimum-add-to-make-parentheses-valid/README.md) | Medium | Solved | 2 | cpp, python | 2025-08-03 |
 | 1003 | [Check If Word Is Valid After Substitutions](../String/1003-check-if-word-is-valid-after-substitutions/README.md) | Medium | Solved | 1 | cpp | 2026-04-07 |
 | 1021 | [Remove Outermost Parentheses](../String/1021-remove-outermost-parentheses/README.md) | Easy | Solved | 3 | cpp | 2026-07-02 |
+| 1081 | [Smallest Subsequence of Distinct Characters](../String/1081-smallest-subsequence-of-distinct-characters/README.md) | Medium | Solved | 2 | cpp | 2026-07-19 |
 | 1456 | [Maximum Number of Vowels in a Substring of Given Length](../String/1456-maximum-number-of-vowels-in-a-substring-of-given-length/README.md) | Medium | Solved | 1 | cpp | 2026-03-14 |
 | 1614 | [Maximum Nesting Depth of the Parentheses](../String/1614-maximum-nesting-depth-of-the-parentheses/README.md) | Easy | Solved | 1 | cpp | 2026-07-05 |
 | 1678 | [Goal Parser Interpretation](../String/1678-goal-parser-interpretation/README.md) | Easy | Solved | 1 | cpp | 2025-12-21 |
@@ -26,6 +28,7 @@
 | 2609 | [Find the Longest Balanced Substring of a Binary String](../String/2609-find-the-longest-balanced-substring-of-a-binary-string/README.md) | Easy | Solved | 1 | c | 2025-08-02 |
 | 2833 | [Furthest Point From Origin](../String/2833-furthest-point-from-origin/README.md) | Easy | Solved | 1 | cpp | 2026-04-24 |
 | 2839 | [Check if Strings Can be Made Equal With Operations I](../String/2839-check-if-strings-can-be-made-equal-with-operations-i/README.md) | Easy | Solved | 1 | cpp | 2026-03-29 |
+| 3499 | [Maximize Active Section with Trade I](../String/3499-maximize-active-section-with-trade-i/README.md) | Medium | Solved | 1 | cpp | 2026-07-21 |
 | 3582 | [Generate Tag for Video Caption](../String/3582-generate-tag-for-video-caption/README.md) | Easy | Solved | 1 | c | 2025-08-09 |
 | 3707 | [Equal Score Substrings](../String/3707-equal-score-substrings/README.md) | Easy | Solved | 1 | c | 2025-10-11 |
 
@@ -39,6 +42,8 @@ Filed under their main topic, but they use this one too.
 | 5 | [Longest Palindromic Substring](../Two-Pointers/0005-longest-palindromic-substring/README.md) | Two Pointers | Medium | Solved |
 | 13 | [Roman to Integer](../Hash-Table/0013-roman-to-integer/README.md) | Hash Table | Easy | Solved |
 | 14 | [Longest Common Prefix](../Array/0014-longest-common-prefix/README.md) | Array | Easy | Solved |
+| 17 | [Letter Combinations of a Phone Number](../Hash-Table/0017-letter-combinations-of-a-phone-number/README.md) | Hash Table | Medium | Solved |
+| 79 | [Word Search](../Array/0079-word-search/README.md) | Array | Medium | Solved |
 | 125 | [Valid Palindrome](../Two-Pointers/0125-valid-palindrome/README.md) | Two Pointers | Easy | Solved |
 | 151 | [Reverse Words in a String](../Two-Pointers/0151-reverse-words-in-a-string/README.md) | Two Pointers | Medium | Solved |
 | 205 | [Isomorphic Strings](../Hash-Table/0205-isomorphic-strings/README.md) | Hash Table | Easy | Solved |

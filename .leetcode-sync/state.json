@@ -4138,6 +4138,280 @@
       "submissions": [
         {"id":2068543853,"status":"Accepted","lang":"cpp","timestamp":1784115403,"runtime":"4 ms","memory":"14 MB"}
       ]
+    },
+    "combination-sum-ii": {
+      "id": "40",
+      "title": "Combination Sum II",
+      "slug": "combination-sum-ii",
+      "difficulty": "Medium",
+      "tags": ["Array","Backtracking"],
+      "topic": "Array",
+      "dir": "Array/0040-combination-sum-ii",
+      "first_attempt_at": 1784116304,
+      "last_attempt_at": 1784116304,
+      "solved_at": 1784116304,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2068556986,"status":"Accepted","lang":"cpp","timestamp":1784116304,"runtime":"0 ms","memory":"14 MB"}
+      },
+      "submissions": [
+        {"id":2068556986,"status":"Accepted","lang":"cpp","timestamp":1784116304,"runtime":"0 ms","memory":"14 MB"}
+      ]
+    },
+    "subsets-ii": {
+      "id": "90",
+      "title": "Subsets II",
+      "slug": "subsets-ii",
+      "difficulty": "Medium",
+      "tags": ["Array","Backtracking","Bit Manipulation"],
+      "topic": "Array",
+      "dir": "Array/0090-subsets-ii",
+      "first_attempt_at": 1784224738,
+      "last_attempt_at": 1784224738,
+      "solved_at": 1784224738,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2070264457,"status":"Accepted","lang":"cpp","timestamp":1784224738,"runtime":"0 ms","memory":"10.4 MB"}
+      },
+      "submissions": [
+        {"id":2070264457,"status":"Accepted","lang":"cpp","timestamp":1784224738,"runtime":"0 ms","memory":"10.4 MB"}
+      ]
+    },
+    "combination-sum-iii": {
+      "id": "216",
+      "title": "Combination Sum III",
+      "slug": "combination-sum-iii",
+      "difficulty": "Medium",
+      "tags": ["Array","Backtracking"],
+      "topic": "Array",
+      "dir": "Array/0216-combination-sum-iii",
+      "first_attempt_at": 1784226292,
+      "last_attempt_at": 1784226292,
+      "solved_at": 1784226292,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2070298988,"status":"Accepted","lang":"cpp","timestamp":1784226292,"runtime":"3 ms","memory":"9.2 MB"}
+      },
+      "submissions": [
+        {"id":2070298988,"status":"Accepted","lang":"cpp","timestamp":1784226292,"runtime":"3 ms","memory":"9.2 MB"}
+      ]
+    },
+    "letter-combinations-of-a-phone-number": {
+      "id": "17",
+      "title": "Letter Combinations of a Phone Number",
+      "slug": "letter-combinations-of-a-phone-number",
+      "difficulty": "Medium",
+      "tags": ["Hash Table","String","Backtracking"],
+      "topic": "Hash Table",
+      "dir": "Hash-Table/0017-letter-combinations-of-a-phone-number",
+      "first_attempt_at": 1784228321,
+      "last_attempt_at": 1786910977,
+      "solved_at": 1784228321,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2109448512,"status":"Accepted","lang":"cpp","timestamp":1786910977,"runtime":"0 ms","memory":"9.7 MB"}
+      },
+      "submissions": [
+        {"id":2070333681,"status":"Accepted","lang":"cpp","timestamp":1784228321,"runtime":null,"memory":null},
+        {"id":2109448512,"status":"Accepted","lang":"cpp","timestamp":1786910977,"runtime":"0 ms","memory":"9.7 MB"}
+      ]
+    },
+    "word-search": {
+      "id": "79",
+      "title": "Word Search",
+      "slug": "word-search",
+      "difficulty": "Medium",
+      "tags": ["Array","String","Backtracking","Depth-First Search","Matrix"],
+      "topic": "Array",
+      "dir": "Array/0079-word-search",
+      "first_attempt_at": 1784311576,
+      "last_attempt_at": 1784311576,
+      "solved_at": 1784311576,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2071455163,"status":"Accepted","lang":"cpp","timestamp":1784311576,"runtime":"199 ms","memory":"10.3 MB"}
+      },
+      "submissions": [
+        {"id":2071455163,"status":"Accepted","lang":"cpp","timestamp":1784311576,"runtime":"199 ms","memory":"10.3 MB"}
+      ]
+    },
+    "find-greatest-common-divisor-of-array": {
+      "id": "1979",
+      "title": "Find Greatest Common Divisor of Array",
+      "slug": "find-greatest-common-divisor-of-array",
+      "difficulty": "Easy",
+      "tags": ["Array","Math","Number Theory","Euclidean Algorithm","Greatest Common Divisor"],
+      "topic": "Array",
+      "dir": "Array/1979-find-greatest-common-divisor-of-array",
+      "first_attempt_at": 1784393319,
+      "last_attempt_at": 1784393319,
+      "solved_at": 1784393319,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2072576056,"status":"Accepted","lang":"cpp","timestamp":1784393319,"runtime":"0 ms","memory":"16.3 MB"}
+      },
+      "submissions": [
+        {"id":2072576056,"status":"Accepted","lang":"cpp","timestamp":1784393319,"runtime":"0 ms","memory":"16.3 MB"}
+      ]
+    },
+    "smallest-subsequence-of-distinct-characters": {
+      "id": "1081",
+      "title": "Smallest Subsequence of Distinct Characters",
+      "slug": "smallest-subsequence-of-distinct-characters",
+      "difficulty": "Medium",
+      "tags": ["String","Stack","Greedy","Monotonic Stack"],
+      "topic": "String",
+      "dir": "String/1081-smallest-subsequence-of-distinct-characters",
+      "first_attempt_at": 1784478134,
+      "last_attempt_at": 1787987087,
+      "solved_at": 1784478134,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2123564158,"status":"Accepted","lang":"cpp","timestamp":1787987087,"runtime":"0 ms","memory":"8.6 MB"}
+      },
+      "submissions": [
+        {"id":2073675480,"status":"Accepted","lang":"cpp","timestamp":1784478134,"runtime":null,"memory":null},
+        {"id":2123564158,"status":"Accepted","lang":"cpp","timestamp":1787987087,"runtime":"0 ms","memory":"8.6 MB"}
+      ]
+    },
+    "remove-duplicate-letters": {
+      "id": "316",
+      "title": "Remove Duplicate Letters",
+      "slug": "remove-duplicate-letters",
+      "difficulty": "Medium",
+      "tags": ["String","Stack","Greedy","Monotonic Stack"],
+      "topic": "String",
+      "dir": "String/0316-remove-duplicate-letters",
+      "first_attempt_at": 1784478164,
+      "last_attempt_at": 1787987060,
+      "solved_at": 1784478164,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2123563755,"status":"Accepted","lang":"cpp","timestamp":1787987060,"runtime":"0 ms","memory":"9.2 MB"}
+      },
+      "submissions": [
+        {"id":2073676085,"status":"Accepted","lang":"cpp","timestamp":1784478164,"runtime":null,"memory":null},
+        {"id":2123563755,"status":"Accepted","lang":"cpp","timestamp":1787987060,"runtime":"0 ms","memory":"9.2 MB"}
+      ]
+    },
+    "shift-2d-grid": {
+      "id": "1260",
+      "title": "Shift 2D Grid",
+      "slug": "shift-2d-grid",
+      "difficulty": "Easy",
+      "tags": ["Array","Matrix","Simulation"],
+      "topic": "Array",
+      "dir": "Array/1260-shift-2d-grid",
+      "first_attempt_at": 1784578790,
+      "last_attempt_at": 1784578790,
+      "solved_at": 1784578790,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2075067191,"status":"Accepted","lang":"cpp","timestamp":1784578790,"runtime":"8 ms","memory":"18.7 MB"}
+      },
+      "submissions": [
+        {"id":2075067191,"status":"Accepted","lang":"cpp","timestamp":1784578790,"runtime":"8 ms","memory":"18.7 MB"}
+      ]
+    },
+    "maximize-active-section-with-trade-i": {
+      "id": "3499",
+      "title": "Maximize Active Section with Trade I",
+      "slug": "maximize-active-section-with-trade-i",
+      "difficulty": "Medium",
+      "tags": ["String","Enumeration"],
+      "topic": "String",
+      "dir": "String/3499-maximize-active-section-with-trade-i",
+      "first_attempt_at": 1784646337,
+      "last_attempt_at": 1784646337,
+      "solved_at": 1784646337,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2075977385,"status":"Accepted","lang":"cpp","timestamp":1784646337,"runtime":"132 ms","memory":"175.9 MB"}
+      },
+      "submissions": [
+        {"id":2075977385,"status":"Accepted","lang":"cpp","timestamp":1784646337,"runtime":"132 ms","memory":"175.9 MB"}
+      ]
+    },
+    "number-of-unique-xor-triplets-i": {
+      "id": "3513",
+      "title": "Number of Unique XOR Triplets I",
+      "slug": "number-of-unique-xor-triplets-i",
+      "difficulty": "Medium",
+      "tags": ["Array","Math","Bit Manipulation"],
+      "topic": "Array",
+      "dir": "Array/3513-number-of-unique-xor-triplets-i",
+      "first_attempt_at": 1784826020,
+      "last_attempt_at": 1784826020,
+      "solved_at": 1784826020,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2078693243,"status":"Accepted","lang":"cpp","timestamp":1784826020,"runtime":"0 ms","memory":"199.1 MB"}
+      },
+      "submissions": [
+        {"id":2078693243,"status":"Accepted","lang":"cpp","timestamp":1784826020,"runtime":"0 ms","memory":"199.1 MB"}
+      ]
+    },
+    "number-of-unique-xor-triplets-ii": {
+      "id": "3514",
+      "title": "Number of Unique XOR Triplets II",
+      "slug": "number-of-unique-xor-triplets-ii",
+      "difficulty": "Medium",
+      "tags": ["Array","Math","Bit Manipulation","Enumeration"],
+      "topic": "Array",
+      "dir": "Array/3514-number-of-unique-xor-triplets-ii",
+      "first_attempt_at": 1784888402,
+      "last_attempt_at": 1784888402,
+      "solved_at": 1784888402,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2079442780,"status":"Accepted","lang":"cpp","timestamp":1784888402,"runtime":"629 ms","memory":"35.4 MB"}
+      },
+      "submissions": [
+        {"id":2079442780,"status":"Accepted","lang":"cpp","timestamp":1784888402,"runtime":"629 ms","memory":"35.4 MB"}
+      ]
+    },
+    "maximum-product-of-two-digits": {
+      "id": "3536",
+      "title": "Maximum Product of Two Digits",
+      "slug": "maximum-product-of-two-digits",
+      "difficulty": "Easy",
+      "tags": ["Math","Sorting"],
+      "topic": "Math",
+      "dir": "Math/3536-maximum-product-of-two-digits",
+      "first_attempt_at": 1784995021,
+      "last_attempt_at": 1784995072,
+      "solved_at": 1784995021,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2080936998,"status":"Accepted","lang":"cpp","timestamp":1784995072,"runtime":"0 ms","memory":"8.6 MB"}
+      },
+      "submissions": [
+        {"id":2080936075,"status":"Accepted","lang":"cpp","timestamp":1784995021,"runtime":null,"memory":null},
+        {"id":2080936998,"status":"Accepted","lang":"cpp","timestamp":1784995072,"runtime":"0 ms","memory":"8.6 MB"}
+      ]
+    },
+    "maximum-product-of-three-numbers": {
+      "id": "628",
+      "title": "Maximum Product of Three Numbers",
+      "slug": "maximum-product-of-three-numbers",
+      "difficulty": "Easy",
+      "tags": ["Array","Math","Sorting"],
+      "topic": "Array",
+      "dir": "Array/0628-maximum-product-of-three-numbers",
+      "first_attempt_at": 1785090683,
+      "last_attempt_at": 1785090683,
+      "solved_at": 1785090683,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2082463383,"status":"Accepted","lang":"cpp","timestamp":1785090683,"runtime":"8 ms","memory":"31.7 MB"}
+      },
+      "submissions": [
+        {"id":2082463383,"status":"Accepted","lang":"cpp","timestamp":1785090683,"runtime":"8 ms","memory":"31.7 MB"}
+      ]
+    },
+    "maximum-product-of-two-elements-in-an-array": {
+      "id": "1464",
+      "title": "Maximum Product of Two Elements in an Array",
+      "slug": "maximum-product-of-two-elements-in-an-array",
+      "difficulty": "Easy",
+      "tags": ["Array","Sorting","Heap (Priority Queue)"],
+      "topic": "Array",
+      "dir": "Array/1464-maximum-product-of-two-elements-in-an-array",
+      "first_attempt_at": 1785140995,
+      "last_attempt_at": 1785140995,
+      "solved_at": 1785140995,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2083069707,"status":"Accepted","lang":"cpp","timestamp":1785140995,"runtime":"3 ms","memory":"13.4 MB"}
+      },
+      "submissions": [
+        {"id":2083069707,"status":"Accepted","lang":"cpp","timestamp":1785140995,"runtime":"3 ms","memory":"13.4 MB"}
+      ]
     }
   }
 }

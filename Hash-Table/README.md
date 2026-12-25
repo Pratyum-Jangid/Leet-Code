@@ -4,12 +4,13 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 17 | 17 | 0 | 6 | 11 | 0 |
+| 18 | 18 | 0 | 6 | 12 | 0 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
 | 3 | [Longest Substring Without Repeating Characters](../Hash-Table/0003-longest-substring-without-repeating-characters/README.md) | Medium | Solved | 2 | c, cpp | 2025-07-16 |
 | 13 | [Roman to Integer](../Hash-Table/0013-roman-to-integer/README.md) | Easy | Solved | 2 | cpp | 2026-03-31 |
+| 17 | [Letter Combinations of a Phone Number](../Hash-Table/0017-letter-combinations-of-a-phone-number/README.md) | Medium | Solved | 2 | cpp | 2026-07-17 |
 | 138 | [Copy List with Random Pointer](../Hash-Table/0138-copy-list-with-random-pointer/README.md) | Medium | Solved | 1 | cpp | 2026-07-11 |
 | 141 | [Linked List Cycle](../Hash-Table/0141-linked-list-cycle/README.md) | Easy | Solved | 1 | cpp | 2026-07-08 |
 | 142 | [Linked List Cycle II](../Hash-Table/0142-linked-list-cycle-ii/README.md) | Medium | Solved | 1 | cpp | 2026-07-08 |

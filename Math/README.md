@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 17 | 17 | 0 | 10 | 7 | 0 |
+| 18 | 18 | 0 | 11 | 7 | 0 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | 1344 | [Angle Between Hands of a Clock](../Math/1344-angle-between-hands-of-a-clock/README.md) | Medium | Solved | 1 | cpp | 2026-06-18 |
 | 1903 | [Largest Odd Number in String](../Math/1903-largest-odd-number-in-string/README.md) | Easy | Solved | 1 | cpp | 2026-07-02 |
 | 3370 | [Smallest Number With All Set Bits](../Math/3370-smallest-number-with-all-set-bits/README.md) | Easy | Solved | 2 | c | 2025-10-29 |
+| 3536 | [Maximum Product of Two Digits](../Math/3536-maximum-product-of-two-digits/README.md) | Easy | Solved | 2 | cpp | 2026-07-25 |
 | 3622 | [Check Divisibility by Digit Sum and Product](../Math/3622-check-divisibility-by-digit-sum-and-product/README.md) | Easy | Solved | 2 | c | 2025-07-20 |
 | 3658 | [GCD of Odd and Even Sums](../Math/3658-gcd-of-odd-and-even-sums/README.md) | Easy | Solved | 1 | cpp | 2026-07-15 |
 | 3751 | [Total Waviness of Numbers in Range I](../Math/3751-total-waviness-of-numbers-in-range-i/README.md) | Medium | Solved | 1 | cpp | 2026-06-05 |
@@ -36,13 +37,17 @@ Filed under their main topic, but they use this one too.
 | 13 | [Roman to Integer](../Hash-Table/0013-roman-to-integer/README.md) | Hash Table | Easy | Solved |
 | 48 | [Rotate Image](../Array/0048-rotate-image/README.md) | Array | Medium | Solved |
 | 189 | [Rotate Array](../Array/0189-rotate-array/README.md) | Array | Medium | Solved |
+| 628 | [Maximum Product of Three Numbers](../Array/0628-maximum-product-of-three-numbers/README.md) | Array | Easy | Solved |
 | 1248 | [Count Number of Nice Subarrays](../Array/1248-count-number-of-nice-subarrays/README.md) | Array | Medium | Solved |
+| 1979 | [Find Greatest Common Divisor of Array](../Array/1979-find-greatest-common-divisor-of-array/README.md) | Array | Easy | Solved |
 | 2110 | [Number of Smooth Descent Periods of a Stock](../Array/2110-number-of-smooth-descent-periods-of-a-stock/README.md) | Array | Medium | Solved |
 | 2348 | [Number of Zero-Filled Subarrays](../Array/2348-number-of-zero-filled-subarrays/README.md) | Array | Medium | Solved |
 | 2598 | [Smallest Missing Non-negative Integer After Operations](../Array/2598-smallest-missing-non-negative-integer-after-operations/README.md) | Array | Medium | Solved |
 | 2654 | [Minimum Number of Operations to Make All Array Elements Equal to 1](../Array/2654-minimum-number-of-operations-to-make-all-array-elements-equal-to-1/README.md) | Array | Medium | Solved |
 | 2946 | [Matrix Similarity After Cyclic Shifts](../Array/2946-matrix-similarity-after-cyclic-shifts/README.md) | Array | Easy | Solved |
 | 3289 | [The Two Sneaky Numbers of Digitville](../Array/3289-the-two-sneaky-numbers-of-digitville/README.md) | Array | Easy | Solved |
+| 3513 | [Number of Unique XOR Triplets I](../Array/3513-number-of-unique-xor-triplets-i/README.md) | Array | Medium | Solved |
+| 3514 | [Number of Unique XOR Triplets II](../Array/3514-number-of-unique-xor-triplets-ii/README.md) | Array | Medium | Solved |
 | 3589 | [Count Prime-Gap Balanced Subarrays](../Array/3589-count-prime-gap-balanced-subarrays/README.md) | Array | Medium | Solved |
 | 3732 | [Maximum Product of Three Elements After One Replacement](../Array/3732-maximum-product-of-three-elements-after-one-replacement/README.md) | Array | Medium | Solved |
 | 3867 | [Sum of GCD of Formed Pairs](../Array/3867-sum-of-gcd-of-formed-pairs/README.md) | Array | Medium | Solved |
