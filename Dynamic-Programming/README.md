@@ -45,3 +45,4 @@ Filed under their main topic, but they use this one too.
 | 3302 | [Find the Lexicographically Smallest Valid Sequence](../Two-Pointers/3302-find-the-lexicographically-smallest-valid-sequence/README.md) | Two Pointers | Medium | Solved |
 | 3751 | [Total Waviness of Numbers in Range I](../Math/3751-total-waviness-of-numbers-in-range-i/README.md) | Math | Medium | Solved |
 | 3882 | [Minimum XOR Path in a Grid](../Array/3882-minimum-xor-path-in-a-grid/README.md) | Array | Medium | Solved |
+| 4050 | [Minimum Days to Score Exactly N Points](../Math/4050-minimum-days-to-score-exactly-n-points/README.md) | Math | Medium | Solved |

@@ -51,6 +51,7 @@ Filed under their main topic, but they use this one too.
 | 13 | [Roman to Integer](../Hash-Table/0013-roman-to-integer/README.md) | Hash Table | Easy | Solved |
 | 14 | [Longest Common Prefix](../Array/0014-longest-common-prefix/README.md) | Array | Easy | Solved |
 | 17 | [Letter Combinations of a Phone Number](../Hash-Table/0017-letter-combinations-of-a-phone-number/README.md) | Hash Table | Medium | Solved |
+| 76 | [Minimum Window Substring](../Hash-Table/0076-minimum-window-substring/README.md) | Hash Table | Hard | Solved |
 | 79 | [Word Search](../Array/0079-word-search/README.md) | Array | Medium | Solved |
 | 125 | [Valid Palindrome](../Two-Pointers/0125-valid-palindrome/README.md) | Two Pointers | Easy | Solved |
 | 151 | [Reverse Words in a String](../Two-Pointers/0151-reverse-words-in-a-string/README.md) | Two Pointers | Medium | Solved |
@@ -65,6 +66,7 @@ Filed under their main topic, but they use this one too.
 | 383 | [Ransom Note](../Hash-Table/0383-ransom-note/README.md) | Hash Table | Easy | Solved |
 | 392 | [Is Subsequence](../Two-Pointers/0392-is-subsequence/README.md) | Two Pointers | Easy | Solved |
 | 405 | [Convert a Number to Hexadecimal](../Math/0405-convert-a-number-to-hexadecimal/README.md) | Math | Easy | Solved |
+| 424 | [Longest Repeating Character Replacement](../Hash-Table/0424-longest-repeating-character-replacement/README.md) | Hash Table | Medium | Solved |
 | 438 | [Find All Anagrams in a String](../Hash-Table/0438-find-all-anagrams-in-a-string/README.md) | Hash Table | Medium | Solved |
 | 443 | [String Compression](../Two-Pointers/0443-string-compression/README.md) | Two Pointers | Medium | Solved |
 | 451 | [Sort Characters By Frequency](../Hash-Table/0451-sort-characters-by-frequency/README.md) | Hash Table | Medium | Solved |

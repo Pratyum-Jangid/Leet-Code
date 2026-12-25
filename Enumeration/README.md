@@ -18,8 +18,10 @@ Filed under their main topic, but they use this one too.
 | --- | --- | --- | --- | --- |
 | 204 | [Count Primes](../Array/0204-count-primes/README.md) | Array | Medium | Solved |
 | 845 | [Longest Mountain in Array](../Array/0845-longest-mountain-in-array/README.md) | Array | Medium | Solved |
+| 1863 | [Sum of All Subset XOR Totals](../Array/1863-sum-of-all-subset-xor-totals/README.md) | Array | Easy | Solved |
 | 3010 | [Divide an Array Into Subarrays With Minimum Cost I](../Array/3010-divide-an-array-into-subarrays-with-minimum-cost-i/README.md) | Array | Easy | Solved |
 | 3345 | [Smallest Divisible Digit Product I](../Math/3345-smallest-divisible-digit-product-i/README.md) | Math | Easy | Solved |
+| 3483 | [Unique 3-Digit Even Numbers](../Array/3483-unique-3-digit-even-numbers/README.md) | Array | Easy | Solved |
 | 3499 | [Maximize Active Section with Trade I](../String/3499-maximize-active-section-with-trade-i/README.md) | String | Medium | Solved |
 | 3514 | [Number of Unique XOR Triplets II](../Array/3514-number-of-unique-xor-triplets-ii/README.md) | Array | Medium | Solved |
 | 3751 | [Total Waviness of Numbers in Range I](../Math/3751-total-waviness-of-numbers-in-range-i/README.md) | Math | Medium | Solved |

@@ -4,13 +4,14 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 25 | 25 | 0 | 9 | 16 | 0 |
+| 27 | 27 | 0 | 9 | 17 | 1 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
 | 3 | [Longest Substring Without Repeating Characters](../Hash-Table/0003-longest-substring-without-repeating-characters/README.md) | Medium | Solved | 2 | c, cpp | 2025-07-16 |
 | 13 | [Roman to Integer](../Hash-Table/0013-roman-to-integer/README.md) | Easy | Solved | 2 | cpp | 2026-03-31 |
 | 17 | [Letter Combinations of a Phone Number](../Hash-Table/0017-letter-combinations-of-a-phone-number/README.md) | Medium | Solved | 2 | cpp | 2026-07-17 |
+| 76 | [Minimum Window Substring](../Hash-Table/0076-minimum-window-substring/README.md) | Hard | Solved | 1 | cpp | 2026-09-14 |
 | 138 | [Copy List with Random Pointer](../Hash-Table/0138-copy-list-with-random-pointer/README.md) | Medium | Solved | 1 | cpp | 2026-07-11 |
 | 141 | [Linked List Cycle](../Hash-Table/0141-linked-list-cycle/README.md) | Easy | Solved | 1 | cpp | 2026-07-08 |
 | 142 | [Linked List Cycle II](../Hash-Table/0142-linked-list-cycle-ii/README.md) | Medium | Solved | 1 | cpp | 2026-07-08 |
@@ -20,6 +21,7 @@
 | 242 | [Valid Anagram](../Hash-Table/0242-valid-anagram/README.md) | Easy | Solved | 1 | cpp | 2026-07-02 |
 | 355 | [Design Twitter](../Hash-Table/0355-design-twitter/README.md) | Medium | Solved | 1 | cpp | 2026-03-31 |
 | 383 | [Ransom Note](../Hash-Table/0383-ransom-note/README.md) | Easy | Solved | 1 | cpp | 2026-08-28 |
+| 424 | [Longest Repeating Character Replacement](../Hash-Table/0424-longest-repeating-character-replacement/README.md) | Medium | Solved | 1 | cpp | 2026-09-13 |
 | 438 | [Find All Anagrams in a String](../Hash-Table/0438-find-all-anagrams-in-a-string/README.md) | Medium | Solved | 1 | cpp | 2026-08-25 |
 | 451 | [Sort Characters By Frequency](../Hash-Table/0451-sort-characters-by-frequency/README.md) | Medium | Solved | 2 | cpp | 2025-11-11 |
 | 567 | [Permutation in String](../Hash-Table/0567-permutation-in-string/README.md) | Medium | Solved | 1 | cpp | 2026-08-25 |
@@ -50,6 +52,7 @@ Filed under their main topic, but they use this one too.
 | 496 | [Next Greater Element I](../Array/0496-next-greater-element-i/README.md) | Array | Easy | Solved |
 | 560 | [Subarray Sum Equals K](../Array/0560-subarray-sum-equals-k/README.md) | Array | Medium | Solved |
 | 888 | [Fair Candy Swap](../Array/0888-fair-candy-swap/README.md) | Array | Easy | Solved |
+| 904 | [Fruit Into Baskets](../Array/0904-fruit-into-baskets/README.md) | Array | Medium | Solved |
 | 929 | [Unique Email Addresses](../Array/0929-unique-email-addresses/README.md) | Array | Easy | Solved |
 | 930 | [Binary Subarrays With Sum](../Array/0930-binary-subarrays-with-sum/README.md) | Array | Medium | Solved |
 | 1110 | [Delete Nodes And Return Forest](../Array/1110-delete-nodes-and-return-forest/README.md) | Array | Medium | Solved |
@@ -71,6 +74,7 @@ Filed under their main topic, but they use this one too.
 | 3289 | [The Two Sneaky Numbers of Digitville](../Array/3289-the-two-sneaky-numbers-of-digitville/README.md) | Array | Easy | Solved |
 | 3318 | [Find X-Sum of All K-Long Subarrays I](../Array/3318-find-x-sum-of-all-k-long-subarrays-i/README.md) | Array | Easy | Solved |
 | 3471 | [Find the Largest Almost Missing Integer](../Array/3471-find-the-largest-almost-missing-integer/README.md) | Array | Easy | Solved |
+| 3483 | [Unique 3-Digit Even Numbers](../Array/3483-unique-3-digit-even-numbers/README.md) | Array | Easy | Solved |
 | 3487 | [Maximum Unique Subarray Sum After Deletion](../Array/3487-maximum-unique-subarray-sum-after-deletion/README.md) | Array | Easy | Solved |
 | 3488 | [Closest Equal Element Queries](../Array/3488-closest-equal-element-queries/README.md) | Array | Medium | Solved |
 | 3507 | [Minimum Pair Removal to Sort Array I](../Array/3507-minimum-pair-removal-to-sort-array-i/README.md) | Array | Easy | Solved |
@@ -82,3 +86,5 @@ Filed under their main topic, but they use this one too.
 | 3741 | [Minimum Distance Between Three Equal Elements II](../Array/3741-minimum-distance-between-three-equal-elements-ii/README.md) | Array | Medium | Solved |
 | 3866 | [First Unique Even Element](../Array/3866-first-unique-even-element/README.md) | Array | Easy | Solved |
 | 3868 | [Minimum Cost to Equalize Arrays Using Swaps](../Array/3868-minimum-cost-to-equalize-arrays-using-swaps/README.md) | Array | Medium | Solved |
+| 4048 | [Count Values With Equally Spaced Occurrences I](../Array/4048-count-values-with-equally-spaced-occurrences-i/README.md) | Array | Easy | Solved |
+| 4049 | [Count Values With Equally Spaced Occurrences II](../Array/4049-count-values-with-equally-spaced-occurrences-ii/README.md) | Array | Medium | Solved |

@@ -6321,6 +6321,276 @@
       "submissions": [
         {"id":2137548422,"status":"Accepted","lang":"cpp","timestamp":1789048629,"runtime":"5 ms","memory":"15.8 MB"}
       ]
+    },
+    "number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold": {
+      "id": "1343",
+      "title": "Number of Sub-arrays of Size K and Average Greater than or Equal to Threshold",
+      "slug": "number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold",
+      "difficulty": "Medium",
+      "tags": ["Array","Sliding Window"],
+      "topic": "Array",
+      "dir": "Array/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold",
+      "first_attempt_at": 1789049539,
+      "last_attempt_at": 1789049539,
+      "solved_at": 1789049539,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2137563806,"status":"Accepted","lang":"cpp","timestamp":1789049539,"runtime":"0 ms","memory":"59.1 MB"}
+      },
+      "submissions": [
+        {"id":2137563806,"status":"Accepted","lang":"cpp","timestamp":1789049539,"runtime":"0 ms","memory":"59.1 MB"}
+      ]
+    },
+    "minimum-size-subarray-sum": {
+      "id": "209",
+      "title": "Minimum Size Subarray Sum",
+      "slug": "minimum-size-subarray-sum",
+      "difficulty": "Medium",
+      "tags": ["Array","Binary Search","Sliding Window","Prefix Sum"],
+      "topic": "Array",
+      "dir": "Array/0209-minimum-size-subarray-sum",
+      "first_attempt_at": 1789050686,
+      "last_attempt_at": 1789050686,
+      "solved_at": 1789050686,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2137583786,"status":"Accepted","lang":"cpp","timestamp":1789050686,"runtime":"0 ms","memory":"42 MB"}
+      },
+      "submissions": [
+        {"id":2137583786,"status":"Accepted","lang":"cpp","timestamp":1789050686,"runtime":"0 ms","memory":"42 MB"}
+      ]
+    },
+    "concatenation-of-array": {
+      "id": "1929",
+      "title": "Concatenation of Array",
+      "slug": "concatenation-of-array",
+      "difficulty": "Easy",
+      "tags": ["Array","Simulation"],
+      "topic": "Array",
+      "dir": "Array/1929-concatenation-of-array",
+      "first_attempt_at": 1789068705,
+      "last_attempt_at": 1789068705,
+      "solved_at": 1789068705,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2137910695,"status":"Accepted","lang":"cpp","timestamp":1789068705,"runtime":"4 ms","memory":"17.3 MB"}
+      },
+      "submissions": [
+        {"id":2137910695,"status":"Accepted","lang":"cpp","timestamp":1789068705,"runtime":"4 ms","memory":"17.3 MB"}
+      ]
+    },
+    "sum-of-all-subset-xor-totals": {
+      "id": "1863",
+      "title": "Sum of All Subset XOR Totals",
+      "slug": "sum-of-all-subset-xor-totals",
+      "difficulty": "Easy",
+      "tags": ["Array","Math","Backtracking","Bit Manipulation","Combinatorics","Enumeration"],
+      "topic": "Array",
+      "dir": "Array/1863-sum-of-all-subset-xor-totals",
+      "first_attempt_at": 1789069285,
+      "last_attempt_at": 1789069285,
+      "solved_at": 1789069285,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2137917163,"status":"Accepted","lang":"cpp","timestamp":1789069285,"runtime":"0 ms","memory":"9.3 MB"}
+      },
+      "submissions": [
+        {"id":2137917163,"status":"Accepted","lang":"cpp","timestamp":1789069285,"runtime":"0 ms","memory":"9.3 MB"}
+      ]
+    },
+    "convert-the-temperature": {
+      "id": "2469",
+      "title": "Convert the Temperature",
+      "slug": "convert-the-temperature",
+      "difficulty": "Easy",
+      "tags": ["Math"],
+      "topic": "Math",
+      "dir": "Math/2469-convert-the-temperature",
+      "first_attempt_at": 1789069346,
+      "last_attempt_at": 1789069346,
+      "solved_at": 1789069346,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2137917797,"status":"Accepted","lang":"cpp","timestamp":1789069346,"runtime":"0 ms","memory":"8.4 MB"}
+      },
+      "submissions": [
+        {"id":2137917797,"status":"Accepted","lang":"cpp","timestamp":1789069346,"runtime":"0 ms","memory":"8.4 MB"}
+      ]
+    },
+    "strictly-palindromic-number": {
+      "id": "2396",
+      "title": "Strictly Palindromic Number",
+      "slug": "strictly-palindromic-number",
+      "difficulty": "Medium",
+      "tags": ["Math","Two Pointers","Brainteaser"],
+      "topic": "Math",
+      "dir": "Math/2396-strictly-palindromic-number",
+      "first_attempt_at": 1789069752,
+      "last_attempt_at": 1789069752,
+      "solved_at": 1789069752,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2137922116,"status":"Accepted","lang":"cpp","timestamp":1789069752,"runtime":"0 ms","memory":"7.7 MB"}
+      },
+      "submissions": [
+        {"id":2137922116,"status":"Accepted","lang":"cpp","timestamp":1789069752,"runtime":"0 ms","memory":"7.7 MB"}
+      ]
+    },
+    "unique-3-digit-even-numbers": {
+      "id": "3483",
+      "title": "Unique 3-Digit Even Numbers",
+      "slug": "unique-3-digit-even-numbers",
+      "difficulty": "Easy",
+      "tags": ["Array","Hash Table","Recursion","Enumeration"],
+      "topic": "Array",
+      "dir": "Array/3483-unique-3-digit-even-numbers",
+      "first_attempt_at": 1789107045,
+      "last_attempt_at": 1789107045,
+      "solved_at": 1789107045,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2138233493,"status":"Accepted","lang":"cpp","timestamp":1789107045,"runtime":"71 ms","memory":"61.7 MB"}
+      },
+      "submissions": [
+        {"id":2138233493,"status":"Accepted","lang":"cpp","timestamp":1789107045,"runtime":"71 ms","memory":"61.7 MB"}
+      ]
+    },
+    "count-values-with-equally-spaced-occurrences-i": {
+      "id": "4048",
+      "title": "Count Values With Equally Spaced Occurrences I",
+      "slug": "count-values-with-equally-spaced-occurrences-i",
+      "difficulty": "Easy",
+      "tags": ["Array","Hash Table"],
+      "topic": "Array",
+      "dir": "Array/4048-count-values-with-equally-spaced-occurrences-i",
+      "first_attempt_at": 1789223864,
+      "last_attempt_at": 1789223864,
+      "solved_at": 1789223864,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2139588213,"status":"Accepted","lang":"cpp","timestamp":1789223864,"runtime":"19 ms","memory":"38 MB"}
+      },
+      "submissions": [
+        {"id":2139588213,"status":"Accepted","lang":"cpp","timestamp":1789223864,"runtime":"19 ms","memory":"38 MB"}
+      ]
+    },
+    "count-values-with-equally-spaced-occurrences-ii": {
+      "id": "4049",
+      "title": "Count Values With Equally Spaced Occurrences II",
+      "slug": "count-values-with-equally-spaced-occurrences-ii",
+      "difficulty": "Medium",
+      "tags": ["Array","Hash Table"],
+      "topic": "Array",
+      "dir": "Array/4049-count-values-with-equally-spaced-occurrences-ii",
+      "first_attempt_at": 1789224407,
+      "last_attempt_at": 1789224407,
+      "solved_at": 1789224407,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2139611446,"status":"Accepted","lang":"cpp","timestamp":1789224407,"runtime":"215 ms","memory":"293.8 MB"}
+      },
+      "submissions": [
+        {"id":2139611446,"status":"Accepted","lang":"cpp","timestamp":1789224407,"runtime":"215 ms","memory":"293.8 MB"}
+      ]
+    },
+    "minimum-days-to-score-exactly-n-points": {
+      "id": "4050",
+      "title": "Minimum Days to Score Exactly N Points",
+      "slug": "minimum-days-to-score-exactly-n-points",
+      "difficulty": "Medium",
+      "tags": ["Math","Dynamic Programming"],
+      "topic": "Math",
+      "dir": "Math/4050-minimum-days-to-score-exactly-n-points",
+      "first_attempt_at": 1789225814,
+      "last_attempt_at": 1789225814,
+      "solved_at": 1789225814,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2139664048,"status":"Accepted","lang":"cpp","timestamp":1789225814,"runtime":"230 ms","memory":"15.6 MB"}
+      },
+      "submissions": [
+        {"id":2139664048,"status":"Accepted","lang":"cpp","timestamp":1789225814,"runtime":"230 ms","memory":"15.6 MB"}
+      ]
+    },
+    "image-overlap": {
+      "id": "835",
+      "title": "Image Overlap",
+      "slug": "image-overlap",
+      "difficulty": "Medium",
+      "tags": ["Array","Matrix"],
+      "topic": "Array",
+      "dir": "Array/0835-image-overlap",
+      "first_attempt_at": 1789309586,
+      "last_attempt_at": 1789309586,
+      "solved_at": 1789309586,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2140690157,"status":"Accepted","lang":"cpp","timestamp":1789309586,"runtime":"143 ms","memory":"16.1 MB"}
+      },
+      "submissions": [
+        {"id":2140690157,"status":"Accepted","lang":"cpp","timestamp":1789309586,"runtime":"143 ms","memory":"16.1 MB"}
+      ]
+    },
+    "longest-repeating-character-replacement": {
+      "id": "424",
+      "title": "Longest Repeating Character Replacement",
+      "slug": "longest-repeating-character-replacement",
+      "difficulty": "Medium",
+      "tags": ["Hash Table","String","Sliding Window"],
+      "topic": "Hash Table",
+      "dir": "Hash-Table/0424-longest-repeating-character-replacement",
+      "first_attempt_at": 1789316407,
+      "last_attempt_at": 1789316407,
+      "solved_at": 1789316407,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2140787194,"status":"Accepted","lang":"cpp","timestamp":1789316407,"runtime":"0 ms","memory":"10.8 MB"}
+      },
+      "submissions": [
+        {"id":2140787194,"status":"Accepted","lang":"cpp","timestamp":1789316407,"runtime":"0 ms","memory":"10.8 MB"}
+      ]
+    },
+    "rectangle-overlap": {
+      "id": "836",
+      "title": "Rectangle Overlap",
+      "slug": "rectangle-overlap",
+      "difficulty": "Easy",
+      "tags": ["Math","Geometry"],
+      "topic": "Math",
+      "dir": "Math/0836-rectangle-overlap",
+      "first_attempt_at": 1789394159,
+      "last_attempt_at": 1789394159,
+      "solved_at": 1789394159,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2141619949,"status":"Accepted","lang":"cpp","timestamp":1789394159,"runtime":"0 ms","memory":"10 MB"}
+      },
+      "submissions": [
+        {"id":2141619949,"status":"Accepted","lang":"cpp","timestamp":1789394159,"runtime":"0 ms","memory":"10 MB"}
+      ]
+    },
+    "minimum-window-substring": {
+      "id": "76",
+      "title": "Minimum Window Substring",
+      "slug": "minimum-window-substring",
+      "difficulty": "Hard",
+      "tags": ["Hash Table","String","Sliding Window"],
+      "topic": "Hash Table",
+      "dir": "Hash-Table/0076-minimum-window-substring",
+      "first_attempt_at": 1789406525,
+      "last_attempt_at": 1789406525,
+      "solved_at": 1789406525,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2141826328,"status":"Accepted","lang":"cpp","timestamp":1789406525,"runtime":"15 ms","memory":"11.6 MB"}
+      },
+      "submissions": [
+        {"id":2141826328,"status":"Accepted","lang":"cpp","timestamp":1789406525,"runtime":"15 ms","memory":"11.6 MB"}
+      ]
+    },
+    "fruit-into-baskets": {
+      "id": "904",
+      "title": "Fruit Into Baskets",
+      "slug": "fruit-into-baskets",
+      "difficulty": "Medium",
+      "tags": ["Array","Hash Table","Sliding Window"],
+      "topic": "Array",
+      "dir": "Array/0904-fruit-into-baskets",
+      "first_attempt_at": 1789409238,
+      "last_attempt_at": 1789409238,
+      "solved_at": 1789409238,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2141879343,"status":"Accepted","lang":"cpp","timestamp":1789409238,"runtime":"23 ms","memory":"85 MB"}
+      },
+      "submissions": [
+        {"id":2141879343,"status":"Accepted","lang":"cpp","timestamp":1789409238,"runtime":"23 ms","memory":"85 MB"}
+      ]
     }
   }
 }

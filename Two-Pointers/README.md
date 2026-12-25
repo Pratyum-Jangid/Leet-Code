@@ -60,6 +60,7 @@ Filed under their main topic, but they use this one too.
 | 2130 | [Maximum Twin Sum of a Linked List](../Linked-List/2130-maximum-twin-sum-of-a-linked-list/README.md) | Linked List | Medium | Solved |
 | 2149 | [Rearrange Array Elements by Sign](../Array/2149-rearrange-array-elements-by-sign/README.md) | Array | Medium | Solved |
 | 2161 | [Partition Array According to Given Pivot](../Array/2161-partition-array-according-to-given-pivot/README.md) | Array | Medium | Solved |
+| 2396 | [Strictly Palindromic Number](../Math/2396-strictly-palindromic-number/README.md) | Math | Medium | Solved |
 | 3069 | [Distribute Elements Into Two Arrays I](../Array/3069-distribute-elements-into-two-arrays-i/README.md) | Array | Easy | Solved |
 | 3633 | [Earliest Finish Time for Land and Water Rides I](../Array/3633-earliest-finish-time-for-land-and-water-rides-i/README.md) | Array | Easy | Solved |
 | 3867 | [Sum of GCD of Formed Pairs](../Array/3867-sum-of-gcd-of-formed-pairs/README.md) | Array | Medium | Solved |

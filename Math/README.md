@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 33 | 33 | 0 | 18 | 13 | 2 |
+| 37 | 37 | 0 | 20 | 15 | 2 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -20,11 +20,14 @@
 | 390 | [Elimination Game](../Math/0390-elimination-game/README.md) | Medium | Solved | 1 | cpp | 2026-09-01 |
 | 405 | [Convert a Number to Hexadecimal](../Math/0405-convert-a-number-to-hexadecimal/README.md) | Easy | Solved | 1 | cpp | 2026-08-14 |
 | 509 | [Fibonacci Number](../Math/0509-fibonacci-number/README.md) | Easy | Solved | 1 | cpp | 2026-08-27 |
+| 836 | [Rectangle Overlap](../Math/0836-rectangle-overlap/README.md) | Easy | Solved | 1 | cpp | 2026-09-14 |
 | 837 | [New 21 Game](../Math/0837-new-21-game/README.md) | Medium | Solved | 1 | c | 2025-08-17 |
 | 1071 | [Greatest Common Divisor of Strings](../Math/1071-greatest-common-divisor-of-strings/README.md) | Easy | Solved | 1 | c | 2025-08-21 |
 | 1342 | [Number of Steps to Reduce a Number to Zero](../Math/1342-number-of-steps-to-reduce-a-number-to-zero/README.md) | Easy | Solved | 1 | cpp | 2026-08-13 |
 | 1344 | [Angle Between Hands of a Clock](../Math/1344-angle-between-hands-of-a-clock/README.md) | Medium | Solved | 1 | cpp | 2026-06-18 |
 | 1903 | [Largest Odd Number in String](../Math/1903-largest-odd-number-in-string/README.md) | Easy | Solved | 1 | cpp | 2026-07-02 |
+| 2396 | [Strictly Palindromic Number](../Math/2396-strictly-palindromic-number/README.md) | Medium | Solved | 1 | cpp | 2026-09-11 |
+| 2469 | [Convert the Temperature](../Math/2469-convert-the-temperature/README.md) | Easy | Solved | 1 | cpp | 2026-09-11 |
 | 3014 | [Minimum Number of Pushes to Type Word I](../Math/3014-minimum-number-of-pushes-to-type-word-i/README.md) | Easy | Solved | 1 | cpp | 2026-07-31 |
 | 3345 | [Smallest Divisible Digit Product I](../Math/3345-smallest-divisible-digit-product-i/README.md) | Easy | Solved | 1 | cpp | 2026-08-06 |
 | 3370 | [Smallest Number With All Set Bits](../Math/3370-smallest-number-with-all-set-bits/README.md) | Easy | Solved | 2 | c | 2025-10-29 |
@@ -41,6 +44,7 @@
 | 3894 | [Traffic Signal Color](../Math/3894-traffic-signal-color/README.md) | Easy | Solved | 1 | cpp | 2026-04-11 |
 | 4021 | [Minimum Operations to Make a Rotated Palindrome I](../Math/4021-minimum-operations-to-make-a-rotated-palindrome-i/README.md) | Medium | Solved | 1 | cpp | 2026-08-15 |
 | 4022 | [K-th Digit in Infinite String](../Math/4022-k-th-digit-in-infinite-string/README.md) | Medium | Solved | 1 | cpp | 2026-08-15 |
+| 4050 | [Minimum Days to Score Exactly N Points](../Math/4050-minimum-days-to-score-exactly-n-points/README.md) | Medium | Solved | 1 | cpp | 2026-09-12 |
 
 ## Also tagged Math
 
@@ -58,6 +62,7 @@ Filed under their main topic, but they use this one too.
 | 877 | [Stone Game](../Array/0877-stone-game/README.md) | Array | Medium | Solved |
 | 908 | [Smallest Range I](../Array/0908-smallest-range-i/README.md) | Array | Easy | Solved |
 | 1248 | [Count Number of Nice Subarrays](../Array/1248-count-number-of-nice-subarrays/README.md) | Array | Medium | Solved |
+| 1863 | [Sum of All Subset XOR Totals](../Array/1863-sum-of-all-subset-xor-totals/README.md) | Array | Easy | Solved |
 | 1872 | [Stone Game VIII](../Array/1872-stone-game-viii/README.md) | Array | Hard | Solved |
 | 1979 | [Find Greatest Common Divisor of Array](../Array/1979-find-greatest-common-divisor-of-array/README.md) | Array | Easy | Solved |
 | 2110 | [Number of Smooth Descent Periods of a Stock](../Array/2110-number-of-smooth-descent-periods-of-a-stock/README.md) | Array | Medium | Solved |

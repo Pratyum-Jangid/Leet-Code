@@ -29,3 +29,4 @@ Filed under their main topic, but they use this one too.
 | 90 | [Subsets II](../Array/0090-subsets-ii/README.md) | Array | Medium | Solved |
 | 216 | [Combination Sum III](../Array/0216-combination-sum-iii/README.md) | Array | Medium | Solved |
 | 282 | [Expression Add Operators](../Math/0282-expression-add-operators/README.md) | Math | Hard | Solved |
+| 1863 | [Sum of All Subset XOR Totals](../Array/1863-sum-of-all-subset-xor-totals/README.md) | Array | Easy | Solved |
