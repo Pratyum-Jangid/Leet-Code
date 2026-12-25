@@ -27,5 +27,7 @@ Filed under their main topic, but they use this one too.
 | 2348 | [Number of Zero-Filled Subarrays](../Array/2348-number-of-zero-filled-subarrays/README.md) | Array | Medium | Solved |
 | 2598 | [Smallest Missing Non-negative Integer After Operations](../Array/2598-smallest-missing-non-negative-integer-after-operations/README.md) | Array | Medium | Solved |
 | 2654 | [Minimum Number of Operations to Make All Array Elements Equal to 1](../Array/2654-minimum-number-of-operations-to-make-all-array-elements-equal-to-1/README.md) | Array | Medium | Solved |
+| 2946 | [Matrix Similarity After Cyclic Shifts](../Array/2946-matrix-similarity-after-cyclic-shifts/README.md) | Array | Easy | Solved |
 | 3289 | [The Two Sneaky Numbers of Digitville](../Array/3289-the-two-sneaky-numbers-of-digitville/README.md) | Array | Easy | Solved |
 | 3732 | [Maximum Product of Three Elements After One Replacement](../Array/3732-maximum-product-of-three-elements-after-one-replacement/README.md) | Array | Medium | Solved |
+| 3867 | [Sum of GCD of Formed Pairs](../Array/3867-sum-of-gcd-of-formed-pairs/README.md) | Array | Medium | Solved |
