@@ -48,6 +48,7 @@ Filed under their main topic, but they use this one too.
 | 881 | [Boats to Save People](../Array/0881-boats-to-save-people/README.md) | Array | Medium | Solved |
 | 977 | [Squares of a Sorted Array](../Array/0977-squares-of-a-sorted-array/README.md) | Array | Easy | Solved |
 | 1679 | [Max Number of K-Sum Pairs](../Array/1679-max-number-of-k-sum-pairs/README.md) | Array | Medium | Solved |
+| 1793 | [Maximum Score of a Good Subarray](../Array/1793-maximum-score-of-a-good-subarray/README.md) | Array | Hard | Solved |
 | 1877 | [Minimize Maximum Pair Sum in Array](../Array/1877-minimize-maximum-pair-sum-in-array/README.md) | Array | Medium | Solved |
 | 2095 | [Delete the Middle Node of a Linked List](../Linked-List/2095-delete-the-middle-node-of-a-linked-list/README.md) | Linked List | Medium | Solved |
 | 2110 | [Number of Smooth Descent Periods of a Stock](../Array/2110-number-of-smooth-descent-periods-of-a-stock/README.md) | Array | Medium | Solved |

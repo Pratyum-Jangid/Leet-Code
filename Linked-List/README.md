@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 13 | 13 | 0 | 4 | 8 | 1 |
+| 14 | 14 | 0 | 4 | 9 | 1 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -19,6 +19,7 @@
 | 237 | [Delete Node in a Linked List](../Linked-List/0237-delete-node-in-a-linked-list/README.md) | Medium | Solved | 5 | c | 2025-08-18 |
 | 328 | [Odd Even Linked List](../Linked-List/0328-odd-even-linked-list/README.md) | Medium | Solved | 1 | cpp | 2026-04-22 |
 | 876 | [Middle of the Linked List](../Linked-List/0876-middle-of-the-linked-list/README.md) | Easy | Solved | 1 | cpp | 2026-07-07 |
+| 2058 | [Find the Minimum and Maximum Number of Nodes Between Critical Points](../Linked-List/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points/README.md) | Medium | Solved | 1 | cpp | 2026-08-31 |
 | 2095 | [Delete the Middle Node of a Linked List](../Linked-List/2095-delete-the-middle-node-of-a-linked-list/README.md) | Medium | Solved | 2 | cpp | 2026-04-22 |
 | 2130 | [Maximum Twin Sum of a Linked List](../Linked-List/2130-maximum-twin-sum-of-a-linked-list/README.md) | Medium | Solved | 2 | cpp | 2026-04-24 |
 

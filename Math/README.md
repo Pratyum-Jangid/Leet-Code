@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 28 | 28 | 0 | 17 | 10 | 1 |
+| 31 | 31 | 0 | 17 | 12 | 2 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12,9 +12,12 @@
 | 9 | [Palindrome Number](../Math/0009-palindrome-number/README.md) | Easy | Solved | 3 | c | 2025-07-22 |
 | 29 | [Divide Two Integers](../Math/0029-divide-two-integers/README.md) | Medium | Solved | 2 | cpp | 2026-08-10 |
 | 50 | [Pow(x, n)](../Math/0050-powx-n/README.md) | Medium | Solved | 2 | cpp | 2026-07-13 |
+| 224 | [Basic Calculator](../Math/0224-basic-calculator/README.md) | Hard | Solved | 2 | cpp | 2026-08-28 |
+| 227 | [Basic Calculator II](../Math/0227-basic-calculator-ii/README.md) | Medium | Solved | 2 | cpp | 2026-08-28 |
 | 231 | [Power of Two](../Math/0231-power-of-two/README.md) | Easy | Solved | 1 | cpp | 2026-08-10 |
 | 282 | [Expression Add Operators](../Math/0282-expression-add-operators/README.md) | Hard | Solved | 1 | cpp | 2026-08-05 |
 | 326 | [Power of Three](../Math/0326-power-of-three/README.md) | Easy | Solved | 1 | c | 2025-08-13 |
+| 390 | [Elimination Game](../Math/0390-elimination-game/README.md) | Medium | Solved | 1 | cpp | 2026-09-01 |
 | 405 | [Convert a Number to Hexadecimal](../Math/0405-convert-a-number-to-hexadecimal/README.md) | Easy | Solved | 1 | cpp | 2026-08-14 |
 | 509 | [Fibonacci Number](../Math/0509-fibonacci-number/README.md) | Easy | Solved | 1 | cpp | 2026-08-27 |
 | 837 | [New 21 Game](../Math/0837-new-21-game/README.md) | Medium | Solved | 1 | c | 2025-08-17 |
@@ -66,6 +69,7 @@ Filed under their main topic, but they use this one too.
 | 3589 | [Count Prime-Gap Balanced Subarrays](../Array/3589-count-prime-gap-balanced-subarrays/README.md) | Array | Medium | Solved |
 | 3732 | [Maximum Product of Three Elements After One Replacement](../Array/3732-maximum-product-of-three-elements-after-one-replacement/README.md) | Array | Medium | Solved |
 | 3867 | [Sum of GCD of Formed Pairs](../Array/3867-sum-of-gcd-of-formed-pairs/README.md) | Array | Medium | Solved |
+| 3875 | [Construct Uniform Parity Array I](../Array/3875-construct-uniform-parity-array-i/README.md) | Array | Easy | Solved |
 | 3895 | [Count Digit Appearances](../Array/3895-count-digit-appearances/README.md) | Array | Medium | Solved |
 | 3896 | [Minimum Operations to Transform Array into Alternating Prime](../Array/3896-minimum-operations-to-transform-array-into-alternating-prime/README.md) | Array | Medium | Solved |
 | 3899 | [Angles of a Triangle](../Array/3899-angles-of-a-triangle/README.md) | Array | Medium | Solved |

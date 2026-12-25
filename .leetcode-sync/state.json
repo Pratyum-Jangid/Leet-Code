@@ -5777,6 +5777,278 @@
       "submissions": [
         {"id":2122654516,"status":"Accepted","lang":"cpp","timestamp":1787901578,"runtime":"4 ms","memory":"17.2 MB"}
       ]
+    },
+    "basic-calculator": {
+      "id": "224",
+      "title": "Basic Calculator",
+      "slug": "basic-calculator",
+      "difficulty": "Hard",
+      "tags": ["Math","String","Stack","Recursion"],
+      "topic": "Math",
+      "dir": "Math/0224-basic-calculator",
+      "first_attempt_at": 1787919333,
+      "last_attempt_at": 1787919609,
+      "solved_at": 1787919333,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2122858560,"status":"Accepted","lang":"cpp","timestamp":1787919609,"runtime":"0 ms","memory":"12.7 MB"}
+      },
+      "submissions": [
+        {"id":2122855486,"status":"Accepted","lang":"cpp","timestamp":1787919333,"runtime":null,"memory":null},
+        {"id":2122858560,"status":"Accepted","lang":"cpp","timestamp":1787919609,"runtime":"0 ms","memory":"12.7 MB"}
+      ]
+    },
+    "basic-calculator-ii": {
+      "id": "227",
+      "title": "Basic Calculator II",
+      "slug": "basic-calculator-ii",
+      "difficulty": "Medium",
+      "tags": ["Math","String","Stack"],
+      "topic": "Math",
+      "dir": "Math/0227-basic-calculator-ii",
+      "first_attempt_at": 1787921779,
+      "last_attempt_at": 1793474957,
+      "solved_at": 1787921779,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2186463337,"status":"Accepted","lang":"cpp","timestamp":1793474957,"runtime":"9 ms","memory":"15.3 MB"}
+      },
+      "submissions": [
+        {"id":2122883593,"status":"Accepted","lang":"cpp","timestamp":1787921779,"runtime":null,"memory":null},
+        {"id":2186463337,"status":"Accepted","lang":"cpp","timestamp":1793474957,"runtime":"9 ms","memory":"15.3 MB"}
+      ]
+    },
+    "ransom-note": {
+      "id": "383",
+      "title": "Ransom Note",
+      "slug": "ransom-note",
+      "difficulty": "Easy",
+      "tags": ["Hash Table","String","Counting"],
+      "topic": "Hash Table",
+      "dir": "Hash-Table/0383-ransom-note",
+      "first_attempt_at": 1787935257,
+      "last_attempt_at": 1787935257,
+      "solved_at": 1787935257,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2123083408,"status":"Accepted","lang":"cpp","timestamp":1787935257,"runtime":"1 ms","memory":"11.9 MB"}
+      },
+      "submissions": [
+        {"id":2123083408,"status":"Accepted","lang":"cpp","timestamp":1787935257,"runtime":"1 ms","memory":"11.9 MB"}
+      ]
+    },
+    "removing-minimum-and-maximum-from-array": {
+      "id": "2091",
+      "title": "Removing Minimum and Maximum From Array",
+      "slug": "removing-minimum-and-maximum-from-array",
+      "difficulty": "Medium",
+      "tags": ["Array","Greedy"],
+      "topic": "Array",
+      "dir": "Array/2091-removing-minimum-and-maximum-from-array",
+      "first_attempt_at": 1788098046,
+      "last_attempt_at": 1788098046,
+      "solved_at": 1788098046,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2125094268,"status":"Accepted","lang":"cpp","timestamp":1788098046,"runtime":"0 ms","memory":"92.2 MB"}
+      },
+      "submissions": [
+        {"id":2125094268,"status":"Accepted","lang":"cpp","timestamp":1788098046,"runtime":"0 ms","memory":"92.2 MB"}
+      ]
+    },
+    "132-pattern": {
+      "id": "456",
+      "title": "132 Pattern",
+      "slug": "132-pattern",
+      "difficulty": "Medium",
+      "tags": ["Array","Binary Search","Stack","Monotonic Stack","Ordered Set"],
+      "topic": "Array",
+      "dir": "Array/0456-132-pattern",
+      "first_attempt_at": 1788099622,
+      "last_attempt_at": 1788099622,
+      "solved_at": 1788099622,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2125120204,"status":"Accepted","lang":"cpp","timestamp":1788099622,"runtime":"11 ms","memory":"70.8 MB"}
+      },
+      "submissions": [
+        {"id":2125120204,"status":"Accepted","lang":"cpp","timestamp":1788099622,"runtime":"11 ms","memory":"70.8 MB"}
+      ]
+    },
+    "remove-all-adjacent-duplicates-in-string-ii": {
+      "id": "1209",
+      "title": "Remove All Adjacent Duplicates in String II",
+      "slug": "remove-all-adjacent-duplicates-in-string-ii",
+      "difficulty": "Medium",
+      "tags": ["String","Stack"],
+      "topic": "String",
+      "dir": "String/1209-remove-all-adjacent-duplicates-in-string-ii",
+      "first_attempt_at": 1788100909,
+      "last_attempt_at": 1788100909,
+      "solved_at": 1788100909,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2125140788,"status":"Accepted","lang":"cpp","timestamp":1788100909,"runtime":"12 ms","memory":"14 MB"}
+      },
+      "submissions": [
+        {"id":2125140788,"status":"Accepted","lang":"cpp","timestamp":1788100909,"runtime":"12 ms","memory":"14 MB"}
+      ]
+    },
+    "find-the-minimum-and-maximum-number-of-nodes-between-critical-points": {
+      "id": "2058",
+      "title": "Find the Minimum and Maximum Number of Nodes Between Critical Points",
+      "slug": "find-the-minimum-and-maximum-number-of-nodes-between-critical-points",
+      "difficulty": "Medium",
+      "tags": ["Linked List"],
+      "topic": "Linked List",
+      "dir": "Linked-List/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points",
+      "first_attempt_at": 1788153750,
+      "last_attempt_at": 1788153750,
+      "solved_at": 1788153750,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2125711260,"status":"Accepted","lang":"cpp","timestamp":1788153750,"runtime":"6 ms","memory":"128.5 MB"}
+      },
+      "submissions": [
+        {"id":2125711260,"status":"Accepted","lang":"cpp","timestamp":1788153750,"runtime":"6 ms","memory":"128.5 MB"}
+      ]
+    },
+    "sum-of-total-strength-of-wizards": {
+      "id": "2281",
+      "title": "Sum of Total Strength of Wizards",
+      "slug": "sum-of-total-strength-of-wizards",
+      "difficulty": "Hard",
+      "tags": ["Array","Stack","Monotonic Stack","Prefix Sum"],
+      "topic": "Array",
+      "dir": "Array/2281-sum-of-total-strength-of-wizards",
+      "first_attempt_at": 1788178838,
+      "last_attempt_at": 1788178838,
+      "solved_at": 1788178838,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2126072615,"status":"Accepted","lang":"cpp","timestamp":1788178838,"runtime":"55 ms","memory":"108.8 MB"}
+      },
+      "submissions": [
+        {"id":2126072615,"status":"Accepted","lang":"cpp","timestamp":1788178838,"runtime":"55 ms","memory":"108.8 MB"}
+      ]
+    },
+    "maximum-score-of-a-good-subarray": {
+      "id": "1793",
+      "title": "Maximum Score of a Good Subarray",
+      "slug": "maximum-score-of-a-good-subarray",
+      "difficulty": "Hard",
+      "tags": ["Array","Two Pointers","Binary Search","Stack","Monotonic Stack","Cartesian Tree"],
+      "topic": "Array",
+      "dir": "Array/1793-maximum-score-of-a-good-subarray",
+      "first_attempt_at": 1788180093,
+      "last_attempt_at": 1788180093,
+      "solved_at": 1788180093,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2126089252,"status":"Accepted","lang":"cpp","timestamp":1788180093,"runtime":"0 ms","memory":"93.4 MB"}
+      },
+      "submissions": [
+        {"id":2126089252,"status":"Accepted","lang":"cpp","timestamp":1788180093,"runtime":"0 ms","memory":"93.4 MB"}
+      ]
+    },
+    "sliding-window-maximum": {
+      "id": "239",
+      "title": "Sliding Window Maximum",
+      "slug": "sliding-window-maximum",
+      "difficulty": "Hard",
+      "tags": ["Array","Queue","Sliding Window","Heap (Priority Queue)","Monotonic Queue","Range Minimum/Maximum Query"],
+      "topic": "Array",
+      "dir": "Array/0239-sliding-window-maximum",
+      "first_attempt_at": 1788258211,
+      "last_attempt_at": 1788258211,
+      "solved_at": 1788258211,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2127097926,"status":"Accepted","lang":"cpp","timestamp":1788258211,"runtime":"35 ms","memory":"139.1 MB"}
+      },
+      "submissions": [
+        {"id":2127097926,"status":"Accepted","lang":"cpp","timestamp":1788258211,"runtime":"35 ms","memory":"139.1 MB"}
+      ]
+    },
+    "elimination-game": {
+      "id": "390",
+      "title": "Elimination Game",
+      "slug": "elimination-game",
+      "difficulty": "Medium",
+      "tags": ["Math","Recursion"],
+      "topic": "Math",
+      "dir": "Math/0390-elimination-game",
+      "first_attempt_at": 1788259275,
+      "last_attempt_at": 1788259275,
+      "solved_at": 1788259275,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2127113597,"status":"Accepted","lang":"cpp","timestamp":1788259275,"runtime":"0 ms","memory":"9.7 MB"}
+      },
+      "submissions": [
+        {"id":2127113597,"status":"Accepted","lang":"cpp","timestamp":1788259275,"runtime":"0 ms","memory":"9.7 MB"}
+      ]
+    },
+    "shortest-subarray-with-sum-at-least-k": {
+      "id": "862",
+      "title": "Shortest Subarray with Sum at Least K",
+      "slug": "shortest-subarray-with-sum-at-least-k",
+      "difficulty": "Hard",
+      "tags": ["Array","Binary Search","Queue","Sliding Window","Heap (Priority Queue)","Prefix Sum","Monotonic Queue"],
+      "topic": "Array",
+      "dir": "Array/0862-shortest-subarray-with-sum-at-least-k",
+      "first_attempt_at": 1788260337,
+      "last_attempt_at": 1788260337,
+      "solved_at": 1788260337,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2127128998,"status":"Accepted","lang":"cpp","timestamp":1788260337,"runtime":"29 ms","memory":"72.5 MB"}
+      },
+      "submissions": [
+        {"id":2127128998,"status":"Accepted","lang":"cpp","timestamp":1788260337,"runtime":"29 ms","memory":"72.5 MB"}
+      ]
+    },
+    "longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit": {
+      "id": "1438",
+      "title": "Longest Continuous Subarray With Absolute Diff Less Than or Equal to Limit",
+      "slug": "longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit",
+      "difficulty": "Medium",
+      "tags": ["Array","Queue","Sliding Window","Heap (Priority Queue)","Ordered Set","Monotonic Queue"],
+      "topic": "Array",
+      "dir": "Array/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit",
+      "first_attempt_at": 1788261488,
+      "last_attempt_at": 1788261488,
+      "solved_at": 1788261488,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2127144608,"status":"Accepted","lang":"cpp","timestamp":1788261488,"runtime":"21 ms","memory":"77.6 MB"}
+      },
+      "submissions": [
+        {"id":2127144608,"status":"Accepted","lang":"cpp","timestamp":1788261488,"runtime":"21 ms","memory":"77.6 MB"}
+      ]
+    },
+    "construct-uniform-parity-array-i": {
+      "id": "3875",
+      "title": "Construct Uniform Parity Array I",
+      "slug": "construct-uniform-parity-array-i",
+      "difficulty": "Easy",
+      "tags": ["Array","Math"],
+      "topic": "Array",
+      "dir": "Array/3875-construct-uniform-parity-array-i",
+      "first_attempt_at": 1788354420,
+      "last_attempt_at": 1788354420,
+      "solved_at": 1788354420,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2128449666,"status":"Accepted","lang":"cpp","timestamp":1788354420,"runtime":"0 ms","memory":"30.1 MB"}
+      },
+      "submissions": [
+        {"id":2128449666,"status":"Accepted","lang":"cpp","timestamp":1788354420,"runtime":"0 ms","memory":"30.1 MB"}
+      ]
+    },
+    "jump-game-vi": {
+      "id": "1696",
+      "title": "Jump Game VI",
+      "slug": "jump-game-vi",
+      "difficulty": "Medium",
+      "tags": ["Array","Dynamic Programming","Queue","Heap (Priority Queue)","Monotonic Queue"],
+      "topic": "Array",
+      "dir": "Array/1696-jump-game-vi",
+      "first_attempt_at": 1788357918,
+      "last_attempt_at": 1788357918,
+      "solved_at": 1788357918,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2128512754,"status":"Accepted","lang":"cpp","timestamp":1788357918,"runtime":"23 ms","memory":"81.7 MB"}
+      },
+      "submissions": [
+        {"id":2128512754,"status":"Accepted","lang":"cpp","timestamp":1788357918,"runtime":"23 ms","memory":"81.7 MB"}
+      ]
     }
   }
 }

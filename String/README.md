@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 30 | 30 | 0 | 13 | 16 | 1 |
+| 31 | 31 | 0 | 13 | 17 | 1 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -23,6 +23,7 @@
 | 1021 | [Remove Outermost Parentheses](../String/1021-remove-outermost-parentheses/README.md) | Easy | Solved | 3 | cpp | 2026-07-02 |
 | 1047 | [Remove All Adjacent Duplicates In String](../String/1047-remove-all-adjacent-duplicates-in-string/README.md) | Easy | Solved | 1 | cpp | 2026-08-18 |
 | 1081 | [Smallest Subsequence of Distinct Characters](../String/1081-smallest-subsequence-of-distinct-characters/README.md) | Medium | Solved | 2 | cpp | 2026-07-19 |
+| 1209 | [Remove All Adjacent Duplicates in String II](../String/1209-remove-all-adjacent-duplicates-in-string-ii/README.md) | Medium | Solved | 1 | cpp | 2026-08-30 |
 | 1456 | [Maximum Number of Vowels in a Substring of Given Length](../String/1456-maximum-number-of-vowels-in-a-substring-of-given-length/README.md) | Medium | Solved | 1 | cpp | 2026-03-14 |
 | 1544 | [Make The String Great](../String/1544-make-the-string-great/README.md) | Easy | Solved | 1 | cpp | 2026-08-18 |
 | 1614 | [Maximum Nesting Depth of the Parentheses](../String/1614-maximum-nesting-depth-of-the-parentheses/README.md) | Easy | Solved | 1 | cpp | 2026-07-05 |
@@ -54,10 +55,13 @@ Filed under their main topic, but they use this one too.
 | 125 | [Valid Palindrome](../Two-Pointers/0125-valid-palindrome/README.md) | Two Pointers | Easy | Solved |
 | 151 | [Reverse Words in a String](../Two-Pointers/0151-reverse-words-in-a-string/README.md) | Two Pointers | Medium | Solved |
 | 205 | [Isomorphic Strings](../Hash-Table/0205-isomorphic-strings/README.md) | Hash Table | Easy | Solved |
+| 224 | [Basic Calculator](../Math/0224-basic-calculator/README.md) | Math | Hard | Solved |
+| 227 | [Basic Calculator II](../Math/0227-basic-calculator-ii/README.md) | Math | Medium | Solved |
 | 242 | [Valid Anagram](../Hash-Table/0242-valid-anagram/README.md) | Hash Table | Easy | Solved |
 | 282 | [Expression Add Operators](../Math/0282-expression-add-operators/README.md) | Math | Hard | Solved |
 | 344 | [Reverse String](../Two-Pointers/0344-reverse-string/README.md) | Two Pointers | Easy | Solved |
 | 345 | [Reverse Vowels of a String](../Two-Pointers/0345-reverse-vowels-of-a-string/README.md) | Two Pointers | Easy | Solved |
+| 383 | [Ransom Note](../Hash-Table/0383-ransom-note/README.md) | Hash Table | Easy | Solved |
 | 392 | [Is Subsequence](../Two-Pointers/0392-is-subsequence/README.md) | Two Pointers | Easy | Solved |
 | 405 | [Convert a Number to Hexadecimal](../Math/0405-convert-a-number-to-hexadecimal/README.md) | Math | Easy | Solved |
 | 438 | [Find All Anagrams in a String](../Hash-Table/0438-find-all-anagrams-in-a-string/README.md) | Hash Table | Medium | Solved |
