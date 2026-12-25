@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 38 | 38 | 0 | 21 | 15 | 2 |
+| 40 | 40 | 0 | 22 | 16 | 2 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -15,6 +15,7 @@
 | 224 | [Basic Calculator](../Math/0224-basic-calculator/README.md) | Hard | Solved | 2 | cpp | 2026-08-28 |
 | 227 | [Basic Calculator II](../Math/0227-basic-calculator-ii/README.md) | Medium | Solved | 2 | cpp | 2026-08-28 |
 | 231 | [Power of Two](../Math/0231-power-of-two/README.md) | Easy | Solved | 1 | cpp | 2026-08-10 |
+| 263 | [Ugly Number](../Math/0263-ugly-number/README.md) | Easy | Solved | 1 | cpp | 2026-10-10 |
 | 282 | [Expression Add Operators](../Math/0282-expression-add-operators/README.md) | Hard | Solved | 1 | cpp | 2026-08-05 |
 | 326 | [Power of Three](../Math/0326-power-of-three/README.md) | Easy | Solved | 1 | c | 2025-08-13 |
 | 390 | [Elimination Game](../Math/0390-elimination-game/README.md) | Medium | Solved | 1 | cpp | 2026-09-01 |
@@ -35,6 +36,7 @@
 | 3536 | [Maximum Product of Two Digits](../Math/3536-maximum-product-of-two-digits/README.md) | Easy | Solved | 2 | cpp | 2026-07-25 |
 | 3622 | [Check Divisibility by Digit Sum and Product](../Math/3622-check-divisibility-by-digit-sum-and-product/README.md) | Easy | Solved | 2 | c | 2025-07-20 |
 | 3658 | [GCD of Odd and Even Sums](../Math/3658-gcd-of-odd-and-even-sums/README.md) | Easy | Solved | 1 | cpp | 2026-07-15 |
+| 3723 | [Maximize Sum of Squares of Digits](../Math/3723-maximize-sum-of-squares-of-digits/README.md) | Medium | Solved | 1 | cpp | 2026-10-14 |
 | 3751 | [Total Waviness of Numbers in Range I](../Math/3751-total-waviness-of-numbers-in-range-i/README.md) | Medium | Solved | 1 | cpp | 2026-06-05 |
 | 3754 | [Concatenate Non-Zero Digits and Multiply by Sum I](../Math/3754-concatenate-non-zero-digits-and-multiply-by-sum-i/README.md) | Easy | Solved | 1 | cpp | 2026-07-07 |
 | 3756 | [Concatenate Non-Zero Digits and Multiply by Sum II](../Math/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii/README.md) | Medium | Solved | 1 | cpp | 2026-07-08 |

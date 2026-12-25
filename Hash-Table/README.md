@@ -63,6 +63,7 @@ Filed under their main topic, but they use this one too.
 | 1248 | [Count Number of Nice Subarrays](../Array/1248-count-number-of-nice-subarrays/README.md) | Array | Medium | Solved |
 | 1275 | [Find Winner on a Tic Tac Toe Game](../Array/1275-find-winner-on-a-tic-tac-toe-game/README.md) | Array | Easy | Solved |
 | 1331 | [Rank Transform of an Array](../Array/1331-rank-transform-of-an-array/README.md) | Array | Easy | Solved |
+| 1345 | [Jump Game IV](../Array/1345-jump-game-iv/README.md) | Array | Hard | Solved |
 | 1386 | [Cinema Seat Allocation](../Array/1386-cinema-seat-allocation/README.md) | Array | Medium | Solved |
 | 1679 | [Max Number of K-Sum Pairs](../Array/1679-max-number-of-k-sum-pairs/README.md) | Array | Medium | Solved |
 | 2215 | [Find the Difference of Two Arrays](../Array/2215-find-the-difference-of-two-arrays/README.md) | Array | Easy | Solved |
@@ -70,6 +71,7 @@ Filed under their main topic, but they use this one too.
 | 2570 | [Merge Two 2D Arrays by Summing Values](../Array/2570-merge-two-2d-arrays-by-summing-values/README.md) | Array | Easy | Solved |
 | 2598 | [Smallest Missing Non-negative Integer After Operations](../Array/2598-smallest-missing-non-negative-integer-after-operations/README.md) | Array | Medium | Solved |
 | 2615 | [Sum of Distances](../Array/2615-sum-of-distances/README.md) | Array | Medium | Solved |
+| 2913 | [Subarrays Distinct Element Sum of Squares I](../Array/2913-subarrays-distinct-element-sum-of-squares-i/README.md) | Array | Easy | Solved |
 | 2958 | [Length of Longest Subarray With at Most K Frequency](../Array/2958-length-of-longest-subarray-with-at-most-k-frequency/README.md) | Array | Medium | Solved |
 | 2996 | [Smallest Missing Integer Greater Than Sequential Prefix Sum](../Array/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/README.md) | Array | Easy | Solved |
 | 3013 | [Divide an Array Into Subarrays With Minimum Cost II](../Array/3013-divide-an-array-into-subarrays-with-minimum-cost-ii/README.md) | Array | Hard | Solved |

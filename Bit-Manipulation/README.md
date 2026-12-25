@@ -35,6 +35,7 @@ Filed under their main topic, but they use this one too.
 | 1720 | [Decode XORed Array](../Array/1720-decode-xored-array/README.md) | Array | Easy | Solved |
 | 1863 | [Sum of All Subset XOR Totals](../Array/1863-sum-of-all-subset-xor-totals/README.md) | Array | Easy | Solved |
 | 2351 | [First Letter to Appear Twice](../Hash-Table/2351-first-letter-to-appear-twice/README.md) | Hash Table | Easy | Solved |
+| 2411 | [Smallest Subarrays With Maximum Bitwise OR](../Array/2411-smallest-subarrays-with-maximum-bitwise-or/README.md) | Array | Medium | Solved |
 | 2438 | [Range Product Queries of Powers](../Array/2438-range-product-queries-of-powers/README.md) | Array | Medium | Solved |
 | 2997 | [Minimum Number of Operations to Make Array XOR Equal to K](../Array/2997-minimum-number-of-operations-to-make-array-xor-equal-to-k/README.md) | Array | Medium | Solved |
 | 3370 | [Smallest Number With All Set Bits](../Math/3370-smallest-number-with-all-set-bits/README.md) | Math | Easy | Solved |

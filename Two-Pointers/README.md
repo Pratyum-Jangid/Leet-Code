@@ -46,6 +46,7 @@ Filed under their main topic, but they use this one too.
 | 202 | [Happy Number](../Hash-Table/0202-happy-number/README.md) | Hash Table | Easy | Solved |
 | 234 | [Palindrome Linked List](../Linked-List/0234-palindrome-linked-list/README.md) | Linked List | Easy | Solved |
 | 283 | [Move Zeroes](../Array/0283-move-zeroes/README.md) | Array | Easy | Solved |
+| 455 | [Assign Cookies](../Array/0455-assign-cookies/README.md) | Array | Easy | Solved |
 | 567 | [Permutation in String](../Hash-Table/0567-permutation-in-string/README.md) | Hash Table | Medium | Solved |
 | 611 | [Valid Triangle Number](../Array/0611-valid-triangle-number/README.md) | Array | Medium | Solved |
 | 832 | [Flipping an Image](../Array/0832-flipping-an-image/README.md) | Array | Easy | Solved |
@@ -63,6 +64,7 @@ Filed under their main topic, but they use this one too.
 | 2149 | [Rearrange Array Elements by Sign](../Array/2149-rearrange-array-elements-by-sign/README.md) | Array | Medium | Solved |
 | 2161 | [Partition Array According to Given Pivot](../Array/2161-partition-array-according-to-given-pivot/README.md) | Array | Medium | Solved |
 | 2396 | [Strictly Palindromic Number](../Math/2396-strictly-palindromic-number/README.md) | Math | Medium | Solved |
+| 2410 | [Maximum Matching of Players With Trainers](../Array/2410-maximum-matching-of-players-with-trainers/README.md) | Array | Medium | Solved |
 | 2570 | [Merge Two 2D Arrays by Summing Values](../Array/2570-merge-two-2d-arrays-by-summing-values/README.md) | Array | Easy | Solved |
 | 3069 | [Distribute Elements Into Two Arrays I](../Array/3069-distribute-elements-into-two-arrays-i/README.md) | Array | Easy | Solved |
 | 3633 | [Earliest Finish Time for Land and Water Rides I](../Array/3633-earliest-finish-time-for-land-and-water-rides-i/README.md) | Array | Easy | Solved |

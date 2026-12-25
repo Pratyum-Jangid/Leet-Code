@@ -19,6 +19,7 @@ Filed under their main topic, but they use this one too.
 | 204 | [Count Primes](../Array/0204-count-primes/README.md) | Array | Medium | Solved |
 | 845 | [Longest Mountain in Array](../Array/0845-longest-mountain-in-array/README.md) | Array | Medium | Solved |
 | 1863 | [Sum of All Subset XOR Totals](../Array/1863-sum-of-all-subset-xor-totals/README.md) | Array | Easy | Solved |
+| 2778 | [Sum of Squares of Special Elements ](../Array/2778-sum-of-squares-of-special-elements/README.md) | Array | Easy | Solved |
 | 3010 | [Divide an Array Into Subarrays With Minimum Cost I](../Array/3010-divide-an-array-into-subarrays-with-minimum-cost-i/README.md) | Array | Easy | Solved |
 | 3345 | [Smallest Divisible Digit Product I](../Math/3345-smallest-divisible-digit-product-i/README.md) | Math | Easy | Solved |
 | 3483 | [Unique 3-Digit Even Numbers](../Array/3483-unique-3-digit-even-numbers/README.md) | Array | Easy | Solved |

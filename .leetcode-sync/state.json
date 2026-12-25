@@ -6861,6 +6861,276 @@
       "submissions": [
         {"id":2167258473,"status":"Accepted","lang":"cpp","timestamp":1791547464,"runtime":"0 ms","memory":"15.6 MB"}
       ]
+    },
+    "minimum-sum-of-squared-difference": {
+      "id": "2333",
+      "title": "Minimum Sum of Squared Difference",
+      "slug": "minimum-sum-of-squared-difference",
+      "difficulty": "Medium",
+      "tags": ["Array","Binary Search","Greedy","Sorting","Heap (Priority Queue)"],
+      "topic": "Array",
+      "dir": "Array/2333-minimum-sum-of-squared-difference",
+      "first_attempt_at": 1791646551,
+      "last_attempt_at": 1791646551,
+      "solved_at": 1791646551,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2168361854,"status":"Accepted","lang":"cpp","timestamp":1791646551,"runtime":"22 ms","memory":"123.7 MB"}
+      },
+      "submissions": [
+        {"id":2168361854,"status":"Accepted","lang":"cpp","timestamp":1791646551,"runtime":"22 ms","memory":"123.7 MB"}
+      ]
+    },
+    "ugly-number": {
+      "id": "263",
+      "title": "Ugly Number",
+      "slug": "ugly-number",
+      "difficulty": "Easy",
+      "tags": ["Math"],
+      "topic": "Math",
+      "dir": "Math/0263-ugly-number",
+      "first_attempt_at": 1791654070,
+      "last_attempt_at": 1791654070,
+      "solved_at": 1791654070,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2168499327,"status":"Accepted","lang":"cpp","timestamp":1791654070,"runtime":"0 ms","memory":"7.9 MB"}
+      },
+      "submissions": [
+        {"id":2168499327,"status":"Accepted","lang":"cpp","timestamp":1791654070,"runtime":"0 ms","memory":"7.9 MB"}
+      ]
+    },
+    "smallest-subarrays-with-maximum-bitwise-or": {
+      "id": "2411",
+      "title": "Smallest Subarrays With Maximum Bitwise OR",
+      "slug": "smallest-subarrays-with-maximum-bitwise-or",
+      "difficulty": "Medium",
+      "tags": ["Array","Binary Search","Bit Manipulation","Sliding Window"],
+      "topic": "Array",
+      "dir": "Array/2411-smallest-subarrays-with-maximum-bitwise-or",
+      "first_attempt_at": 1791702885,
+      "last_attempt_at": 1791702885,
+      "solved_at": 1791702885,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2169026570,"status":"Accepted","lang":"cpp","timestamp":1791702885,"runtime":"31 ms","memory":"60.8 MB"}
+      },
+      "submissions": [
+        {"id":2169026570,"status":"Accepted","lang":"cpp","timestamp":1791702885,"runtime":"31 ms","memory":"60.8 MB"}
+      ]
+    },
+    "sum-of-squares-of-special-elements": {
+      "id": "2778",
+      "title": "Sum of Squares of Special Elements ",
+      "slug": "sum-of-squares-of-special-elements",
+      "difficulty": "Easy",
+      "tags": ["Array","Enumeration"],
+      "topic": "Array",
+      "dir": "Array/2778-sum-of-squares-of-special-elements",
+      "first_attempt_at": 1791704296,
+      "last_attempt_at": 1791704296,
+      "solved_at": 1791704296,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2169044499,"status":"Accepted","lang":"cpp","timestamp":1791704296,"runtime":"0 ms","memory":"40.1 MB"}
+      },
+      "submissions": [
+        {"id":2169044499,"status":"Accepted","lang":"cpp","timestamp":1791704296,"runtime":"0 ms","memory":"40.1 MB"}
+      ]
+    },
+    "assign-cookies": {
+      "id": "455",
+      "title": "Assign Cookies",
+      "slug": "assign-cookies",
+      "difficulty": "Easy",
+      "tags": ["Array","Two Pointers","Greedy","Sorting","Quicksort"],
+      "topic": "Array",
+      "dir": "Array/0455-assign-cookies",
+      "first_attempt_at": 1791705431,
+      "last_attempt_at": 1791705431,
+      "solved_at": 1791705431,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2169058153,"status":"Accepted","lang":"cpp","timestamp":1791705431,"runtime":"14 ms","memory":"45 MB"}
+      },
+      "submissions": [
+        {"id":2169058153,"status":"Accepted","lang":"cpp","timestamp":1791705431,"runtime":"14 ms","memory":"45 MB"}
+      ]
+    },
+    "maximum-matching-of-players-with-trainers": {
+      "id": "2410",
+      "title": "Maximum Matching of Players With Trainers",
+      "slug": "maximum-matching-of-players-with-trainers",
+      "difficulty": "Medium",
+      "tags": ["Array","Two Pointers","Greedy","Sorting"],
+      "topic": "Array",
+      "dir": "Array/2410-maximum-matching-of-players-with-trainers",
+      "first_attempt_at": 1791705476,
+      "last_attempt_at": 1791705476,
+      "solved_at": 1791705476,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2169058679,"status":"Accepted","lang":"cpp","timestamp":1791705476,"runtime":"28 ms","memory":"80.4 MB"}
+      },
+      "submissions": [
+        {"id":2169058679,"status":"Accepted","lang":"cpp","timestamp":1791705476,"runtime":"28 ms","memory":"80.4 MB"}
+      ]
+    },
+    "lemonade-change": {
+      "id": "860",
+      "title": "Lemonade Change",
+      "slug": "lemonade-change",
+      "difficulty": "Easy",
+      "tags": ["Array","Greedy"],
+      "topic": "Array",
+      "dir": "Array/0860-lemonade-change",
+      "first_attempt_at": 1791706451,
+      "last_attempt_at": 1791706451,
+      "solved_at": 1791706451,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2169070165,"status":"Accepted","lang":"cpp","timestamp":1791706451,"runtime":"0 ms","memory":"87.2 MB"}
+      },
+      "submissions": [
+        {"id":2169070165,"status":"Accepted","lang":"cpp","timestamp":1791706451,"runtime":"0 ms","memory":"87.2 MB"}
+      ]
+    },
+    "jump-game": {
+      "id": "55",
+      "title": "Jump Game",
+      "slug": "jump-game",
+      "difficulty": "Medium",
+      "tags": ["Array","Dynamic Programming","Greedy"],
+      "topic": "Array",
+      "dir": "Array/0055-jump-game",
+      "first_attempt_at": 1791814322,
+      "last_attempt_at": 1791814322,
+      "solved_at": 1791814322,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2170248872,"status":"Accepted","lang":"cpp","timestamp":1791814322,"runtime":"0 ms","memory":"52.2 MB"}
+      },
+      "submissions": [
+        {"id":2170248872,"status":"Accepted","lang":"cpp","timestamp":1791814322,"runtime":"0 ms","memory":"52.2 MB"}
+      ]
+    },
+    "maximum-alternating-sum-of-squares": {
+      "id": "3727",
+      "title": "Maximum Alternating Sum of Squares",
+      "slug": "maximum-alternating-sum-of-squares",
+      "difficulty": "Medium",
+      "tags": ["Array","Greedy","Sorting"],
+      "topic": "Array",
+      "dir": "Array/3727-maximum-alternating-sum-of-squares",
+      "first_attempt_at": 1791866783,
+      "last_attempt_at": 1791866783,
+      "solved_at": 1791866783,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2170802133,"status":"Accepted","lang":"cpp","timestamp":1791866783,"runtime":"43 ms","memory":"176.2 MB"}
+      },
+      "submissions": [
+        {"id":2170802133,"status":"Accepted","lang":"cpp","timestamp":1791866783,"runtime":"43 ms","memory":"176.2 MB"}
+      ]
+    },
+    "jump-game-ii": {
+      "id": "45",
+      "title": "Jump Game II",
+      "slug": "jump-game-ii",
+      "difficulty": "Medium",
+      "tags": ["Array","Dynamic Programming","Greedy"],
+      "topic": "Array",
+      "dir": "Array/0045-jump-game-ii",
+      "first_attempt_at": 1791867476,
+      "last_attempt_at": 1791867476,
+      "solved_at": 1791867476,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2170812235,"status":"Accepted","lang":"cpp","timestamp":1791867476,"runtime":"62 ms","memory":"21.8 MB"}
+      },
+      "submissions": [
+        {"id":2170812235,"status":"Accepted","lang":"cpp","timestamp":1791867476,"runtime":"62 ms","memory":"21.8 MB"}
+      ]
+    },
+    "jump-game-iii": {
+      "id": "1306",
+      "title": "Jump Game III",
+      "slug": "jump-game-iii",
+      "difficulty": "Medium",
+      "tags": ["Array","Depth-First Search","Breadth-First Search"],
+      "topic": "Array",
+      "dir": "Array/1306-jump-game-iii",
+      "first_attempt_at": 1791868911,
+      "last_attempt_at": 1791868911,
+      "solved_at": 1791868911,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2170833658,"status":"Accepted","lang":"cpp","timestamp":1791868911,"runtime":"2 ms","memory":"31.4 MB"}
+      },
+      "submissions": [
+        {"id":2170833658,"status":"Accepted","lang":"cpp","timestamp":1791868911,"runtime":"2 ms","memory":"31.4 MB"}
+      ]
+    },
+    "jump-game-iv": {
+      "id": "1345",
+      "title": "Jump Game IV",
+      "slug": "jump-game-iv",
+      "difficulty": "Hard",
+      "tags": ["Array","Hash Table","Breadth-First Search"],
+      "topic": "Array",
+      "dir": "Array/1345-jump-game-iv",
+      "first_attempt_at": 1791892304,
+      "last_attempt_at": 1791892304,
+      "solved_at": 1791892304,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2171134141,"status":"Accepted","lang":"cpp","timestamp":1791892304,"runtime":"135 ms","memory":"114.4 MB"}
+      },
+      "submissions": [
+        {"id":2171134141,"status":"Accepted","lang":"cpp","timestamp":1791892304,"runtime":"135 ms","memory":"114.4 MB"}
+      ]
+    },
+    "maximize-sum-of-squares-of-digits": {
+      "id": "3723",
+      "title": "Maximize Sum of Squares of Digits",
+      "slug": "maximize-sum-of-squares-of-digits",
+      "difficulty": "Medium",
+      "tags": ["Math","Greedy"],
+      "topic": "Math",
+      "dir": "Math/3723-maximize-sum-of-squares-of-digits",
+      "first_attempt_at": 1791956551,
+      "last_attempt_at": 1791956551,
+      "solved_at": 1791956551,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2171828314,"status":"Accepted","lang":"cpp","timestamp":1791956551,"runtime":"71 ms","memory":"62 MB"}
+      },
+      "submissions": [
+        {"id":2171828314,"status":"Accepted","lang":"cpp","timestamp":1791956551,"runtime":"71 ms","memory":"62 MB"}
+      ]
+    },
+    "largest-element-in-an-array-after-merge-operations": {
+      "id": "2789",
+      "title": "Largest Element in an Array after Merge Operations",
+      "slug": "largest-element-in-an-array-after-merge-operations",
+      "difficulty": "Medium",
+      "tags": ["Array","Greedy"],
+      "topic": "Array",
+      "dir": "Array/2789-largest-element-in-an-array-after-merge-operations",
+      "first_attempt_at": 1791957737,
+      "last_attempt_at": 1791957737,
+      "solved_at": 1791957737,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2171845173,"status":"Accepted","lang":"cpp","timestamp":1791957737,"runtime":"0 ms","memory":"110.7 MB"}
+      },
+      "submissions": [
+        {"id":2171845173,"status":"Accepted","lang":"cpp","timestamp":1791957737,"runtime":"0 ms","memory":"110.7 MB"}
+      ]
+    },
+    "subarrays-distinct-element-sum-of-squares-i": {
+      "id": "2913",
+      "title": "Subarrays Distinct Element Sum of Squares I",
+      "slug": "subarrays-distinct-element-sum-of-squares-i",
+      "difficulty": "Easy",
+      "tags": ["Array","Hash Table","Binary Indexed Tree","Segment Tree"],
+      "topic": "Array",
+      "dir": "Array/2913-subarrays-distinct-element-sum-of-squares-i",
+      "first_attempt_at": 1792071789,
+      "last_attempt_at": 1792071789,
+      "solved_at": 1792071789,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2173052379,"status":"Accepted","lang":"cpp","timestamp":1792071789,"runtime":"199 ms","memory":"166.3 MB"}
+      },
+      "submissions": [
+        {"id":2173052379,"status":"Accepted","lang":"cpp","timestamp":1792071789,"runtime":"199 ms","memory":"166.3 MB"}
+      ]
     }
   }
 }

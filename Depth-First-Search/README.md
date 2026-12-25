@@ -22,6 +22,7 @@ Filed under their main topic, but they use this one too.
 | 110 | [Balanced Binary Tree](../Tree/0110-balanced-binary-tree/README.md) | Tree | Easy | Solved |
 | 897 | [Increasing Order Search Tree](../Stack/0897-increasing-order-search-tree/README.md) | Stack | Easy | Solved |
 | 1110 | [Delete Nodes And Return Forest](../Array/1110-delete-nodes-and-return-forest/README.md) | Array | Medium | Solved |
+| 1306 | [Jump Game III](../Array/1306-jump-game-iii/README.md) | Array | Medium | Solved |
 | 1372 | [Longest ZigZag Path in a Binary Tree](../Dynamic-Programming/1372-longest-zigzag-path-in-a-binary-tree/README.md) | Dynamic Programming | Medium | Solved |
 | 1722 | [Minimize Hamming Distance After Swap Operations](../Array/1722-minimize-hamming-distance-after-swap-operations/README.md) | Array | Medium | Solved |
 | 2265 | [Count Nodes Equal to Average of Subtree](../Tree/2265-count-nodes-equal-to-average-of-subtree/README.md) | Tree | Medium | Solved |

@@ -4,14 +4,14 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Problems | Solved | Attempted | Easy solved | Medium solved | Hard solved | Last activity |
 | --- | --- | --- | --- | --- | --- | --- |
-| 375 | 375 | 0 | 147 | 200 | 28 | 2026-12-23 |
+| 390 | 390 | 0 | 152 | 209 | 29 | 2026-12-23 |
 
 ## Topics
 
 | Topic | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Array](Array/README.md) | 223 | 223 | 0 | 80 | 122 | 21 |
-| [Math](Math/README.md) | 38 | 38 | 0 | 21 | 15 | 2 |
+| [Array](Array/README.md) | 236 | 236 | 0 | 84 | 130 | 22 |
+| [Math](Math/README.md) | 40 | 40 | 0 | 22 | 16 | 2 |
 | [String](String/README.md) | 34 | 34 | 0 | 13 | 20 | 1 |
 | [Hash Table](Hash-Table/README.md) | 28 | 28 | 0 | 10 | 17 | 1 |
 | [Linked List](Linked-List/README.md) | 19 | 19 | 0 | 4 | 13 | 2 |
@@ -36,15 +36,15 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 2026-11-02 | [51. N-Queens](Array/0051-n-queens/README.md) | Accepted | cpp |
 | 2026-11-01 | [227. Basic Calculator II](Math/0227-basic-calculator-ii/README.md) | Accepted | cpp |
 | 2026-10-30 | [121. Best Time to Buy and Sell Stock](Array/0121-best-time-to-buy-and-sell-stock/README.md) | Accepted | cpp |
-| 2026-10-09 | [1541. Minimum Insertions to Balance a Parentheses String](String/1541-minimum-insertions-to-balance-a-parentheses-string/README.md) | Accepted | cpp |
-| 2026-10-09 | [2570. Merge Two 2D Arrays by Summing Values](Array/2570-merge-two-2d-arrays-by-summing-values/README.md) | Accepted | cpp |
-| 2026-10-09 | [23. Merge k Sorted Lists](Linked-List/0023-merge-k-sorted-lists/README.md) | Accepted | cpp |
-| 2026-10-08 | [725. Split Linked List in Parts](Linked-List/0725-split-linked-list-in-parts/README.md) | Accepted | cpp |
-| 2026-10-08 | [1021. Remove Outermost Parentheses](String/1021-remove-outermost-parentheses/README.md) | Accepted | cpp |
-| 2026-10-07 | [2074. Reverse Nodes in Even Length Groups](Linked-List/2074-reverse-nodes-in-even-length-groups/README.md) | Accepted | cpp |
-| 2026-10-07 | [1721. Swapping Nodes in a Linked List](Linked-List/1721-swapping-nodes-in-a-linked-list/README.md) | Accepted | cpp |
-| 2026-10-06 | [24. Swap Nodes in Pairs](Linked-List/0024-swap-nodes-in-pairs/README.md) | Accepted | cpp |
-| 2026-10-06 | [921. Minimum Add to Make Parentheses Valid](String/0921-minimum-add-to-make-parentheses-valid/README.md) | Accepted | cpp |
+| 2026-10-15 | [2913. Subarrays Distinct Element Sum of Squares I](Array/2913-subarrays-distinct-element-sum-of-squares-i/README.md) | Accepted | cpp |
+| 2026-10-14 | [2789. Largest Element in an Array after Merge Operations](Array/2789-largest-element-in-an-array-after-merge-operations/README.md) | Accepted | cpp |
+| 2026-10-14 | [3723. Maximize Sum of Squares of Digits](Math/3723-maximize-sum-of-squares-of-digits/README.md) | Accepted | cpp |
+| 2026-10-13 | [1345. Jump Game IV](Array/1345-jump-game-iv/README.md) | Accepted | cpp |
+| 2026-10-13 | [1306. Jump Game III](Array/1306-jump-game-iii/README.md) | Accepted | cpp |
+| 2026-10-13 | [45. Jump Game II](Array/0045-jump-game-ii/README.md) | Accepted | cpp |
+| 2026-10-13 | [3727. Maximum Alternating Sum of Squares](Array/3727-maximum-alternating-sum-of-squares/README.md) | Accepted | cpp |
+| 2026-10-12 | [55. Jump Game](Array/0055-jump-game/README.md) | Accepted | cpp |
+| 2026-10-11 | [860. Lemonade Change](Array/0860-lemonade-change/README.md) | Accepted | cpp |
 
 ## Progress by month
 
@@ -52,7 +52,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | --- | --- | --- |
 | 2026-12 | 0 | 2 |
 | 2026-11 | 0 | 3 |
-| 2026-10 | 14 | 17 |
+| 2026-10 | 29 | 32 |
 | 2026-09 | 37 | 47 |
 | 2026-08 | 80 | 102 |
 | 2026-07 | 52 | 66 |
@@ -107,6 +107,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 39 | [Combination Sum](Array/0039-combination-sum/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-07-15 | 2026-07-15 |
 | 40 | [Combination Sum II](Array/0040-combination-sum-ii/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-07-15 | 2026-07-15 |
 | 42 | [Trapping Rain Water](Array/0042-trapping-rain-water/README.md) | [Array](Array/README.md) | Hard | Solved | 1 | 2026-08-19 | 2026-08-19 |
+| 45 | [Jump Game II](Array/0045-jump-game-ii/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-10-13 | 2026-10-13 |
 | 46 | [Permutations](Array/0046-permutations/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-01-27 | 2026-01-27 |
 | 47 | [Permutations II](Array/0047-permutations-ii/README.md) | [Array](Array/README.md) | Medium | Solved | 3 | 2026-01-27 | 2026-01-27 |
 | 48 | [Rotate Image](Array/0048-rotate-image/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-06-02 | 2026-06-02 |
@@ -115,6 +116,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 52 | [N-Queens II](Backtracking/0052-n-queens-ii/README.md) | [Backtracking](Backtracking/README.md) | Hard | Solved | 1 | 2026-08-04 | 2026-08-04 |
 | 53 | [Maximum Subarray](Array/0053-maximum-subarray/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-05-30 | 2026-05-30 |
 | 54 | [Spiral Matrix](Array/0054-spiral-matrix/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-06-03 | 2026-06-03 |
+| 55 | [Jump Game](Array/0055-jump-game/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-10-12 | 2026-10-12 |
 | 56 | [Merge Intervals](Array/0056-merge-intervals/README.md) | [Array](Array/README.md) | Medium | Solved | 3 | 2026-06-05 | 2026-06-05 |
 | 61 | [Rotate List](Linked-List/0061-rotate-list/README.md) | [Linked List](Linked-List/README.md) | Medium | Solved | 1 | 2026-07-11 | 2026-07-11 |
 | 71 | [Simplify Path](String/0071-simplify-path/README.md) | [String](String/README.md) | Medium | Solved | 2 | 2026-08-18 | 2026-08-18 |
@@ -178,6 +180,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 239 | [Sliding Window Maximum](Array/0239-sliding-window-maximum/README.md) | [Array](Array/README.md) | Hard | Solved | 1 | 2026-09-01 | 2026-09-01 |
 | 240 | [Search a 2D Matrix II](Array/0240-search-a-2d-matrix-ii/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-07-01 | 2026-07-01 |
 | 242 | [Valid Anagram](Hash-Table/0242-valid-anagram/README.md) | [Hash Table](Hash-Table/README.md) | Easy | Solved | 1 | 2026-07-02 | 2026-07-02 |
+| 263 | [Ugly Number](Math/0263-ugly-number/README.md) | [Math](Math/README.md) | Easy | Solved | 1 | 2026-10-10 | 2026-10-10 |
 | 282 | [Expression Add Operators](Math/0282-expression-add-operators/README.md) | [Math](Math/README.md) | Hard | Solved | 1 | 2026-08-05 | 2026-08-05 |
 | 283 | [Move Zeroes](Array/0283-move-zeroes/README.md) | [Array](Array/README.md) | Easy | Solved | 3 | 2026-03-09 | 2026-03-09 |
 | 316 | [Remove Duplicate Letters](String/0316-remove-duplicate-letters/README.md) | [String](String/README.md) | Medium | Solved | 2 | 2026-07-19 | 2026-07-19 |
@@ -198,6 +201,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 438 | [Find All Anagrams in a String](Hash-Table/0438-find-all-anagrams-in-a-string/README.md) | [Hash Table](Hash-Table/README.md) | Medium | Solved | 1 | 2026-08-25 | 2026-08-25 |
 | 443 | [String Compression](Two-Pointers/0443-string-compression/README.md) | [Two Pointers](Two-Pointers/README.md) | Medium | Solved | 2 | 2025-08-06 | 2025-08-06 |
 | 451 | [Sort Characters By Frequency](Hash-Table/0451-sort-characters-by-frequency/README.md) | [Hash Table](Hash-Table/README.md) | Medium | Solved | 2 | 2025-11-11 | 2025-11-11 |
+| 455 | [Assign Cookies](Array/0455-assign-cookies/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2026-10-11 | 2026-10-11 |
 | 456 | [132 Pattern](Array/0456-132-pattern/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-08-30 | 2026-08-30 |
 | 461 | [Hamming Distance](Bit-Manipulation/0461-hamming-distance/README.md) | [Bit Manipulation](Bit-Manipulation/README.md) | Easy | Solved | 1 | 2026-09-14 | 2026-09-14 |
 | 474 | [Ones and Zeroes](Array/0474-ones-and-zeroes/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2025-11-11 | 2025-11-11 |
@@ -235,6 +239,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 844 | [Backspace String Compare](Two-Pointers/0844-backspace-string-compare/README.md) | [Two Pointers](Two-Pointers/README.md) | Easy | Solved | 1 | 2026-08-18 | 2026-08-18 |
 | 845 | [Longest Mountain in Array](Array/0845-longest-mountain-in-array/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-09-07 | 2026-09-07 |
 | 856 | [Score of Parentheses](String/0856-score-of-parentheses/README.md) | [String](String/README.md) | Medium | Solved | 1 | 2026-10-05 | 2026-10-05 |
+| 860 | [Lemonade Change](Array/0860-lemonade-change/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2026-10-11 | 2026-10-11 |
 | 862 | [Shortest Subarray with Sum at Least K](Array/0862-shortest-subarray-with-sum-at-least-k/README.md) | [Array](Array/README.md) | Hard | Solved | 1 | 2026-09-01 | 2026-09-01 |
 | 875 | [Koko Eating Bananas](Array/0875-koko-eating-bananas/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-06-21 | 2026-06-21 |
 | 876 | [Middle of the Linked List](Linked-List/0876-middle-of-the-linked-list/README.md) | [Linked List](Linked-List/README.md) | Easy | Solved | 1 | 2026-07-07 | 2026-07-07 |
@@ -273,10 +278,12 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 1283 | [Find the Smallest Divisor Given a Threshold](Array/1283-find-the-smallest-divisor-given-a-threshold/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-06-26 | 2026-06-26 |
 | 1288 | [Remove Covered Intervals](Array/1288-remove-covered-intervals/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-07-07 | 2026-07-07 |
 | 1291 | [Sequential Digits](Enumeration/1291-sequential-digits/README.md) | [Enumeration](Enumeration/README.md) | Medium | Solved | 1 | 2026-07-13 | 2026-07-13 |
+| 1306 | [Jump Game III](Array/1306-jump-game-iii/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-10-13 | 2026-10-13 |
 | 1331 | [Rank Transform of an Array](Array/1331-rank-transform-of-an-array/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2026-07-12 | 2026-07-12 |
 | 1342 | [Number of Steps to Reduce a Number to Zero](Math/1342-number-of-steps-to-reduce-a-number-to-zero/README.md) | [Math](Math/README.md) | Easy | Solved | 1 | 2026-08-13 | 2026-08-13 |
 | 1343 | [Number of Sub-arrays of Size K and Average Greater than or Equal to Threshold](Array/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-09-10 | 2026-09-10 |
 | 1344 | [Angle Between Hands of a Clock](Math/1344-angle-between-hands-of-a-clock/README.md) | [Math](Math/README.md) | Medium | Solved | 1 | 2026-06-18 | 2026-06-18 |
+| 1345 | [Jump Game IV](Array/1345-jump-game-iv/README.md) | [Array](Array/README.md) | Hard | Solved | 1 | 2026-10-13 | 2026-10-13 |
 | 1358 | [Number of Substrings Containing All Three Characters](Hash-Table/1358-number-of-substrings-containing-all-three-characters/README.md) | [Hash Table](Hash-Table/README.md) | Medium | Solved | 1 | 2026-06-30 | 2026-06-30 |
 | 1372 | [Longest ZigZag Path in a Binary Tree](Dynamic-Programming/1372-longest-zigzag-path-in-a-binary-tree/README.md) | [Dynamic Programming](Dynamic-Programming/README.md) | Medium | Solved | 1 | 2026-01-25 | 2026-01-25 |
 | 1386 | [Cinema Seat Allocation](Array/1386-cinema-seat-allocation/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-08-19 | 2026-08-19 |
@@ -340,12 +347,15 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 2264 | [Largest 3-Same-Digit Number in String](String/2264-largest-3-same-digit-number-in-string/README.md) | [String](String/README.md) | Easy | Solved | 1 | 2026-03-28 | 2026-03-28 |
 | 2265 | [Count Nodes Equal to Average of Subtree](Tree/2265-count-nodes-equal-to-average-of-subtree/README.md) | [Tree](Tree/README.md) | Medium | Solved | 1 | 2026-09-10 | 2026-09-10 |
 | 2281 | [Sum of Total Strength of Wizards](Array/2281-sum-of-total-strength-of-wizards/README.md) | [Array](Array/README.md) | Hard | Solved | 1 | 2026-08-31 | 2026-08-31 |
+| 2333 | [Minimum Sum of Squared Difference](Array/2333-minimum-sum-of-squared-difference/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-10-10 | 2026-10-10 |
 | 2343 | [Query Kth Smallest Trimmed Number](Array/2343-query-kth-smallest-trimmed-number/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2025-11-12 | 2025-11-12 |
 | 2348 | [Number of Zero-Filled Subarrays](Array/2348-number-of-zero-filled-subarrays/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2025-08-19 | 2025-08-19 |
 | 2351 | [First Letter to Appear Twice](Hash-Table/2351-first-letter-to-appear-twice/README.md) | [Hash Table](Hash-Table/README.md) | Easy | Solved | 1 | 2026-08-14 | 2026-08-14 |
 | 2352 | [Equal Row and Column Pairs](Array/2352-equal-row-and-column-pairs/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-03-31 | 2026-03-31 |
 | 2390 | [Removing Stars From a String](String/2390-removing-stars-from-a-string/README.md) | [String](String/README.md) | Medium | Solved | 1 | 2026-04-06 | 2026-04-06 |
 | 2396 | [Strictly Palindromic Number](Math/2396-strictly-palindromic-number/README.md) | [Math](Math/README.md) | Medium | Solved | 1 | 2026-09-11 | 2026-09-11 |
+| 2410 | [Maximum Matching of Players With Trainers](Array/2410-maximum-matching-of-players-with-trainers/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-10-11 | 2026-10-11 |
+| 2411 | [Smallest Subarrays With Maximum Bitwise OR](Array/2411-smallest-subarrays-with-maximum-bitwise-or/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-10-11 | 2026-10-11 |
 | 2438 | [Range Product Queries of Powers](Array/2438-range-product-queries-of-powers/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2025-08-11 | 2025-08-11 |
 | 2452 | [Words Within Two Edits of Dictionary](Array/2452-words-within-two-edits-of-dictionary/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-04-22 | 2026-04-22 |
 | 2469 | [Convert the Temperature](Math/2469-convert-the-temperature/README.md) | [Math](Math/README.md) | Easy | Solved | 1 | 2026-09-11 | 2026-09-11 |
@@ -358,11 +368,14 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 2609 | [Find the Longest Balanced Substring of a Binary String](String/2609-find-the-longest-balanced-substring-of-a-binary-string/README.md) | [String](String/README.md) | Easy | Solved | 1 | 2025-08-02 | 2025-08-02 |
 | 2615 | [Sum of Distances](Array/2615-sum-of-distances/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-04-24 | 2026-04-24 |
 | 2654 | [Minimum Number of Operations to Make All Array Elements Equal to 1](Array/2654-minimum-number-of-operations-to-make-all-array-elements-equal-to-1/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2025-11-12 | 2025-11-12 |
+| 2778 | [Sum of Squares of Special Elements ](Array/2778-sum-of-squares-of-special-elements/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2026-10-11 | 2026-10-11 |
+| 2789 | [Largest Element in an Array after Merge Operations](Array/2789-largest-element-in-an-array-after-merge-operations/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-10-14 | 2026-10-14 |
 | 2833 | [Furthest Point From Origin](String/2833-furthest-point-from-origin/README.md) | [String](String/README.md) | Easy | Solved | 1 | 2026-04-24 | 2026-04-24 |
 | 2839 | [Check if Strings Can be Made Equal With Operations I](String/2839-check-if-strings-can-be-made-equal-with-operations-i/README.md) | [String](String/README.md) | Easy | Solved | 1 | 2026-03-29 | 2026-03-29 |
 | 2865 | [Beautiful Towers I](Array/2865-beautiful-towers-i/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-04-10 | 2026-04-10 |
 | 2904 | [Shortest and Lexicographically Smallest Beautiful String](String/2904-shortest-and-lexicographically-smallest-beautiful-string/README.md) | [String](String/README.md) | Medium | Solved | 1 | 2026-08-26 | 2026-08-26 |
 | 2906 | [Construct Product Matrix](Array/2906-construct-product-matrix/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-03-24 | 2026-03-24 |
+| 2913 | [Subarrays Distinct Element Sum of Squares I](Array/2913-subarrays-distinct-element-sum-of-squares-i/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2026-10-15 | 2026-10-15 |
 | 2946 | [Matrix Similarity After Cyclic Shifts](Array/2946-matrix-similarity-after-cyclic-shifts/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2026-03-27 | 2026-03-27 |
 | 2958 | [Length of Longest Subarray With at Most K Frequency](Array/2958-length-of-longest-subarray-with-at-most-k-frequency/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-08-12 | 2026-08-12 |
 | 2996 | [Smallest Missing Integer Greater Than Sequential Prefix Sum](Array/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2026-08-11 | 2026-08-11 |
@@ -410,6 +423,8 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 3708 | [Longest Fibonacci Subarray](Array/3708-longest-fibonacci-subarray/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2025-10-11 | 2025-10-11 |
 | 3709 | [Design Exam Scores Tracker](Array/3709-design-exam-scores-tracker/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2025-10-11 | 2025-10-11 |
 | 3718 | [Smallest Missing Multiple of K](Array/3718-smallest-missing-multiple-of-k/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2026-08-25 | 2026-08-25 |
+| 3723 | [Maximize Sum of Squares of Digits](Math/3723-maximize-sum-of-squares-of-digits/README.md) | [Math](Math/README.md) | Medium | Solved | 1 | 2026-10-14 | 2026-10-14 |
+| 3727 | [Maximum Alternating Sum of Squares](Array/3727-maximum-alternating-sum-of-squares/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-10-13 | 2026-10-13 |
 | 3731 | [Find Missing Elements](Array/3731-find-missing-elements/README.md) | [Array](Array/README.md) | Easy | Solved | 2 | 2025-11-02 | 2025-11-02 |
 | 3732 | [Maximum Product of Three Elements After One Replacement](Array/3732-maximum-product-of-three-elements-after-one-replacement/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2025-11-11 | 2025-11-11 |
 | 3737 | [Count Subarrays With Majority Element I](Array/3737-count-subarrays-with-majority-element-i/README.md) | [Array](Array/README.md) | Medium | Solved | 2 | 2026-06-26 | 2026-06-26 |
