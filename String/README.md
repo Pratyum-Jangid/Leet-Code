@@ -50,5 +50,6 @@ Filed under their main topic, but they use this one too.
 | 2515 | [Shortest Distance to Target String in a Circular Array](../Array/2515-shortest-distance-to-target-string-in-a-circular-array/README.md) | Array | Easy | Solved |
 | 3043 | [Find the Length of the Longest Common Prefix](../Array/3043-find-the-length-of-the-longest-common-prefix/README.md) | Array | Medium | Solved |
 | 3137 | [Minimum Number of Operations to Make Word K-Periodic](../Hash-Table/3137-minimum-number-of-operations-to-make-word-k-periodic/README.md) | Hash Table | Medium | Solved |
+| 3838 | [Weighted Word Mapping](../Array/3838-weighted-word-mapping/README.md) | Array | Easy | Solved |
 | 3889 | [Mirror Frequency Distance](../Hash-Table/3889-mirror-frequency-distance/README.md) | Hash Table | Medium | Solved |
 | 3894 | [Traffic Signal Color](../Math/3894-traffic-signal-color/README.md) | Math | Easy | Solved |

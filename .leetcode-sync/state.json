@@ -3050,6 +3050,279 @@
         {"id":2077556906,"status":"Accepted","lang":"cpp","timestamp":1784745074,"runtime":null,"memory":null},
         {"id":2144005163,"status":"Accepted","lang":"cpp","timestamp":1789582829,"runtime":"7 ms","memory":"24.2 MB"}
       ]
+    },
+    "merge-sorted-array": {
+      "id": "88",
+      "title": "Merge Sorted Array",
+      "slug": "merge-sorted-array",
+      "difficulty": "Easy",
+      "tags": ["Array","Two Pointers","Sorting"],
+      "topic": "Array",
+      "dir": "Array/0088-merge-sorted-array",
+      "first_attempt_at": 1780689900,
+      "last_attempt_at": 1780689900,
+      "solved_at": 1780689900,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2023643391,"status":"Accepted","lang":"cpp","timestamp":1780689900,"runtime":"0 ms","memory":"12.3 MB"}
+      },
+      "submissions": [
+        {"id":2023643391,"status":"Accepted","lang":"cpp","timestamp":1780689900,"runtime":"0 ms","memory":"12.3 MB"}
+      ]
+    },
+    "left-and-right-sum-differences": {
+      "id": "2574",
+      "title": "Left and Right Sum Differences",
+      "slug": "left-and-right-sum-differences",
+      "difficulty": "Easy",
+      "tags": ["Array","Prefix Sum"],
+      "topic": "Array",
+      "dir": "Array/2574-left-and-right-sum-differences",
+      "first_attempt_at": 1780731606,
+      "last_attempt_at": 1780731606,
+      "solved_at": 1780731606,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2023985583,"status":"Accepted","lang":"cpp","timestamp":1780731606,"runtime":"35 ms","memory":"15.4 MB"}
+      },
+      "submissions": [
+        {"id":2023985583,"status":"Accepted","lang":"cpp","timestamp":1780731606,"runtime":"35 ms","memory":"15.4 MB"}
+      ]
+    },
+    "maximum-product-subarray": {
+      "id": "152",
+      "title": "Maximum Product Subarray",
+      "slug": "maximum-product-subarray",
+      "difficulty": "Medium",
+      "tags": ["Array","Dynamic Programming"],
+      "topic": "Array",
+      "dir": "Array/0152-maximum-product-subarray",
+      "first_attempt_at": 1780773398,
+      "last_attempt_at": 1780773398,
+      "solved_at": 1780773398,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2024688380,"status":"Accepted","lang":"cpp","timestamp":1780773398,"runtime":"0 ms","memory":"17.8 MB"}
+      },
+      "submissions": [
+        {"id":2024688380,"status":"Accepted","lang":"cpp","timestamp":1780773398,"runtime":"0 ms","memory":"17.8 MB"}
+      ]
+    },
+    "partition-array-according-to-given-pivot": {
+      "id": "2161",
+      "title": "Partition Array According to Given Pivot",
+      "slug": "partition-array-according-to-given-pivot",
+      "difficulty": "Medium",
+      "tags": ["Array","Two Pointers","Simulation"],
+      "topic": "Array",
+      "dir": "Array/2161-partition-array-according-to-given-pivot",
+      "first_attempt_at": 1780906335,
+      "last_attempt_at": 1781982128,
+      "solved_at": 1780906335,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2040212405,"status":"Accepted","lang":"cpp","timestamp":1781982128,"runtime":"3 ms","memory":"133.4 MB"}
+      },
+      "submissions": [
+        {"id":2026126842,"status":"Accepted","lang":"cpp","timestamp":1780906335,"runtime":null,"memory":null},
+        {"id":2040212405,"status":"Accepted","lang":"cpp","timestamp":1781982128,"runtime":"3 ms","memory":"133.4 MB"}
+      ]
+    },
+    "binary-search": {
+      "id": "704",
+      "title": "Binary Search",
+      "slug": "binary-search",
+      "difficulty": "Easy",
+      "tags": ["Array","Binary Search"],
+      "topic": "Array",
+      "dir": "Array/0704-binary-search",
+      "first_attempt_at": 1781012277,
+      "last_attempt_at": 1781012277,
+      "solved_at": 1781012277,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2027563977,"status":"Accepted","lang":"cpp","timestamp":1781012277,"runtime":"0 ms","memory":"31.5 MB"}
+      },
+      "submissions": [
+        {"id":2027563977,"status":"Accepted","lang":"cpp","timestamp":1781012277,"runtime":"0 ms","memory":"31.5 MB"}
+      ]
+    },
+    "search-insert-position": {
+      "id": "35",
+      "title": "Search Insert Position",
+      "slug": "search-insert-position",
+      "difficulty": "Easy",
+      "tags": ["Array","Binary Search"],
+      "topic": "Array",
+      "dir": "Array/0035-search-insert-position",
+      "first_attempt_at": 1781012753,
+      "last_attempt_at": 1787518972,
+      "solved_at": 1781012753,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2117819466,"status":"Accepted","lang":"cpp","timestamp":1787518972,"runtime":"0 ms","memory":"13.7 MB"}
+      },
+      "submissions": [
+        {"id":2027571491,"status":"Accepted","lang":"cpp","timestamp":1781012753,"runtime":null,"memory":null},
+        {"id":2117819466,"status":"Accepted","lang":"cpp","timestamp":1787518972,"runtime":"0 ms","memory":"13.7 MB"}
+      ]
+    },
+    "find-first-and-last-position-of-element-in-sorted-array": {
+      "id": "34",
+      "title": "Find First and Last Position of Element in Sorted Array",
+      "slug": "find-first-and-last-position-of-element-in-sorted-array",
+      "difficulty": "Medium",
+      "tags": ["Array","Binary Search"],
+      "topic": "Array",
+      "dir": "Array/0034-find-first-and-last-position-of-element-in-sorted-array",
+      "first_attempt_at": 1781014592,
+      "last_attempt_at": 1781014592,
+      "solved_at": 1781014592,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2027601012,"status":"Accepted","lang":"cpp","timestamp":1781014592,"runtime":"0 ms","memory":"17.5 MB"}
+      },
+      "submissions": [
+        {"id":2027601012,"status":"Accepted","lang":"cpp","timestamp":1781014592,"runtime":"0 ms","memory":"17.5 MB"}
+      ]
+    },
+    "search-in-rotated-sorted-array": {
+      "id": "33",
+      "title": "Search in Rotated Sorted Array",
+      "slug": "search-in-rotated-sorted-array",
+      "difficulty": "Medium",
+      "tags": ["Array","Binary Search"],
+      "topic": "Array",
+      "dir": "Array/0033-search-in-rotated-sorted-array",
+      "first_attempt_at": 1781016226,
+      "last_attempt_at": 1781116921,
+      "solved_at": 1781016226,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2028996212,"status":"Accepted","lang":"cpp","timestamp":1781116921,"runtime":"0 ms","memory":"15.3 MB"}
+      },
+      "submissions": [
+        {"id":2027627545,"status":"Accepted","lang":"cpp","timestamp":1781016226,"runtime":null,"memory":null},
+        {"id":2028996212,"status":"Accepted","lang":"cpp","timestamp":1781116921,"runtime":"0 ms","memory":"15.3 MB"}
+      ]
+    },
+    "weighted-word-mapping": {
+      "id": "3838",
+      "title": "Weighted Word Mapping",
+      "slug": "weighted-word-mapping",
+      "difficulty": "Easy",
+      "tags": ["Array","String","Simulation"],
+      "topic": "Array",
+      "dir": "Array/3838-weighted-word-mapping",
+      "first_attempt_at": 1781360326,
+      "last_attempt_at": 1781360326,
+      "solved_at": 1781360326,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2031851054,"status":"Accepted","lang":"cpp","timestamp":1781360326,"runtime":"4 ms","memory":"43.7 MB"}
+      },
+      "submissions": [
+        {"id":2031851054,"status":"Accepted","lang":"cpp","timestamp":1781360326,"runtime":"4 ms","memory":"43.7 MB"}
+      ]
+    },
+    "search-in-rotated-sorted-array-ii": {
+      "id": "81",
+      "title": "Search in Rotated Sorted Array II",
+      "slug": "search-in-rotated-sorted-array-ii",
+      "difficulty": "Medium",
+      "tags": ["Array","Binary Search"],
+      "topic": "Array",
+      "dir": "Array/0081-search-in-rotated-sorted-array-ii",
+      "first_attempt_at": 1781366447,
+      "last_attempt_at": 1781366447,
+      "solved_at": 1781366447,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2031937144,"status":"Accepted","lang":"cpp","timestamp":1781366447,"runtime":"0 ms","memory":"18.1 MB"}
+      },
+      "submissions": [
+        {"id":2031937144,"status":"Accepted","lang":"cpp","timestamp":1781366447,"runtime":"0 ms","memory":"18.1 MB"}
+      ]
+    },
+    "find-minimum-in-rotated-sorted-array": {
+      "id": "153",
+      "title": "Find Minimum in Rotated Sorted Array",
+      "slug": "find-minimum-in-rotated-sorted-array",
+      "difficulty": "Medium",
+      "tags": ["Array","Binary Search"],
+      "topic": "Array",
+      "dir": "Array/0153-find-minimum-in-rotated-sorted-array",
+      "first_attempt_at": 1781528707,
+      "last_attempt_at": 1781528707,
+      "solved_at": 1781528707,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2033958985,"status":"Accepted","lang":"cpp","timestamp":1781528707,"runtime":"0 ms","memory":"14.2 MB"}
+      },
+      "submissions": [
+        {"id":2033958985,"status":"Accepted","lang":"cpp","timestamp":1781528707,"runtime":"0 ms","memory":"14.2 MB"}
+      ]
+    },
+    "angle-between-hands-of-a-clock": {
+      "id": "1344",
+      "title": "Angle Between Hands of a Clock",
+      "slug": "angle-between-hands-of-a-clock",
+      "difficulty": "Medium",
+      "tags": ["Math"],
+      "topic": "Math",
+      "dir": "Math/1344-angle-between-hands-of-a-clock",
+      "first_attempt_at": 1781792211,
+      "last_attempt_at": 1781792211,
+      "solved_at": 1781792211,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2037657414,"status":"Accepted","lang":"cpp","timestamp":1781792211,"runtime":"0 ms","memory":"8.2 MB"}
+      },
+      "submissions": [
+        {"id":2037657414,"status":"Accepted","lang":"cpp","timestamp":1781792211,"runtime":"0 ms","memory":"8.2 MB"}
+      ]
+    },
+    "single-element-in-a-sorted-array": {
+      "id": "540",
+      "title": "Single Element in a Sorted Array",
+      "slug": "single-element-in-a-sorted-array",
+      "difficulty": "Medium",
+      "tags": ["Array","Binary Search"],
+      "topic": "Array",
+      "dir": "Array/0540-single-element-in-a-sorted-array",
+      "first_attempt_at": 1781793090,
+      "last_attempt_at": 1781793090,
+      "solved_at": 1781793090,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2037672161,"status":"Accepted","lang":"cpp","timestamp":1781793090,"runtime":"0 ms","memory":"26.1 MB"}
+      },
+      "submissions": [
+        {"id":2037672161,"status":"Accepted","lang":"cpp","timestamp":1781793090,"runtime":"0 ms","memory":"26.1 MB"}
+      ]
+    },
+    "find-peak-element": {
+      "id": "162",
+      "title": "Find Peak Element",
+      "slug": "find-peak-element",
+      "difficulty": "Medium",
+      "tags": ["Array","Binary Search"],
+      "topic": "Array",
+      "dir": "Array/0162-find-peak-element",
+      "first_attempt_at": 1781794457,
+      "last_attempt_at": 1781794457,
+      "solved_at": 1781794457,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2037695225,"status":"Accepted","lang":"cpp","timestamp":1781794457,"runtime":"0 ms","memory":"12.6 MB"}
+      },
+      "submissions": [
+        {"id":2037695225,"status":"Accepted","lang":"cpp","timestamp":1781794457,"runtime":"0 ms","memory":"12.6 MB"}
+      ]
+    },
+    "maximum-ice-cream-bars": {
+      "id": "1833",
+      "title": "Maximum Ice Cream Bars",
+      "slug": "maximum-ice-cream-bars",
+      "difficulty": "Medium",
+      "tags": ["Array","Greedy","Sorting","Counting Sort"],
+      "topic": "Array",
+      "dir": "Array/1833-maximum-ice-cream-bars",
+      "first_attempt_at": 1782053388,
+      "last_attempt_at": 1782053388,
+      "solved_at": 1782053388,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2041097255,"status":"Accepted","lang":"cpp","timestamp":1782053388,"runtime":"31 ms","memory":"80.4 MB"}
+      },
+      "submissions": [
+        {"id":2041097255,"status":"Accepted","lang":"cpp","timestamp":1782053388,"runtime":"31 ms","memory":"80.4 MB"}
+      ]
     }
   }
 }
