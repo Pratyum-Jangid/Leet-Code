@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 8 | 8 | 0 | 5 | 3 | 0 |
+| 9 | 9 | 0 | 6 | 3 | 0 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -16,6 +16,7 @@
 | 3370 | [Smallest Number With All Set Bits](../Math/3370-smallest-number-with-all-set-bits/README.md) | Easy | Solved | 2 | c | 2025-10-29 |
 | 3622 | [Check Divisibility by Digit Sum and Product](../Math/3622-check-divisibility-by-digit-sum-and-product/README.md) | Easy | Solved | 2 | c | 2025-07-20 |
 | 3881 | [Direction Assignments with Exactly K Visible People](../Math/3881-direction-assignments-with-exactly-k-visible-people/README.md) | Medium | Solved | 1 | cpp | 2026-03-28 |
+| 3894 | [Traffic Signal Color](../Math/3894-traffic-signal-color/README.md) | Easy | Solved | 1 | cpp | 2026-04-11 |
 
 ## Also tagged Math
 
@@ -32,5 +33,9 @@ Filed under their main topic, but they use this one too.
 | 2654 | [Minimum Number of Operations to Make All Array Elements Equal to 1](../Array/2654-minimum-number-of-operations-to-make-all-array-elements-equal-to-1/README.md) | Array | Medium | Solved |
 | 2946 | [Matrix Similarity After Cyclic Shifts](../Array/2946-matrix-similarity-after-cyclic-shifts/README.md) | Array | Easy | Solved |
 | 3289 | [The Two Sneaky Numbers of Digitville](../Array/3289-the-two-sneaky-numbers-of-digitville/README.md) | Array | Easy | Solved |
+| 3589 | [Count Prime-Gap Balanced Subarrays](../Array/3589-count-prime-gap-balanced-subarrays/README.md) | Array | Medium | Solved |
 | 3732 | [Maximum Product of Three Elements After One Replacement](../Array/3732-maximum-product-of-three-elements-after-one-replacement/README.md) | Array | Medium | Solved |
 | 3867 | [Sum of GCD of Formed Pairs](../Array/3867-sum-of-gcd-of-formed-pairs/README.md) | Array | Medium | Solved |
+| 3895 | [Count Digit Appearances](../Array/3895-count-digit-appearances/README.md) | Array | Medium | Solved |
+| 3896 | [Minimum Operations to Transform Array into Alternating Prime](../Array/3896-minimum-operations-to-transform-array-into-alternating-prime/README.md) | Array | Medium | Solved |
+| 3899 | [Angles of a Triangle](../Array/3899-angles-of-a-triangle/README.md) | Array | Medium | Solved |

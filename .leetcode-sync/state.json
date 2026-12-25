@@ -2228,6 +2228,277 @@
       "submissions": [
         {"id":1974488400,"status":"Accepted","lang":"cpp","timestamp":1775828092,"runtime":"4 ms","memory":"28.7 MB"}
       ]
+    },
+    "beautiful-towers-i": {
+      "id": "2865",
+      "title": "Beautiful Towers I",
+      "slug": "beautiful-towers-i",
+      "difficulty": "Medium",
+      "tags": ["Array","Stack","Monotonic Stack"],
+      "topic": "Array",
+      "dir": "Array/2865-beautiful-towers-i",
+      "first_attempt_at": 1775830200,
+      "last_attempt_at": 1775830200,
+      "solved_at": 1775830200,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":1974516167,"status":"Accepted","lang":"cpp","timestamp":1775830200,"runtime":"6 ms","memory":"28.5 MB"}
+      },
+      "submissions": [
+        {"id":1974516167,"status":"Accepted","lang":"cpp","timestamp":1775830200,"runtime":"6 ms","memory":"28.5 MB"}
+      ]
+    },
+    "traffic-signal-color": {
+      "id": "3894",
+      "title": "Traffic Signal Color",
+      "slug": "traffic-signal-color",
+      "difficulty": "Easy",
+      "tags": ["Math","String","Simulation"],
+      "topic": "Math",
+      "dir": "Math/3894-traffic-signal-color",
+      "first_attempt_at": 1775918176,
+      "last_attempt_at": 1775918176,
+      "solved_at": 1775918176,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":1975390913,"status":"Accepted","lang":"cpp","timestamp":1775918176,"runtime":"0 ms","memory":"7.8 MB"}
+      },
+      "submissions": [
+        {"id":1975390913,"status":"Accepted","lang":"cpp","timestamp":1775918176,"runtime":"0 ms","memory":"7.8 MB"}
+      ]
+    },
+    "count-digit-appearances": {
+      "id": "3895",
+      "title": "Count Digit Appearances",
+      "slug": "count-digit-appearances",
+      "difficulty": "Medium",
+      "tags": ["Array","Math"],
+      "topic": "Array",
+      "dir": "Array/3895-count-digit-appearances",
+      "first_attempt_at": 1775918533,
+      "last_attempt_at": 1775918533,
+      "solved_at": 1775918533,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":1975409801,"status":"Accepted","lang":"cpp","timestamp":1775918533,"runtime":"86 ms","memory":"60.4 MB"}
+      },
+      "submissions": [
+        {"id":1975409801,"status":"Accepted","lang":"cpp","timestamp":1775918533,"runtime":"86 ms","memory":"60.4 MB"}
+      ]
+    },
+    "minimum-operations-to-transform-array-into-alternating-prime": {
+      "id": "3896",
+      "title": "Minimum Operations to Transform Array into Alternating Prime",
+      "slug": "minimum-operations-to-transform-array-into-alternating-prime",
+      "difficulty": "Medium",
+      "tags": ["Array","Math","Two Pointers","Binary Search","Sorting","Number Theory"],
+      "topic": "Array",
+      "dir": "Array/3896-minimum-operations-to-transform-array-into-alternating-prime",
+      "first_attempt_at": 1775919623,
+      "last_attempt_at": 1775919623,
+      "solved_at": 1775919623,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":1975455748,"status":"Accepted","lang":"cpp","timestamp":1775919623,"runtime":"296 ms","memory":"116.7 MB"}
+      },
+      "submissions": [
+        {"id":1975455748,"status":"Accepted","lang":"cpp","timestamp":1775919623,"runtime":"296 ms","memory":"116.7 MB"}
+      ]
+    },
+    "minimum-distance-between-three-equal-elements-ii": {
+      "id": "3741",
+      "title": "Minimum Distance Between Three Equal Elements II",
+      "slug": "minimum-distance-between-three-equal-elements-ii",
+      "difficulty": "Medium",
+      "tags": ["Array","Hash Table"],
+      "topic": "Array",
+      "dir": "Array/3741-minimum-distance-between-three-equal-elements-ii",
+      "first_attempt_at": 1775933291,
+      "last_attempt_at": 1775933291,
+      "solved_at": 1775933291,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":1975715506,"status":"Accepted","lang":"cpp","timestamp":1775933291,"runtime":"375 ms","memory":"343.5 MB"}
+      },
+      "submissions": [
+        {"id":1975715506,"status":"Accepted","lang":"cpp","timestamp":1775933291,"runtime":"375 ms","memory":"343.5 MB"}
+      ]
+    },
+    "find-the-degree-of-each-vertex": {
+      "id": "3898",
+      "title": "Find the Degree of Each Vertex",
+      "slug": "find-the-degree-of-each-vertex",
+      "difficulty": "Easy",
+      "tags": ["Array","Graph Theory","Matrix"],
+      "topic": "Array",
+      "dir": "Array/3898-find-the-degree-of-each-vertex",
+      "first_attempt_at": 1775972624,
+      "last_attempt_at": 1775972624,
+      "solved_at": 1775972624,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":1976101667,"status":"Accepted","lang":"cpp","timestamp":1775972624,"runtime":"8 ms","memory":"54.4 MB"}
+      },
+      "submissions": [
+        {"id":1976101667,"status":"Accepted","lang":"cpp","timestamp":1775972624,"runtime":"8 ms","memory":"54.4 MB"}
+      ]
+    },
+    "angles-of-a-triangle": {
+      "id": "3899",
+      "title": "Angles of a Triangle",
+      "slug": "angles-of-a-triangle",
+      "difficulty": "Medium",
+      "tags": ["Array","Math","Geometry"],
+      "topic": "Array",
+      "dir": "Array/3899-angles-of-a-triangle",
+      "first_attempt_at": 1775973979,
+      "last_attempt_at": 1775973979,
+      "solved_at": 1775973979,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":1976118377,"status":"Accepted","lang":"cpp","timestamp":1775973979,"runtime":"0 ms","memory":"28.9 MB"}
+      },
+      "submissions": [
+        {"id":1976118377,"status":"Accepted","lang":"cpp","timestamp":1775973979,"runtime":"0 ms","memory":"28.9 MB"}
+      ]
+    },
+    "maximum-value-of-concatenated-binary-segments": {
+      "id": "3897",
+      "title": "Maximum Value of Concatenated Binary Segments",
+      "slug": "maximum-value-of-concatenated-binary-segments",
+      "difficulty": "Hard",
+      "tags": ["Array","Greedy","Sorting"],
+      "topic": "Array",
+      "dir": "Array/3897-maximum-value-of-concatenated-binary-segments",
+      "first_attempt_at": 1775976055,
+      "last_attempt_at": 1775976055,
+      "solved_at": 1775976055,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":1976145215,"status":"Accepted","lang":"cpp","timestamp":1775976055,"runtime":"231 ms","memory":"140.1 MB"}
+      },
+      "submissions": [
+        {"id":1976145215,"status":"Accepted","lang":"cpp","timestamp":1775976055,"runtime":"231 ms","memory":"140.1 MB"}
+      ]
+    },
+    "number-of-recent-calls": {
+      "id": "933",
+      "title": "Number of Recent Calls",
+      "slug": "number-of-recent-calls",
+      "difficulty": "Easy",
+      "tags": ["Design","Queue","Data Stream"],
+      "topic": "Design",
+      "dir": "Design/0933-number-of-recent-calls",
+      "first_attempt_at": 1775987258,
+      "last_attempt_at": 1775987258,
+      "solved_at": 1775987258,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":1976272867,"status":"Accepted","lang":"cpp","timestamp":1775987258,"runtime":"3 ms","memory":"64.2 MB"}
+      },
+      "submissions": [
+        {"id":1976272867,"status":"Accepted","lang":"cpp","timestamp":1775987258,"runtime":"3 ms","memory":"64.2 MB"}
+      ]
+    },
+    "dota2-senate": {
+      "id": "649",
+      "title": "Dota2 Senate",
+      "slug": "dota2-senate",
+      "difficulty": "Medium",
+      "tags": ["String","Greedy","Queue"],
+      "topic": "String",
+      "dir": "String/0649-dota2-senate",
+      "first_attempt_at": 1775989762,
+      "last_attempt_at": 1787650208,
+      "solved_at": 1775989762,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2119467544,"status":"Accepted","lang":"cpp","timestamp":1787650208,"runtime":"7 ms","memory":"11.5 MB"}
+      },
+      "submissions": [
+        {"id":1976302254,"status":"Accepted","lang":"cpp","timestamp":1775989762,"runtime":null,"memory":null},
+        {"id":2119467544,"status":"Accepted","lang":"cpp","timestamp":1787650208,"runtime":"7 ms","memory":"11.5 MB"}
+      ]
+    },
+    "minimum-distance-to-the-target-element": {
+      "id": "1848",
+      "title": "Minimum Distance to the Target Element",
+      "slug": "minimum-distance-to-the-target-element",
+      "difficulty": "Easy",
+      "tags": ["Array"],
+      "topic": "Array",
+      "dir": "Array/1848-minimum-distance-to-the-target-element",
+      "first_attempt_at": 1776088346,
+      "last_attempt_at": 1776088346,
+      "solved_at": 1776088346,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":1977362854,"status":"Accepted","lang":"cpp","timestamp":1776088346,"runtime":"0 ms","memory":"13.2 MB"}
+      },
+      "submissions": [
+        {"id":1977362854,"status":"Accepted","lang":"cpp","timestamp":1776088346,"runtime":"0 ms","memory":"13.2 MB"}
+      ]
+    },
+    "count-prime-gap-balanced-subarrays": {
+      "id": "3589",
+      "title": "Count Prime-Gap Balanced Subarrays",
+      "slug": "count-prime-gap-balanced-subarrays",
+      "difficulty": "Medium",
+      "tags": ["Array","Math","Queue","Sliding Window","Number Theory","Monotonic Queue"],
+      "topic": "Array",
+      "dir": "Array/3589-count-prime-gap-balanced-subarrays",
+      "first_attempt_at": 1776091829,
+      "last_attempt_at": 1776091829,
+      "solved_at": 1776091829,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":1977413974,"status":"Accepted","lang":"cpp","timestamp":1776091829,"runtime":"531 ms","memory":"325.4 MB"}
+      },
+      "submissions": [
+        {"id":1977413974,"status":"Accepted","lang":"cpp","timestamp":1776091829,"runtime":"531 ms","memory":"325.4 MB"}
+      ]
+    },
+    "frequency-of-the-most-frequent-element": {
+      "id": "1838",
+      "title": "Frequency of the Most Frequent Element",
+      "slug": "frequency-of-the-most-frequent-element",
+      "difficulty": "Medium",
+      "tags": ["Array","Binary Search","Greedy","Sliding Window","Sorting","Prefix Sum"],
+      "topic": "Array",
+      "dir": "Array/1838-frequency-of-the-most-frequent-element",
+      "first_attempt_at": 1776180004,
+      "last_attempt_at": 1776180004,
+      "solved_at": 1776180004,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":1978386140,"status":"Accepted","lang":"cpp","timestamp":1776180004,"runtime":"33 ms","memory":"105.8 MB"}
+      },
+      "submissions": [
+        {"id":1978386140,"status":"Accepted","lang":"cpp","timestamp":1776180004,"runtime":"33 ms","memory":"105.8 MB"}
+      ]
+    },
+    "shortest-distance-to-target-string-in-a-circular-array": {
+      "id": "2515",
+      "title": "Shortest Distance to Target String in a Circular Array",
+      "slug": "shortest-distance-to-target-string-in-a-circular-array",
+      "difficulty": "Easy",
+      "tags": ["Array","String"],
+      "topic": "Array",
+      "dir": "Array/2515-shortest-distance-to-target-string-in-a-circular-array",
+      "first_attempt_at": 1776280219,
+      "last_attempt_at": 1776280219,
+      "solved_at": 1776280219,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":1979506360,"status":"Accepted","lang":"cpp","timestamp":1776280219,"runtime":"0 ms","memory":"18.3 MB"}
+      },
+      "submissions": [
+        {"id":1979506360,"status":"Accepted","lang":"cpp","timestamp":1776280219,"runtime":"0 ms","memory":"18.3 MB"}
+      ]
+    },
+    "closest-equal-element-queries": {
+      "id": "3488",
+      "title": "Closest Equal Element Queries",
+      "slug": "closest-equal-element-queries",
+      "difficulty": "Medium",
+      "tags": ["Array","Hash Table","Binary Search"],
+      "topic": "Array",
+      "dir": "Array/3488-closest-equal-element-queries",
+      "first_attempt_at": 1776350826,
+      "last_attempt_at": 1776350826,
+      "solved_at": 1776350826,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":1980140804,"status":"Accepted","lang":"cpp","timestamp":1776350826,"runtime":"242 ms","memory":"212.2 MB"}
+      },
+      "submissions": [
+        {"id":1980140804,"status":"Accepted","lang":"cpp","timestamp":1776350826,"runtime":"242 ms","memory":"212.2 MB"}
+      ]
     }
   }
 }

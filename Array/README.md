@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 77 | 77 | 0 | 32 | 40 | 5 |
+| 89 | 89 | 0 | 35 | 48 | 6 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -47,6 +47,8 @@
 | 1673 | [Find the Most Competitive Subsequence](../Array/1673-find-the-most-competitive-subsequence/README.md) | Medium | Solved | 1 | cpp | 2026-04-10 |
 | 1679 | [Max Number of K-Sum Pairs](../Array/1679-max-number-of-k-sum-pairs/README.md) | Medium | Solved | 1 | cpp | 2026-03-10 |
 | 1732 | [Find the Highest Altitude](../Array/1732-find-the-highest-altitude/README.md) | Easy | Solved | 2 | cpp | 2026-03-16 |
+| 1838 | [Frequency of the Most Frequent Element](../Array/1838-frequency-of-the-most-frequent-element/README.md) | Medium | Solved | 1 | cpp | 2026-04-14 |
+| 1848 | [Minimum Distance to the Target Element](../Array/1848-minimum-distance-to-the-target-element/README.md) | Easy | Solved | 1 | cpp | 2026-04-13 |
 | 1877 | [Minimize Maximum Pair Sum in Array](../Array/1877-minimize-maximum-pair-sum-in-array/README.md) | Medium | Solved | 1 | cpp | 2026-01-25 |
 | 1984 | [Minimum Difference Between Highest and Lowest of K Scores](../Array/1984-minimum-difference-between-highest-and-lowest-of-k-scores/README.md) | Easy | Solved | 1 | cpp | 2026-01-26 |
 | 2059 | [Minimum Operations to Convert Number](../Array/2059-minimum-operations-to-convert-number/README.md) | Medium | Solved | 1 | cpp | 2026-04-07 |
@@ -57,8 +59,10 @@
 | 2348 | [Number of Zero-Filled Subarrays](../Array/2348-number-of-zero-filled-subarrays/README.md) | Medium | Solved | 1 | c | 2025-08-19 |
 | 2352 | [Equal Row and Column Pairs](../Array/2352-equal-row-and-column-pairs/README.md) | Medium | Solved | 1 | cpp | 2026-03-31 |
 | 2438 | [Range Product Queries of Powers](../Array/2438-range-product-queries-of-powers/README.md) | Medium | Solved | 1 | c | 2025-08-11 |
+| 2515 | [Shortest Distance to Target String in a Circular Array](../Array/2515-shortest-distance-to-target-string-in-a-circular-array/README.md) | Easy | Solved | 1 | cpp | 2026-04-16 |
 | 2598 | [Smallest Missing Non-negative Integer After Operations](../Array/2598-smallest-missing-non-negative-integer-after-operations/README.md) | Medium | Solved | 1 | c | 2025-10-16 |
 | 2654 | [Minimum Number of Operations to Make All Array Elements Equal to 1](../Array/2654-minimum-number-of-operations-to-make-all-array-elements-equal-to-1/README.md) | Medium | Solved | 1 | cpp | 2025-11-12 |
+| 2865 | [Beautiful Towers I](../Array/2865-beautiful-towers-i/README.md) | Medium | Solved | 1 | cpp | 2026-04-10 |
 | 2906 | [Construct Product Matrix](../Array/2906-construct-product-matrix/README.md) | Medium | Solved | 1 | cpp | 2026-03-24 |
 | 2946 | [Matrix Similarity After Cyclic Shifts](../Array/2946-matrix-similarity-after-cyclic-shifts/README.md) | Easy | Solved | 1 | cpp | 2026-03-27 |
 | 3010 | [Divide an Array Into Subarrays With Minimum Cost I](../Array/3010-divide-an-array-into-subarrays-with-minimum-cost-i/README.md) | Easy | Solved | 1 | cpp | 2026-02-01 |
@@ -69,7 +73,9 @@
 | 3318 | [Find X-Sum of All K-Long Subarrays I](../Array/3318-find-x-sum-of-all-k-long-subarrays-i/README.md) | Easy | Solved | 1 | cpp | 2025-11-05 |
 | 3379 | [Transformed Array](../Array/3379-transformed-array/README.md) | Easy | Solved | 3 | cpp | 2026-02-06 |
 | 3487 | [Maximum Unique Subarray Sum After Deletion](../Array/3487-maximum-unique-subarray-sum-after-deletion/README.md) | Easy | Solved | 1 | c | 2025-07-26 |
+| 3488 | [Closest Equal Element Queries](../Array/3488-closest-equal-element-queries/README.md) | Medium | Solved | 1 | cpp | 2026-04-16 |
 | 3507 | [Minimum Pair Removal to Sort Array I](../Array/3507-minimum-pair-removal-to-sort-array-i/README.md) | Easy | Solved | 1 | cpp | 2026-01-22 |
+| 3589 | [Count Prime-Gap Balanced Subarrays](../Array/3589-count-prime-gap-balanced-subarrays/README.md) | Medium | Solved | 1 | cpp | 2026-04-13 |
 | 3634 | [Minimum Removals to Balance Array](../Array/3634-minimum-removals-to-balance-array/README.md) | Medium | Solved | 1 | cpp | 2026-02-06 |
 | 3637 | [Trionic Array I](../Array/3637-trionic-array-i/README.md) | Easy | Solved | 1 | cpp | 2026-02-03 |
 | 3653 | [XOR After Range Multiplication Queries I](../Array/3653-xor-after-range-multiplication-queries-i/README.md) | Medium | Solved | 1 | cpp | 2026-04-08 |
@@ -78,6 +84,7 @@
 | 3731 | [Find Missing Elements](../Array/3731-find-missing-elements/README.md) | Easy | Solved | 2 | cpp | 2025-11-02 |
 | 3732 | [Maximum Product of Three Elements After One Replacement](../Array/3732-maximum-product-of-three-elements-after-one-replacement/README.md) | Medium | Solved | 1 | cpp | 2025-11-11 |
 | 3740 | [Minimum Distance Between Three Equal Elements I](../Array/3740-minimum-distance-between-three-equal-elements-i/README.md) | Easy | Solved | 1 | cpp | 2026-04-10 |
+| 3741 | [Minimum Distance Between Three Equal Elements II](../Array/3741-minimum-distance-between-three-equal-elements-ii/README.md) | Medium | Solved | 1 | cpp | 2026-04-12 |
 | 3833 | [Count Dominant Indices](../Array/3833-count-dominant-indices/README.md) | Easy | Solved | 1 | cpp | 2026-02-08 |
 | 3834 | [Merge Adjacent Equal Elements](../Array/3834-merge-adjacent-equal-elements/README.md) | Medium | Solved | 1 | cpp | 2026-02-08 |
 | 3866 | [First Unique Even Element](../Array/3866-first-unique-even-element/README.md) | Easy | Solved | 1 | cpp | 2026-03-14 |
@@ -85,3 +92,8 @@
 | 3868 | [Minimum Cost to Equalize Arrays Using Swaps](../Array/3868-minimum-cost-to-equalize-arrays-using-swaps/README.md) | Medium | Solved | 1 | cpp | 2026-03-14 |
 | 3880 | [Minimum Absolute Difference Between Two Values](../Array/3880-minimum-absolute-difference-between-two-values/README.md) | Easy | Solved | 1 | cpp | 2026-03-28 |
 | 3882 | [Minimum XOR Path in a Grid](../Array/3882-minimum-xor-path-in-a-grid/README.md) | Medium | Solved | 1 | cpp | 2026-03-28 |
+| 3895 | [Count Digit Appearances](../Array/3895-count-digit-appearances/README.md) | Medium | Solved | 1 | cpp | 2026-04-11 |
+| 3896 | [Minimum Operations to Transform Array into Alternating Prime](../Array/3896-minimum-operations-to-transform-array-into-alternating-prime/README.md) | Medium | Solved | 1 | cpp | 2026-04-11 |
+| 3897 | [Maximum Value of Concatenated Binary Segments](../Array/3897-maximum-value-of-concatenated-binary-segments/README.md) | Hard | Solved | 1 | cpp | 2026-04-12 |
+| 3898 | [Find the Degree of Each Vertex](../Array/3898-find-the-degree-of-each-vertex/README.md) | Easy | Solved | 1 | cpp | 2026-04-12 |
+| 3899 | [Angles of a Triangle](../Array/3899-angles-of-a-triangle/README.md) | Medium | Solved | 1 | cpp | 2026-04-12 |

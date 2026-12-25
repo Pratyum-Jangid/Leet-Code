@@ -9,3 +9,11 @@
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
 | 3650 | [Minimum Cost Path with Edge Reversals](../Graph-Theory/3650-minimum-cost-path-with-edge-reversals/README.md) | Medium | Solved | 1 | cpp | 2026-01-27 |
+
+## Also tagged Graph Theory
+
+Filed under their main topic, but they use this one too.
+
+| # | Problem | Filed under | Difficulty | Status |
+| --- | --- | --- | --- | --- |
+| 3898 | [Find the Degree of Each Vertex](../Array/3898-find-the-degree-of-each-vertex/README.md) | Array | Easy | Solved |

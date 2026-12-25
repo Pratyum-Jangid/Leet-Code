@@ -28,3 +28,4 @@ Filed under their main topic, but they use this one too.
 | 1877 | [Minimize Maximum Pair Sum in Array](../Array/1877-minimize-maximum-pair-sum-in-array/README.md) | Array | Medium | Solved |
 | 2110 | [Number of Smooth Descent Periods of a Stock](../Array/2110-number-of-smooth-descent-periods-of-a-stock/README.md) | Array | Medium | Solved |
 | 3867 | [Sum of GCD of Formed Pairs](../Array/3867-sum-of-gcd-of-formed-pairs/README.md) | Array | Medium | Solved |
+| 3896 | [Minimum Operations to Transform Array into Alternating Prime](../Array/3896-minimum-operations-to-transform-array-into-alternating-prime/README.md) | Array | Medium | Solved |

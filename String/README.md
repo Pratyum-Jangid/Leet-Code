@@ -4,12 +4,13 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 13 | 13 | 0 | 6 | 6 | 1 |
+| 14 | 14 | 0 | 6 | 7 | 1 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
 | 97 | [Interleaving String](../String/0097-interleaving-string/README.md) | Medium | Solved | 2 | cpp | 2026-01-26 |
 | 394 | [Decode String](../String/0394-decode-string/README.md) | Medium | Solved | 2 | cpp | 2026-04-06 |
+| 649 | [Dota2 Senate](../String/0649-dota2-senate/README.md) | Medium | Solved | 2 | cpp | 2026-04-12 |
 | 921 | [Minimum Add to Make Parentheses Valid](../String/0921-minimum-add-to-make-parentheses-valid/README.md) | Medium | Solved | 2 | cpp, python | 2025-08-03 |
 | 1003 | [Check If Word Is Valid After Substitutions](../String/1003-check-if-word-is-valid-after-substitutions/README.md) | Medium | Solved | 1 | cpp | 2026-04-07 |
 | 1456 | [Maximum Number of Vowels in a Substring of Given Length](../String/1456-maximum-number-of-vowels-in-a-substring-of-given-length/README.md) | Medium | Solved | 1 | cpp | 2026-03-14 |
@@ -44,5 +45,7 @@ Filed under their main topic, but they use this one too.
 | 1657 | [Determine if Two Strings Are Close](../Hash-Table/1657-determine-if-two-strings-are-close/README.md) | Hash Table | Medium | Solved |
 | 1768 | [Merge Strings Alternately](../Two-Pointers/1768-merge-strings-alternately/README.md) | Two Pointers | Easy | Solved |
 | 2343 | [Query Kth Smallest Trimmed Number](../Array/2343-query-kth-smallest-trimmed-number/README.md) | Array | Medium | Solved |
+| 2515 | [Shortest Distance to Target String in a Circular Array](../Array/2515-shortest-distance-to-target-string-in-a-circular-array/README.md) | Array | Easy | Solved |
 | 3137 | [Minimum Number of Operations to Make Word K-Periodic](../Hash-Table/3137-minimum-number-of-operations-to-make-word-k-periodic/README.md) | Hash Table | Medium | Solved |
 | 3889 | [Mirror Frequency Distance](../Hash-Table/3889-mirror-frequency-distance/README.md) | Hash Table | Medium | Solved |
+| 3894 | [Traffic Signal Color](../Math/3894-traffic-signal-color/README.md) | Math | Easy | Solved |
