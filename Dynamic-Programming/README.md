@@ -17,6 +17,7 @@ Filed under their main topic, but they use this one too.
 | # | Problem | Filed under | Difficulty | Status |
 | --- | --- | --- | --- | --- |
 | 5 | [Longest Palindromic Substring](../Two-Pointers/0005-longest-palindromic-substring/README.md) | Two Pointers | Medium | Solved |
+| 22 | [Generate Parentheses](../String/0022-generate-parentheses/README.md) | String | Medium | Solved |
 | 53 | [Maximum Subarray](../Array/0053-maximum-subarray/README.md) | Array | Medium | Solved |
 | 97 | [Interleaving String](../String/0097-interleaving-string/README.md) | String | Medium | Solved |
 | 118 | [Pascal's Triangle](../Array/0118-pascals-triangle/README.md) | Array | Easy | Solved |

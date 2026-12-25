@@ -25,12 +25,18 @@ Filed under their main topic, but they use this one too.
 | 11 | [Container With Most Water](../Array/0011-container-with-most-water/README.md) | Array | Medium | Solved |
 | 15 | [3Sum](../Array/0015-3sum/README.md) | Array | Medium | Solved |
 | 18 | [4Sum](../Array/0018-4sum/README.md) | Array | Medium | Solved |
+| 19 | [Remove Nth Node From End of List](../Linked-List/0019-remove-nth-node-from-end-of-list/README.md) | Linked List | Medium | Solved |
 | 26 | [Remove Duplicates from Sorted Array](../Array/0026-remove-duplicates-from-sorted-array/README.md) | Array | Easy | Solved |
 | 31 | [Next Permutation](../Array/0031-next-permutation/README.md) | Array | Medium | Solved |
+| 61 | [Rotate List](../Linked-List/0061-rotate-list/README.md) | Linked List | Medium | Solved |
 | 75 | [Sort Colors](../Array/0075-sort-colors/README.md) | Array | Medium | Solved |
 | 88 | [Merge Sorted Array](../Array/0088-merge-sorted-array/README.md) | Array | Easy | Solved |
 | 141 | [Linked List Cycle](../Hash-Table/0141-linked-list-cycle/README.md) | Hash Table | Easy | Solved |
+| 142 | [Linked List Cycle II](../Hash-Table/0142-linked-list-cycle-ii/README.md) | Hash Table | Medium | Solved |
+| 148 | [Sort List](../Linked-List/0148-sort-list/README.md) | Linked List | Medium | Solved |
+| 160 | [Intersection of Two Linked Lists](../Hash-Table/0160-intersection-of-two-linked-lists/README.md) | Hash Table | Easy | Solved |
 | 189 | [Rotate Array](../Array/0189-rotate-array/README.md) | Array | Medium | Solved |
+| 234 | [Palindrome Linked List](../Linked-List/0234-palindrome-linked-list/README.md) | Linked List | Easy | Solved |
 | 283 | [Move Zeroes](../Array/0283-move-zeroes/README.md) | Array | Easy | Solved |
 | 876 | [Middle of the Linked List](../Linked-List/0876-middle-of-the-linked-list/README.md) | Linked List | Easy | Solved |
 | 1679 | [Max Number of K-Sum Pairs](../Array/1679-max-number-of-k-sum-pairs/README.md) | Array | Medium | Solved |

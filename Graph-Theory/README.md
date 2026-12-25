@@ -17,4 +17,5 @@ Filed under their main topic, but they use this one too.
 | # | Problem | Filed under | Difficulty | Status |
 | --- | --- | --- | --- | --- |
 | 2492 | [Minimum Score of a Path Between Two Cities](../Depth-First-Search/2492-minimum-score-of-a-path-between-two-cities/README.md) | Depth-First Search | Medium | Solved |
+| 3532 | [Path Existence Queries in a Graph I](../Array/3532-path-existence-queries-in-a-graph-i/README.md) | Array | Medium | Solved |
 | 3898 | [Find the Degree of Each Vertex](../Array/3898-find-the-degree-of-each-vertex/README.md) | Array | Easy | Solved |

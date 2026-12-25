@@ -3867,6 +3867,277 @@
       "submissions": [
         {"id":2060391317,"status":"Accepted","lang":"cpp","timestamp":1783507302,"runtime":"9 ms","memory":"11.7 MB"}
       ]
+    },
+    "linked-list-cycle-ii": {
+      "id": "142",
+      "title": "Linked List Cycle II",
+      "slug": "linked-list-cycle-ii",
+      "difficulty": "Medium",
+      "tags": ["Hash Table","Linked List","Two Pointers","Floyd's Cycle Finding Algorithm"],
+      "topic": "Hash Table",
+      "dir": "Hash-Table/0142-linked-list-cycle-ii",
+      "first_attempt_at": 1783508281,
+      "last_attempt_at": 1783508281,
+      "solved_at": 1783508281,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2060407633,"status":"Accepted","lang":"cpp","timestamp":1783508281,"runtime":"10 ms","memory":"11.5 MB"}
+      },
+      "submissions": [
+        {"id":2060407633,"status":"Accepted","lang":"cpp","timestamp":1783508281,"runtime":"10 ms","memory":"11.5 MB"}
+      ]
+    },
+    "palindrome-linked-list": {
+      "id": "234",
+      "title": "Palindrome Linked List",
+      "slug": "palindrome-linked-list",
+      "difficulty": "Easy",
+      "tags": ["Linked List","Two Pointers","Stack","Recursion"],
+      "topic": "Linked List",
+      "dir": "Linked-List/0234-palindrome-linked-list",
+      "first_attempt_at": 1783512625,
+      "last_attempt_at": 1783512625,
+      "solved_at": 1783512625,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2060473859,"status":"Accepted","lang":"cpp","timestamp":1783512625,"runtime":"0 ms","memory":"132.1 MB"}
+      },
+      "submissions": [
+        {"id":2060473859,"status":"Accepted","lang":"cpp","timestamp":1783512625,"runtime":"0 ms","memory":"132.1 MB"}
+      ]
+    },
+    "path-existence-queries-in-a-graph-i": {
+      "id": "3532",
+      "title": "Path Existence Queries in a Graph I",
+      "slug": "path-existence-queries-in-a-graph-i",
+      "difficulty": "Medium",
+      "tags": ["Array","Hash Table","Binary Search","Union-Find","Graph Theory"],
+      "topic": "Array",
+      "dir": "Array/3532-path-existence-queries-in-a-graph-i",
+      "first_attempt_at": 1783593458,
+      "last_attempt_at": 1783593458,
+      "solved_at": 1783593458,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2061609816,"status":"Accepted","lang":"cpp","timestamp":1783593458,"runtime":"8 ms","memory":"224 MB"}
+      },
+      "submissions": [
+        {"id":2061609816,"status":"Accepted","lang":"cpp","timestamp":1783593458,"runtime":"8 ms","memory":"224 MB"}
+      ]
+    },
+    "remove-nth-node-from-end-of-list": {
+      "id": "19",
+      "title": "Remove Nth Node From End of List",
+      "slug": "remove-nth-node-from-end-of-list",
+      "difficulty": "Medium",
+      "tags": ["Linked List","Two Pointers"],
+      "topic": "Linked List",
+      "dir": "Linked-List/0019-remove-nth-node-from-end-of-list",
+      "first_attempt_at": 1783601353,
+      "last_attempt_at": 1783601353,
+      "solved_at": 1783601353,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2061727882,"status":"Accepted","lang":"cpp","timestamp":1783601353,"runtime":"0 ms","memory":"14.9 MB"}
+      },
+      "submissions": [
+        {"id":2061727882,"status":"Accepted","lang":"cpp","timestamp":1783601353,"runtime":"0 ms","memory":"14.9 MB"}
+      ]
+    },
+    "sort-list": {
+      "id": "148",
+      "title": "Sort List",
+      "slug": "sort-list",
+      "difficulty": "Medium",
+      "tags": ["Linked List","Two Pointers","Divide and Conquer","Sorting","Merge Sort"],
+      "topic": "Linked List",
+      "dir": "Linked-List/0148-sort-list",
+      "first_attempt_at": 1783602478,
+      "last_attempt_at": 1783602478,
+      "solved_at": 1783602478,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2061746285,"status":"Accepted","lang":"cpp","timestamp":1783602478,"runtime":"19 ms","memory":"58.2 MB"}
+      },
+      "submissions": [
+        {"id":2061746285,"status":"Accepted","lang":"cpp","timestamp":1783602478,"runtime":"19 ms","memory":"58.2 MB"}
+      ]
+    },
+    "intersection-of-two-linked-lists": {
+      "id": "160",
+      "title": "Intersection of Two Linked Lists",
+      "slug": "intersection-of-two-linked-lists",
+      "difficulty": "Easy",
+      "tags": ["Hash Table","Linked List","Two Pointers"],
+      "topic": "Hash Table",
+      "dir": "Hash-Table/0160-intersection-of-two-linked-lists",
+      "first_attempt_at": 1783706726,
+      "last_attempt_at": 1783706726,
+      "solved_at": 1783706726,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2063184415,"status":"Accepted","lang":"cpp","timestamp":1783706726,"runtime":"58 ms","memory":"23.9 MB"}
+      },
+      "submissions": [
+        {"id":2063184415,"status":"Accepted","lang":"cpp","timestamp":1783706726,"runtime":"58 ms","memory":"23.9 MB"}
+      ]
+    },
+    "reverse-nodes-in-k-group": {
+      "id": "25",
+      "title": "Reverse Nodes in k-Group",
+      "slug": "reverse-nodes-in-k-group",
+      "difficulty": "Hard",
+      "tags": ["Linked List","Recursion"],
+      "topic": "Linked List",
+      "dir": "Linked-List/0025-reverse-nodes-in-k-group",
+      "first_attempt_at": 1783763906,
+      "last_attempt_at": 1783763906,
+      "solved_at": 1783763906,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2063729758,"status":"Accepted","lang":"cpp","timestamp":1783763906,"runtime":"0 ms","memory":"16.6 MB"}
+      },
+      "submissions": [
+        {"id":2063729758,"status":"Accepted","lang":"cpp","timestamp":1783763906,"runtime":"0 ms","memory":"16.6 MB"}
+      ]
+    },
+    "rotate-list": {
+      "id": "61",
+      "title": "Rotate List",
+      "slug": "rotate-list",
+      "difficulty": "Medium",
+      "tags": ["Linked List","Two Pointers"],
+      "topic": "Linked List",
+      "dir": "Linked-List/0061-rotate-list",
+      "first_attempt_at": 1783783033,
+      "last_attempt_at": 1783783033,
+      "solved_at": 1783783033,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2063999328,"status":"Accepted","lang":"cpp","timestamp":1783783033,"runtime":"0 ms","memory":"16.4 MB"}
+      },
+      "submissions": [
+        {"id":2063999328,"status":"Accepted","lang":"cpp","timestamp":1783783033,"runtime":"0 ms","memory":"16.4 MB"}
+      ]
+    },
+    "copy-list-with-random-pointer": {
+      "id": "138",
+      "title": "Copy List with Random Pointer",
+      "slug": "copy-list-with-random-pointer",
+      "difficulty": "Medium",
+      "tags": ["Hash Table","Linked List"],
+      "topic": "Hash Table",
+      "dir": "Hash-Table/0138-copy-list-with-random-pointer",
+      "first_attempt_at": 1783785213,
+      "last_attempt_at": 1783785213,
+      "solved_at": 1783785213,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2064031772,"status":"Accepted","lang":"cpp","timestamp":1783785213,"runtime":"0 ms","memory":"15.1 MB"}
+      },
+      "submissions": [
+        {"id":2064031772,"status":"Accepted","lang":"cpp","timestamp":1783785213,"runtime":"0 ms","memory":"15.1 MB"}
+      ]
+    },
+    "rank-transform-of-an-array": {
+      "id": "1331",
+      "title": "Rank Transform of an Array",
+      "slug": "rank-transform-of-an-array",
+      "difficulty": "Easy",
+      "tags": ["Array","Hash Table","Sorting"],
+      "topic": "Array",
+      "dir": "Array/1331-rank-transform-of-an-array",
+      "first_attempt_at": 1783858294,
+      "last_attempt_at": 1783858294,
+      "solved_at": 1783858294,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2064961043,"status":"Accepted","lang":"cpp","timestamp":1783858294,"runtime":"36 ms","memory":"44 MB"}
+      },
+      "submissions": [
+        {"id":2064961043,"status":"Accepted","lang":"cpp","timestamp":1783858294,"runtime":"36 ms","memory":"44 MB"}
+      ]
+    },
+    "sequential-digits": {
+      "id": "1291",
+      "title": "Sequential Digits",
+      "slug": "sequential-digits",
+      "difficulty": "Medium",
+      "tags": ["Enumeration"],
+      "topic": "Enumeration",
+      "dir": "Enumeration/1291-sequential-digits",
+      "first_attempt_at": 1783947185,
+      "last_attempt_at": 1783947185,
+      "solved_at": 1783947185,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2066136421,"status":"Accepted","lang":"cpp","timestamp":1783947185,"runtime":"0 ms","memory":"8.3 MB"}
+      },
+      "submissions": [
+        {"id":2066136421,"status":"Accepted","lang":"cpp","timestamp":1783947185,"runtime":"0 ms","memory":"8.3 MB"}
+      ]
+    },
+    "powx-n": {
+      "id": "50",
+      "title": "Pow(x, n)",
+      "slug": "powx-n",
+      "difficulty": "Medium",
+      "tags": ["Math","Recursion"],
+      "topic": "Math",
+      "dir": "Math/0050-powx-n",
+      "first_attempt_at": 1783948979,
+      "last_attempt_at": 1786706761,
+      "solved_at": 1783948979,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2106533033,"status":"Accepted","lang":"cpp","timestamp":1786706761,"runtime":"0 ms","memory":"8.5 MB"}
+      },
+      "submissions": [
+        {"id":2066166020,"status":"Accepted","lang":"cpp","timestamp":1783948979,"runtime":null,"memory":null},
+        {"id":2106533033,"status":"Accepted","lang":"cpp","timestamp":1786706761,"runtime":"0 ms","memory":"8.5 MB"}
+      ]
+    },
+    "generate-parentheses": {
+      "id": "22",
+      "title": "Generate Parentheses",
+      "slug": "generate-parentheses",
+      "difficulty": "Medium",
+      "tags": ["String","Dynamic Programming","Backtracking","Bracket Sequences"],
+      "topic": "String",
+      "dir": "String/0022-generate-parentheses",
+      "first_attempt_at": 1784055176,
+      "last_attempt_at": 1784055176,
+      "solved_at": 1784055176,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2067799935,"status":"Accepted","lang":"cpp","timestamp":1784055176,"runtime":"3 ms","memory":"15.6 MB"}
+      },
+      "submissions": [
+        {"id":2067799935,"status":"Accepted","lang":"cpp","timestamp":1784055176,"runtime":"3 ms","memory":"15.6 MB"}
+      ]
+    },
+    "gcd-of-odd-and-even-sums": {
+      "id": "3658",
+      "title": "GCD of Odd and Even Sums",
+      "slug": "gcd-of-odd-and-even-sums",
+      "difficulty": "Easy",
+      "tags": ["Math","Number Theory"],
+      "topic": "Math",
+      "dir": "Math/3658-gcd-of-odd-and-even-sums",
+      "first_attempt_at": 1784113375,
+      "last_attempt_at": 1784113375,
+      "solved_at": 1784113375,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2068513218,"status":"Accepted","lang":"cpp","timestamp":1784113375,"runtime":"0 ms","memory":"8.4 MB"}
+      },
+      "submissions": [
+        {"id":2068513218,"status":"Accepted","lang":"cpp","timestamp":1784113375,"runtime":"0 ms","memory":"8.4 MB"}
+      ]
+    },
+    "combination-sum": {
+      "id": "39",
+      "title": "Combination Sum",
+      "slug": "combination-sum",
+      "difficulty": "Medium",
+      "tags": ["Array","Backtracking"],
+      "topic": "Array",
+      "dir": "Array/0039-combination-sum",
+      "first_attempt_at": 1784115403,
+      "last_attempt_at": 1784115403,
+      "solved_at": 1784115403,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2068543853,"status":"Accepted","lang":"cpp","timestamp":1784115403,"runtime":"4 ms","memory":"14 MB"}
+      },
+      "submissions": [
+        {"id":2068543853,"status":"Accepted","lang":"cpp","timestamp":1784115403,"runtime":"4 ms","memory":"14 MB"}
+      ]
     }
   }
 }
