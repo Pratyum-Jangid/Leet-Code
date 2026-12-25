@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 244 | 244 | 0 | 86 | 135 | 23 |
+| 247 | 247 | 0 | 87 | 136 | 24 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -132,6 +132,7 @@
 | 1343 | [Number of Sub-arrays of Size K and Average Greater than or Equal to Threshold](../Array/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/README.md) | Medium | Solved | 1 | cpp | 2026-09-10 |
 | 1345 | [Jump Game IV](../Array/1345-jump-game-iv/README.md) | Hard | Solved | 1 | cpp | 2026-10-13 |
 | 1386 | [Cinema Seat Allocation](../Array/1386-cinema-seat-allocation/README.md) | Medium | Solved | 1 | cpp | 2026-08-19 |
+| 1423 | [Maximum Points You Can Obtain from Cards](../Array/1423-maximum-points-you-can-obtain-from-cards/README.md) | Medium | Solved | 1 | cpp | 2026-10-22 |
 | 1425 | [Constrained Subsequence Sum](../Array/1425-constrained-subsequence-sum/README.md) | Hard | Solved | 1 | cpp | 2026-09-02 |
 | 1431 | [Kids With the Greatest Number of Candies](../Array/1431-kids-with-the-greatest-number-of-candies/README.md) | Easy | Solved | 1 | c | 2025-08-26 |
 | 1438 | [Longest Continuous Subarray With Absolute Diff Less Than or Equal to Limit](../Array/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit/README.md) | Medium | Solved | 1 | cpp | 2026-09-01 |
@@ -196,6 +197,7 @@
 | 2865 | [Beautiful Towers I](../Array/2865-beautiful-towers-i/README.md) | Medium | Solved | 1 | cpp | 2026-04-10 |
 | 2906 | [Construct Product Matrix](../Array/2906-construct-product-matrix/README.md) | Medium | Solved | 1 | cpp | 2026-03-24 |
 | 2913 | [Subarrays Distinct Element Sum of Squares I](../Array/2913-subarrays-distinct-element-sum-of-squares-i/README.md) | Easy | Solved | 1 | cpp | 2026-10-15 |
+| 2931 | [Maximum Spending After Buying Items](../Array/2931-maximum-spending-after-buying-items/README.md) | Hard | Solved | 1 | cpp | 2026-10-22 |
 | 2946 | [Matrix Similarity After Cyclic Shifts](../Array/2946-matrix-similarity-after-cyclic-shifts/README.md) | Easy | Solved | 1 | cpp | 2026-03-27 |
 | 2958 | [Length of Longest Subarray With at Most K Frequency](../Array/2958-length-of-longest-subarray-with-at-most-k-frequency/README.md) | Medium | Solved | 1 | cpp | 2026-08-12 |
 | 2996 | [Smallest Missing Integer Greater Than Sequential Prefix Sum](../Array/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/README.md) | Easy | Solved | 1 | cpp | 2026-08-11 |
@@ -206,6 +208,7 @@
 | 3069 | [Distribute Elements Into Two Arrays I](../Array/3069-distribute-elements-into-two-arrays-i/README.md) | Easy | Solved | 1 | cpp | 2026-08-20 |
 | 3071 | [Minimum Operations to Write the Letter Y on a Grid](../Array/3071-minimum-operations-to-write-the-letter-y-on-a-grid/README.md) | Medium | Solved | 1 | python | 2025-08-12 |
 | 3113 | [Find the Number of Subarrays Where Boundary Elements Are Maximum](../Array/3113-find-the-number-of-subarrays-where-boundary-elements-are-maximum/README.md) | Hard | Solved | 1 | cpp | 2026-04-10 |
+| 3142 | [Check if Grid Satisfies Conditions](../Array/3142-check-if-grid-satisfies-conditions/README.md) | Easy | Solved | 1 | cpp | 2026-10-21 |
 | 3289 | [The Two Sneaky Numbers of Digitville](../Array/3289-the-two-sneaky-numbers-of-digitville/README.md) | Easy | Solved | 2 | cpp | 2025-10-31 |
 | 3318 | [Find X-Sum of All K-Long Subarrays I](../Array/3318-find-x-sum-of-all-k-long-subarrays-i/README.md) | Easy | Solved | 1 | cpp | 2025-11-05 |
 | 3379 | [Transformed Array](../Array/3379-transformed-array/README.md) | Easy | Solved | 3 | cpp | 2026-02-06 |

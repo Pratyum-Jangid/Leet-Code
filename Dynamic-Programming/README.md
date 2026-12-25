@@ -4,10 +4,11 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 2 | 2 | 0 | 1 | 1 | 0 |
+| 3 | 3 | 0 | 1 | 1 | 1 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
+| 124 | [Binary Tree Maximum Path Sum](../Dynamic-Programming/0124-binary-tree-maximum-path-sum/README.md) | Hard | Solved | 1 | cpp | 2026-10-25 |
 | 1372 | [Longest ZigZag Path in a Binary Tree](../Dynamic-Programming/1372-longest-zigzag-path-in-a-binary-tree/README.md) | Medium | Solved | 1 | cpp | 2026-01-25 |
 | 3954 | [Sum of Compatible Numbers in Range I](../Dynamic-Programming/3954-sum-of-compatible-numbers-in-range-i/README.md) | Easy | Solved | 1 | cpp | 2026-08-12 |
 

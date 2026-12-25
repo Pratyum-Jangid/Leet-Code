@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 28 | 28 | 0 | 10 | 17 | 1 |
+| 29 | 29 | 0 | 10 | 17 | 2 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -26,6 +26,7 @@
 | 438 | [Find All Anagrams in a String](../Hash-Table/0438-find-all-anagrams-in-a-string/README.md) | Medium | Solved | 1 | cpp | 2026-08-25 |
 | 451 | [Sort Characters By Frequency](../Hash-Table/0451-sort-characters-by-frequency/README.md) | Medium | Solved | 2 | cpp | 2025-11-11 |
 | 567 | [Permutation in String](../Hash-Table/0567-permutation-in-string/README.md) | Medium | Solved | 1 | cpp | 2026-08-25 |
+| 987 | [Vertical Order Traversal of a Binary Tree](../Hash-Table/0987-vertical-order-traversal-of-a-binary-tree/README.md) | Hard | Solved | 2 | cpp | 2026-10-25 |
 | 1189 | [Maximum Number of Balloons](../Hash-Table/1189-maximum-number-of-balloons/README.md) | Easy | Solved | 1 | cpp | 2026-06-22 |
 | 1358 | [Number of Substrings Containing All Three Characters](../Hash-Table/1358-number-of-substrings-containing-all-three-characters/README.md) | Medium | Solved | 1 | cpp | 2026-06-30 |
 | 1657 | [Determine if Two Strings Are Close](../Hash-Table/1657-determine-if-two-strings-are-close/README.md) | Medium | Solved | 1 | cpp | 2026-03-27 |

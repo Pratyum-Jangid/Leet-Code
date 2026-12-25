@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 41 | 41 | 0 | 23 | 16 | 2 |
+| 42 | 42 | 0 | 24 | 16 | 2 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -30,6 +30,7 @@
 | 1903 | [Largest Odd Number in String](../Math/1903-largest-odd-number-in-string/README.md) | Easy | Solved | 1 | cpp | 2026-07-02 |
 | 2235 | [Add Two Integers](../Math/2235-add-two-integers/README.md) | Easy | Solved | 1 | cpp | 2026-10-18 |
 | 2396 | [Strictly Palindromic Number](../Math/2396-strictly-palindromic-number/README.md) | Medium | Solved | 1 | cpp | 2026-09-11 |
+| 2409 | [Count Days Spent Together](../Math/2409-count-days-spent-together/README.md) | Easy | Solved | 1 | cpp | 2026-10-24 |
 | 2469 | [Convert the Temperature](../Math/2469-convert-the-temperature/README.md) | Easy | Solved | 1 | cpp | 2026-09-11 |
 | 3014 | [Minimum Number of Pushes to Type Word I](../Math/3014-minimum-number-of-pushes-to-type-word-i/README.md) | Easy | Solved | 1 | cpp | 2026-07-31 |
 | 3345 | [Smallest Divisible Digit Product I](../Math/3345-smallest-divisible-digit-product-i/README.md) | Easy | Solved | 1 | cpp | 2026-08-06 |

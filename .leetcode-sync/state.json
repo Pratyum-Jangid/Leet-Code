@@ -7403,6 +7403,279 @@
       "submissions": [
         {"id":2177978783,"status":"Accepted","lang":"cpp","timestamp":1792589689,"runtime":"12 ms","memory":"27.4 MB"}
       ]
+    },
+    "check-if-grid-satisfies-conditions": {
+      "id": "3142",
+      "title": "Check if Grid Satisfies Conditions",
+      "slug": "check-if-grid-satisfies-conditions",
+      "difficulty": "Easy",
+      "tags": ["Array","Matrix"],
+      "topic": "Array",
+      "dir": "Array/3142-check-if-grid-satisfies-conditions",
+      "first_attempt_at": 1792591483,
+      "last_attempt_at": 1792591483,
+      "solved_at": 1792591483,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2178005472,"status":"Accepted","lang":"cpp","timestamp":1792591483,"runtime":"0 ms","memory":"29.2 MB"}
+      },
+      "submissions": [
+        {"id":2178005472,"status":"Accepted","lang":"cpp","timestamp":1792591483,"runtime":"0 ms","memory":"29.2 MB"}
+      ]
+    },
+    "maximum-points-you-can-obtain-from-cards": {
+      "id": "1423",
+      "title": "Maximum Points You Can Obtain from Cards",
+      "slug": "maximum-points-you-can-obtain-from-cards",
+      "difficulty": "Medium",
+      "tags": ["Array","Sliding Window","Prefix Sum"],
+      "topic": "Array",
+      "dir": "Array/1423-maximum-points-you-can-obtain-from-cards",
+      "first_attempt_at": 1792689789,
+      "last_attempt_at": 1792689789,
+      "solved_at": 1792689789,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2179039370,"status":"Accepted","lang":"cpp","timestamp":1792689789,"runtime":"1 ms","memory":"46.1 MB"}
+      },
+      "submissions": [
+        {"id":2179039370,"status":"Accepted","lang":"cpp","timestamp":1792689789,"runtime":"1 ms","memory":"46.1 MB"}
+      ]
+    },
+    "minimum-recolors-to-get-k-consecutive-black-blocks": {
+      "id": "2379",
+      "title": "Minimum Recolors to Get K Consecutive Black Blocks",
+      "slug": "minimum-recolors-to-get-k-consecutive-black-blocks",
+      "difficulty": "Easy",
+      "tags": ["String","Sliding Window"],
+      "topic": "String",
+      "dir": "String/2379-minimum-recolors-to-get-k-consecutive-black-blocks",
+      "first_attempt_at": 1792692021,
+      "last_attempt_at": 1792692021,
+      "solved_at": 1792692021,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2179077862,"status":"Accepted","lang":"cpp","timestamp":1792692021,"runtime":"0 ms","memory":"8.2 MB"}
+      },
+      "submissions": [
+        {"id":2179077862,"status":"Accepted","lang":"cpp","timestamp":1792692021,"runtime":"0 ms","memory":"8.2 MB"}
+      ]
+    },
+    "maximum-spending-after-buying-items": {
+      "id": "2931",
+      "title": "Maximum Spending After Buying Items",
+      "slug": "maximum-spending-after-buying-items",
+      "difficulty": "Hard",
+      "tags": ["Array","Greedy","Sorting","Heap (Priority Queue)","Matrix"],
+      "topic": "Array",
+      "dir": "Array/2931-maximum-spending-after-buying-items",
+      "first_attempt_at": 1792692967,
+      "last_attempt_at": 1792692967,
+      "solved_at": 1792692967,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2179093501,"status":"Accepted","lang":"cpp","timestamp":1792692967,"runtime":"42 ms","memory":"60.7 MB"}
+      },
+      "submissions": [
+        {"id":2179093501,"status":"Accepted","lang":"cpp","timestamp":1792692967,"runtime":"42 ms","memory":"60.7 MB"}
+      ]
+    },
+    "binary-tree-inorder-traversal": {
+      "id": "94",
+      "title": "Binary Tree Inorder Traversal",
+      "slug": "binary-tree-inorder-traversal",
+      "difficulty": "Easy",
+      "tags": ["Stack","Tree","Depth-First Search","Binary Tree"],
+      "topic": "Stack",
+      "dir": "Stack/0094-binary-tree-inorder-traversal",
+      "first_attempt_at": 1792753242,
+      "last_attempt_at": 1792753242,
+      "solved_at": 1792753242,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2179590115,"status":"Accepted","lang":"cpp","timestamp":1792753242,"runtime":"0 ms","memory":"10.9 MB"}
+      },
+      "submissions": [
+        {"id":2179590115,"status":"Accepted","lang":"cpp","timestamp":1792753242,"runtime":"0 ms","memory":"10.9 MB"}
+      ]
+    },
+    "binary-tree-preorder-traversal": {
+      "id": "144",
+      "title": "Binary Tree Preorder Traversal",
+      "slug": "binary-tree-preorder-traversal",
+      "difficulty": "Easy",
+      "tags": ["Stack","Tree","Depth-First Search","Binary Tree"],
+      "topic": "Stack",
+      "dir": "Stack/0144-binary-tree-preorder-traversal",
+      "first_attempt_at": 1792753341,
+      "last_attempt_at": 1792753341,
+      "solved_at": 1792753341,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2179591197,"status":"Accepted","lang":"cpp","timestamp":1792753341,"runtime":"0 ms","memory":"10.8 MB"}
+      },
+      "submissions": [
+        {"id":2179591197,"status":"Accepted","lang":"cpp","timestamp":1792753341,"runtime":"0 ms","memory":"10.8 MB"}
+      ]
+    },
+    "binary-tree-postorder-traversal": {
+      "id": "145",
+      "title": "Binary Tree Postorder Traversal",
+      "slug": "binary-tree-postorder-traversal",
+      "difficulty": "Easy",
+      "tags": ["Stack","Tree","Depth-First Search","Binary Tree"],
+      "topic": "Stack",
+      "dir": "Stack/0145-binary-tree-postorder-traversal",
+      "first_attempt_at": 1792753371,
+      "last_attempt_at": 1792753371,
+      "solved_at": 1792753371,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2179591505,"status":"Accepted","lang":"cpp","timestamp":1792753371,"runtime":"0 ms","memory":"10.9 MB"}
+      },
+      "submissions": [
+        {"id":2179591505,"status":"Accepted","lang":"cpp","timestamp":1792753371,"runtime":"0 ms","memory":"10.9 MB"}
+      ]
+    },
+    "binary-tree-level-order-traversal": {
+      "id": "102",
+      "title": "Binary Tree Level Order Traversal",
+      "slug": "binary-tree-level-order-traversal",
+      "difficulty": "Medium",
+      "tags": ["Tree","Breadth-First Search","Binary Tree"],
+      "topic": "Tree",
+      "dir": "Tree/0102-binary-tree-level-order-traversal",
+      "first_attempt_at": 1792755304,
+      "last_attempt_at": 1792755311,
+      "solved_at": 1792755304,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2179610394,"status":"Accepted","lang":"cpp","timestamp":1792755311,"runtime":"1 ms","memory":"17.1 MB"}
+      },
+      "submissions": [
+        {"id":2179610337,"status":"Accepted","lang":"cpp","timestamp":1792755304,"runtime":null,"memory":null},
+        {"id":2179610394,"status":"Accepted","lang":"cpp","timestamp":1792755311,"runtime":"1 ms","memory":"17.1 MB"}
+      ]
+    },
+    "count-days-spent-together": {
+      "id": "2409",
+      "title": "Count Days Spent Together",
+      "slug": "count-days-spent-together",
+      "difficulty": "Easy",
+      "tags": ["Math","String"],
+      "topic": "Math",
+      "dir": "Math/2409-count-days-spent-together",
+      "first_attempt_at": 1792838371,
+      "last_attempt_at": 1792838371,
+      "solved_at": 1792838371,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2180351125,"status":"Accepted","lang":"cpp","timestamp":1792838371,"runtime":"0 ms","memory":"8 MB"}
+      },
+      "submissions": [
+        {"id":2180351125,"status":"Accepted","lang":"cpp","timestamp":1792838371,"runtime":"0 ms","memory":"8 MB"}
+      ]
+    },
+    "same-tree": {
+      "id": "100",
+      "title": "Same Tree",
+      "slug": "same-tree",
+      "difficulty": "Easy",
+      "tags": ["Tree","Depth-First Search","Breadth-First Search","Binary Tree"],
+      "topic": "Tree",
+      "dir": "Tree/0100-same-tree",
+      "first_attempt_at": 1792845279,
+      "last_attempt_at": 1792845279,
+      "solved_at": 1792845279,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2180418748,"status":"Accepted","lang":"cpp","timestamp":1792845279,"runtime":"0 ms","memory":"12.7 MB"}
+      },
+      "submissions": [
+        {"id":2180418748,"status":"Accepted","lang":"cpp","timestamp":1792845279,"runtime":"0 ms","memory":"12.7 MB"}
+      ]
+    },
+    "diameter-of-binary-tree": {
+      "id": "543",
+      "title": "Diameter of Binary Tree",
+      "slug": "diameter-of-binary-tree",
+      "difficulty": "Easy",
+      "tags": ["Tree","Depth-First Search","Binary Tree","DP on Trees"],
+      "topic": "Tree",
+      "dir": "Tree/0543-diameter-of-binary-tree",
+      "first_attempt_at": 1792921676,
+      "last_attempt_at": 1792921676,
+      "solved_at": 1792921676,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2181272160,"status":"Accepted","lang":"cpp","timestamp":1792921676,"runtime":"0 ms","memory":"23.7 MB"}
+      },
+      "submissions": [
+        {"id":2181272160,"status":"Accepted","lang":"cpp","timestamp":1792921676,"runtime":"0 ms","memory":"23.7 MB"}
+      ]
+    },
+    "binary-tree-maximum-path-sum": {
+      "id": "124",
+      "title": "Binary Tree Maximum Path Sum",
+      "slug": "binary-tree-maximum-path-sum",
+      "difficulty": "Hard",
+      "tags": ["Dynamic Programming","Tree","Depth-First Search","Binary Tree","DP on Trees"],
+      "topic": "Dynamic Programming",
+      "dir": "Dynamic-Programming/0124-binary-tree-maximum-path-sum",
+      "first_attempt_at": 1792923573,
+      "last_attempt_at": 1792923573,
+      "solved_at": 1792923573,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2181291861,"status":"Accepted","lang":"cpp","timestamp":1792923573,"runtime":"1 ms","memory":"27.7 MB"}
+      },
+      "submissions": [
+        {"id":2181291861,"status":"Accepted","lang":"cpp","timestamp":1792923573,"runtime":"1 ms","memory":"27.7 MB"}
+      ]
+    },
+    "symmetric-tree": {
+      "id": "101",
+      "title": "Symmetric Tree",
+      "slug": "symmetric-tree",
+      "difficulty": "Easy",
+      "tags": ["Tree","Depth-First Search","Breadth-First Search","Binary Tree"],
+      "topic": "Tree",
+      "dir": "Tree/0101-symmetric-tree",
+      "first_attempt_at": 1792923788,
+      "last_attempt_at": 1793305322,
+      "solved_at": 1792923788,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2185054469,"status":"Accepted","lang":"cpp","timestamp":1793305322,"runtime":"0 ms","memory":"18.5 MB"}
+      },
+      "submissions": [
+        {"id":2181294103,"status":"Accepted","lang":"cpp","timestamp":1792923788,"runtime":null,"memory":null},
+        {"id":2185054469,"status":"Accepted","lang":"cpp","timestamp":1793305322,"runtime":"0 ms","memory":"18.5 MB"}
+      ]
+    },
+    "binary-tree-zigzag-level-order-traversal": {
+      "id": "103",
+      "title": "Binary Tree Zigzag Level Order Traversal",
+      "slug": "binary-tree-zigzag-level-order-traversal",
+      "difficulty": "Medium",
+      "tags": ["Tree","Breadth-First Search","Binary Tree"],
+      "topic": "Tree",
+      "dir": "Tree/0103-binary-tree-zigzag-level-order-traversal",
+      "first_attempt_at": 1792924785,
+      "last_attempt_at": 1792924785,
+      "solved_at": 1792924785,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2181304457,"status":"Accepted","lang":"cpp","timestamp":1792924785,"runtime":"1 ms","memory":"15.3 MB"}
+      },
+      "submissions": [
+        {"id":2181304457,"status":"Accepted","lang":"cpp","timestamp":1792924785,"runtime":"1 ms","memory":"15.3 MB"}
+      ]
+    },
+    "vertical-order-traversal-of-a-binary-tree": {
+      "id": "987",
+      "title": "Vertical Order Traversal of a Binary Tree",
+      "slug": "vertical-order-traversal-of-a-binary-tree",
+      "difficulty": "Hard",
+      "tags": ["Hash Table","Tree","Depth-First Search","Breadth-First Search","Sorting","Binary Tree"],
+      "topic": "Hash Table",
+      "dir": "Hash-Table/0987-vertical-order-traversal-of-a-binary-tree",
+      "first_attempt_at": 1792929713,
+      "last_attempt_at": 1793209185,
+      "solved_at": 1792929713,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2184144176,"status":"Accepted","lang":"cpp","timestamp":1793209185,"runtime":"3 ms","memory":"15.9 MB"}
+      },
+      "submissions": [
+        {"id":2181355235,"status":"Accepted","lang":"cpp","timestamp":1792929713,"runtime":null,"memory":null},
+        {"id":2184144176,"status":"Accepted","lang":"cpp","timestamp":1793209185,"runtime":"3 ms","memory":"15.9 MB"}
+      ]
     }
   }
 }

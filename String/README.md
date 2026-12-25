@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 38 | 38 | 0 | 13 | 23 | 2 |
+| 39 | 39 | 0 | 14 | 23 | 2 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -36,6 +36,7 @@
 | 2030 | [Smallest K-Length Subsequence With Occurrences of a Letter](../String/2030-smallest-k-length-subsequence-with-occurrences-of-a-letter/README.md) | Hard | Solved | 1 | cpp | 2026-04-10 |
 | 2116 | [Check if a Parentheses String Can Be Valid](../String/2116-check-if-a-parentheses-string-can-be-valid/README.md) | Medium | Solved | 1 | cpp | 2026-10-20 |
 | 2264 | [Largest 3-Same-Digit Number in String](../String/2264-largest-3-same-digit-number-in-string/README.md) | Easy | Solved | 1 | cpp | 2026-03-28 |
+| 2379 | [Minimum Recolors to Get K Consecutive Black Blocks](../String/2379-minimum-recolors-to-get-k-consecutive-black-blocks/README.md) | Easy | Solved | 1 | cpp | 2026-10-22 |
 | 2390 | [Removing Stars From a String](../String/2390-removing-stars-from-a-string/README.md) | Medium | Solved | 1 | cpp | 2026-04-06 |
 | 2609 | [Find the Longest Balanced Substring of a Binary String](../String/2609-find-the-longest-balanced-substring-of-a-binary-string/README.md) | Easy | Solved | 1 | c | 2025-08-02 |
 | 2833 | [Furthest Point From Origin](../String/2833-furthest-point-from-origin/README.md) | Easy | Solved | 1 | cpp | 2026-04-24 |
@@ -93,6 +94,7 @@ Filed under their main topic, but they use this one too.
 | 1967 | [Number of Strings That Appear as Substrings in Word](../Array/1967-number-of-strings-that-appear-as-substrings-in-word/README.md) | Array | Easy | Solved |
 | 2343 | [Query Kth Smallest Trimmed Number](../Array/2343-query-kth-smallest-trimmed-number/README.md) | Array | Medium | Solved |
 | 2351 | [First Letter to Appear Twice](../Hash-Table/2351-first-letter-to-appear-twice/README.md) | Hash Table | Easy | Solved |
+| 2409 | [Count Days Spent Together](../Math/2409-count-days-spent-together/README.md) | Math | Easy | Solved |
 | 2446 | [Determine if Two Events Have Conflict](../Array/2446-determine-if-two-events-have-conflict/README.md) | Array | Easy | Solved |
 | 2452 | [Words Within Two Edits of Dictionary](../Array/2452-words-within-two-edits-of-dictionary/README.md) | Array | Medium | Solved |
 | 2515 | [Shortest Distance to Target String in a Circular Array](../Array/2515-shortest-distance-to-target-string-in-a-circular-array/README.md) | Array | Easy | Solved |

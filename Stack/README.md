@@ -4,10 +4,13 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 5 | 5 | 0 | 3 | 2 | 0 |
+| 8 | 8 | 0 | 6 | 2 | 0 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
+| 94 | [Binary Tree Inorder Traversal](../Stack/0094-binary-tree-inorder-traversal/README.md) | Easy | Solved | 1 | cpp | 2026-10-23 |
+| 144 | [Binary Tree Preorder Traversal](../Stack/0144-binary-tree-preorder-traversal/README.md) | Easy | Solved | 1 | cpp | 2026-10-23 |
+| 145 | [Binary Tree Postorder Traversal](../Stack/0145-binary-tree-postorder-traversal/README.md) | Easy | Solved | 1 | cpp | 2026-10-23 |
 | 155 | [Min Stack](../Stack/0155-min-stack/README.md) | Medium | Solved | 1 | cpp | 2026-08-17 |
 | 225 | [Implement Stack using Queues](../Stack/0225-implement-stack-using-queues/README.md) | Easy | Solved | 2 | cpp | 2026-08-15 |
 | 232 | [Implement Queue using Stacks](../Stack/0232-implement-queue-using-stacks/README.md) | Easy | Solved | 1 | cpp | 2026-08-17 |
