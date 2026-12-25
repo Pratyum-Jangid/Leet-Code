@@ -4,11 +4,12 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 1 | 0 | 0 | 1 | 0 |
+| 2 | 2 | 0 | 1 | 1 | 0 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1372 | [Longest ZigZag Path in a Binary Tree](../Dynamic-Programming/1372-longest-zigzag-path-in-a-binary-tree/README.md) | Medium | Solved | 1 | cpp | 2026-01-25 |
+| 3954 | [Sum of Compatible Numbers in Range I](../Dynamic-Programming/3954-sum-of-compatible-numbers-in-range-i/README.md) | Easy | Solved | 1 | cpp | 2026-08-12 |
 
 ## Also tagged Dynamic Programming
 
@@ -29,6 +30,7 @@ Filed under their main topic, but they use this one too.
 | 410 | [Split Array Largest Sum](../Array/0410-split-array-largest-sum/README.md) | Array | Hard | Solved |
 | 474 | [Ones and Zeroes](../Array/0474-ones-and-zeroes/README.md) | Array | Medium | Solved |
 | 837 | [New 21 Game](../Math/0837-new-21-game/README.md) | Math | Medium | Solved |
+| 877 | [Stone Game](../Array/0877-stone-game/README.md) | Array | Medium | Solved |
 | 907 | [Sum of Subarray Minimums](../Array/0907-sum-of-subarray-minimums/README.md) | Array | Medium | Solved |
 | 1493 | [Longest Subarray of 1's After Deleting One Element](../Array/1493-longest-subarray-of-1s-after-deleting-one-element/README.md) | Array | Medium | Solved |
 | 1526 | [Minimum Number of Increments on Subarrays to Form a Target Array](../Array/1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array/README.md) | Array | Hard | Solved |

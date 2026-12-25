@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 157 | 157 | 0 | 55 | 92 | 10 |
+| 166 | 166 | 0 | 59 | 97 | 10 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -32,6 +32,7 @@
 | 73 | [Set Matrix Zeroes](../Array/0073-set-matrix-zeroes/README.md) | Medium | Solved | 1 | cpp | 2026-06-02 |
 | 74 | [Search a 2D Matrix](../Array/0074-search-a-2d-matrix/README.md) | Medium | Solved | 1 | cpp | 2026-07-01 |
 | 75 | [Sort Colors](../Array/0075-sort-colors/README.md) | Medium | Solved | 2 | cpp | 2026-05-30 |
+| 78 | [Subsets](../Array/0078-subsets/README.md) | Medium | Solved | 1 | cpp | 2026-08-13 |
 | 79 | [Word Search](../Array/0079-word-search/README.md) | Medium | Solved | 1 | cpp | 2026-07-17 |
 | 81 | [Search in Rotated Sorted Array II](../Array/0081-search-in-rotated-sorted-array-ii/README.md) | Medium | Solved | 1 | cpp | 2026-06-13 |
 | 88 | [Merge Sorted Array](../Array/0088-merge-sorted-array/README.md) | Easy | Solved | 1 | cpp | 2026-06-06 |
@@ -47,6 +48,7 @@
 | 169 | [Majority Element](../Array/0169-majority-element/README.md) | Easy | Solved | 2 | cpp | 2026-03-31 |
 | 174 | [Dungeon Game](../Array/0174-dungeon-game/README.md) | Hard | Solved | 1 | cpp | 2026-02-03 |
 | 189 | [Rotate Array](../Array/0189-rotate-array/README.md) | Medium | Solved | 1 | cpp | 2026-05-23 |
+| 204 | [Count Primes](../Array/0204-count-primes/README.md) | Medium | Solved | 1 | cpp | 2026-08-14 |
 | 216 | [Combination Sum III](../Array/0216-combination-sum-iii/README.md) | Medium | Solved | 1 | cpp | 2026-07-16 |
 | 229 | [Majority Element II](../Array/0229-majority-element-ii/README.md) | Medium | Solved | 2 | cpp | 2026-03-31 |
 | 238 | [Product of Array Except Self](../Array/0238-product-of-array-except-self/README.md) | Medium | Solved | 1 | c | 2025-10-11 |
@@ -67,7 +69,9 @@
 | 724 | [Find Pivot Index](../Array/0724-find-pivot-index/README.md) | Easy | Solved | 1 | cpp | 2026-03-17 |
 | 735 | [Asteroid Collision](../Array/0735-asteroid-collision/README.md) | Medium | Solved | 2 | cpp | 2026-04-06 |
 | 806 | [Number of Lines To Write String](../Array/0806-number-of-lines-to-write-string/README.md) | Easy | Solved | 1 | cpp | 2026-01-24 |
+| 832 | [Flipping an Image](../Array/0832-flipping-an-image/README.md) | Easy | Solved | 1 | cpp | 2026-08-12 |
 | 875 | [Koko Eating Bananas](../Array/0875-koko-eating-bananas/README.md) | Medium | Solved | 1 | cpp | 2026-06-21 |
+| 877 | [Stone Game](../Array/0877-stone-game/README.md) | Medium | Solved | 2 | cpp | 2026-08-10 |
 | 888 | [Fair Candy Swap](../Array/0888-fair-candy-swap/README.md) | Easy | Solved | 1 | cpp | 2026-03-31 |
 | 907 | [Sum of Subarray Minimums](../Array/0907-sum-of-subarray-minimums/README.md) | Medium | Solved | 2 | cpp | 2026-04-07 |
 | 908 | [Smallest Range I](../Array/0908-smallest-range-i/README.md) | Easy | Solved | 1 | cpp | 2026-07-30 |
@@ -76,6 +80,7 @@
 | 930 | [Binary Subarrays With Sum](../Array/0930-binary-subarrays-with-sum/README.md) | Medium | Solved | 1 | cpp | 2026-04-01 |
 | 1004 | [Max Consecutive Ones III](../Array/1004-max-consecutive-ones-iii/README.md) | Medium | Solved | 1 | cpp | 2026-03-15 |
 | 1011 | [Capacity To Ship Packages Within D Days](../Array/1011-capacity-to-ship-packages-within-d-days/README.md) | Medium | Solved | 1 | cpp | 2026-06-27 |
+| 1018 | [Binary Prefix Divisible By 5](../Array/1018-binary-prefix-divisible-by-5/README.md) | Easy | Solved | 1 | cpp | 2026-08-10 |
 | 1110 | [Delete Nodes And Return Forest](../Array/1110-delete-nodes-and-return-forest/README.md) | Medium | Solved | 1 | cpp | 2026-02-04 |
 | 1200 | [Minimum Absolute Difference](../Array/1200-minimum-absolute-difference/README.md) | Easy | Solved | 1 | cpp | 2026-01-26 |
 | 1207 | [Unique Number of Occurrences](../Array/1207-unique-number-of-occurrences/README.md) | Easy | Solved | 1 | cpp | 2026-03-27 |
@@ -95,6 +100,7 @@
 | 1539 | [Kth Missing Positive Number](../Array/1539-kth-missing-positive-number/README.md) | Easy | Solved | 1 | cpp | 2026-06-30 |
 | 1673 | [Find the Most Competitive Subsequence](../Array/1673-find-the-most-competitive-subsequence/README.md) | Medium | Solved | 1 | cpp | 2026-04-10 |
 | 1679 | [Max Number of K-Sum Pairs](../Array/1679-max-number-of-k-sum-pairs/README.md) | Medium | Solved | 1 | cpp | 2026-03-10 |
+| 1720 | [Decode XORed Array](../Array/1720-decode-xored-array/README.md) | Easy | Solved | 1 | cpp | 2026-08-12 |
 | 1722 | [Minimize Hamming Distance After Swap Operations](../Array/1722-minimize-hamming-distance-after-swap-operations/README.md) | Medium | Solved | 1 | cpp | 2026-04-22 |
 | 1732 | [Find the Highest Altitude](../Array/1732-find-the-highest-altitude/README.md) | Easy | Solved | 2 | cpp | 2026-03-16 |
 | 1752 | [Check if Array Is Sorted and Rotated](../Array/1752-check-if-array-is-sorted-and-rotated/README.md) | Easy | Solved | 2 | cpp | 2026-05-18 |
@@ -126,6 +132,9 @@
 | 2865 | [Beautiful Towers I](../Array/2865-beautiful-towers-i/README.md) | Medium | Solved | 1 | cpp | 2026-04-10 |
 | 2906 | [Construct Product Matrix](../Array/2906-construct-product-matrix/README.md) | Medium | Solved | 1 | cpp | 2026-03-24 |
 | 2946 | [Matrix Similarity After Cyclic Shifts](../Array/2946-matrix-similarity-after-cyclic-shifts/README.md) | Easy | Solved | 1 | cpp | 2026-03-27 |
+| 2958 | [Length of Longest Subarray With at Most K Frequency](../Array/2958-length-of-longest-subarray-with-at-most-k-frequency/README.md) | Medium | Solved | 1 | cpp | 2026-08-12 |
+| 2996 | [Smallest Missing Integer Greater Than Sequential Prefix Sum](../Array/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/README.md) | Easy | Solved | 1 | cpp | 2026-08-11 |
+| 2997 | [Minimum Number of Operations to Make Array XOR Equal to K](../Array/2997-minimum-number-of-operations-to-make-array-xor-equal-to-k/README.md) | Medium | Solved | 1 | cpp | 2026-08-13 |
 | 3010 | [Divide an Array Into Subarrays With Minimum Cost I](../Array/3010-divide-an-array-into-subarrays-with-minimum-cost-i/README.md) | Easy | Solved | 1 | cpp | 2026-02-01 |
 | 3013 | [Divide an Array Into Subarrays With Minimum Cost II](../Array/3013-divide-an-array-into-subarrays-with-minimum-cost-ii/README.md) | Hard | Solved | 2 | cpp | 2026-02-02 |
 | 3043 | [Find the Length of the Longest Common Prefix](../Array/3043-find-the-length-of-the-longest-common-prefix/README.md) | Medium | Solved | 1 | cpp | 2026-05-21 |

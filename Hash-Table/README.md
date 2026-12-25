@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 19 | 19 | 0 | 6 | 13 | 0 |
+| 20 | 20 | 0 | 7 | 13 | 0 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -23,6 +23,7 @@
 | 1358 | [Number of Substrings Containing All Three Characters](../Hash-Table/1358-number-of-substrings-containing-all-three-characters/README.md) | Medium | Solved | 1 | cpp | 2026-06-30 |
 | 1657 | [Determine if Two Strings Are Close](../Hash-Table/1657-determine-if-two-strings-are-close/README.md) | Medium | Solved | 1 | cpp | 2026-03-27 |
 | 1781 | [Sum of Beauty of All Substrings](../Hash-Table/1781-sum-of-beauty-of-all-substrings/README.md) | Medium | Solved | 1 | cpp | 2026-07-05 |
+| 2351 | [First Letter to Appear Twice](../Hash-Table/2351-first-letter-to-appear-twice/README.md) | Easy | Solved | 1 | cpp | 2026-08-14 |
 | 3016 | [Minimum Number of Pushes to Type Word II](../Hash-Table/3016-minimum-number-of-pushes-to-type-word-ii/README.md) | Medium | Solved | 2 | cpp | 2026-07-31 |
 | 3137 | [Minimum Number of Operations to Make Word K-Periodic](../Hash-Table/3137-minimum-number-of-operations-to-make-word-k-periodic/README.md) | Medium | Solved | 1 | python | 2025-08-09 |
 | 3889 | [Mirror Frequency Distance](../Hash-Table/3889-mirror-frequency-distance/README.md) | Medium | Solved | 1 | cpp | 2026-04-05 |
@@ -53,6 +54,8 @@ Filed under their main topic, but they use this one too.
 | 2352 | [Equal Row and Column Pairs](../Array/2352-equal-row-and-column-pairs/README.md) | Array | Medium | Solved |
 | 2598 | [Smallest Missing Non-negative Integer After Operations](../Array/2598-smallest-missing-non-negative-integer-after-operations/README.md) | Array | Medium | Solved |
 | 2615 | [Sum of Distances](../Array/2615-sum-of-distances/README.md) | Array | Medium | Solved |
+| 2958 | [Length of Longest Subarray With at Most K Frequency](../Array/2958-length-of-longest-subarray-with-at-most-k-frequency/README.md) | Array | Medium | Solved |
+| 2996 | [Smallest Missing Integer Greater Than Sequential Prefix Sum](../Array/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/README.md) | Array | Easy | Solved |
 | 3013 | [Divide an Array Into Subarrays With Minimum Cost II](../Array/3013-divide-an-array-into-subarrays-with-minimum-cost-ii/README.md) | Array | Hard | Solved |
 | 3043 | [Find the Length of the Longest Common Prefix](../Array/3043-find-the-length-of-the-longest-common-prefix/README.md) | Array | Medium | Solved |
 | 3071 | [Minimum Operations to Write the Letter Y on a Grid](../Array/3071-minimum-operations-to-write-the-letter-y-on-a-grid/README.md) | Array | Medium | Solved |

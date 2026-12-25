@@ -24,6 +24,7 @@ Filed under their main topic, but they use this one too.
 | 46 | [Permutations](../Array/0046-permutations/README.md) | Array | Medium | Solved |
 | 47 | [Permutations II](../Array/0047-permutations-ii/README.md) | Array | Medium | Solved |
 | 51 | [N-Queens](../Array/0051-n-queens/README.md) | Array | Hard | Solved |
+| 78 | [Subsets](../Array/0078-subsets/README.md) | Array | Medium | Solved |
 | 79 | [Word Search](../Array/0079-word-search/README.md) | Array | Medium | Solved |
 | 90 | [Subsets II](../Array/0090-subsets-ii/README.md) | Array | Medium | Solved |
 | 216 | [Combination Sum III](../Array/0216-combination-sum-iii/README.md) | Array | Medium | Solved |

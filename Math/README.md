@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 23 | 23 | 0 | 14 | 8 | 1 |
+| 24 | 24 | 0 | 15 | 8 | 1 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | 326 | [Power of Three](../Math/0326-power-of-three/README.md) | Easy | Solved | 1 | c | 2025-08-13 |
 | 837 | [New 21 Game](../Math/0837-new-21-game/README.md) | Medium | Solved | 1 | c | 2025-08-17 |
 | 1071 | [Greatest Common Divisor of Strings](../Math/1071-greatest-common-divisor-of-strings/README.md) | Easy | Solved | 1 | c | 2025-08-21 |
+| 1342 | [Number of Steps to Reduce a Number to Zero](../Math/1342-number-of-steps-to-reduce-a-number-to-zero/README.md) | Easy | Solved | 1 | cpp | 2026-08-13 |
 | 1344 | [Angle Between Hands of a Clock](../Math/1344-angle-between-hands-of-a-clock/README.md) | Medium | Solved | 1 | cpp | 2026-06-18 |
 | 1903 | [Largest Odd Number in String](../Math/1903-largest-odd-number-in-string/README.md) | Easy | Solved | 1 | cpp | 2026-07-02 |
 | 3014 | [Minimum Number of Pushes to Type Word I](../Math/3014-minimum-number-of-pushes-to-type-word-i/README.md) | Easy | Solved | 1 | cpp | 2026-07-31 |
@@ -42,7 +43,9 @@ Filed under their main topic, but they use this one too.
 | 13 | [Roman to Integer](../Hash-Table/0013-roman-to-integer/README.md) | Hash Table | Easy | Solved |
 | 48 | [Rotate Image](../Array/0048-rotate-image/README.md) | Array | Medium | Solved |
 | 189 | [Rotate Array](../Array/0189-rotate-array/README.md) | Array | Medium | Solved |
+| 204 | [Count Primes](../Array/0204-count-primes/README.md) | Array | Medium | Solved |
 | 628 | [Maximum Product of Three Numbers](../Array/0628-maximum-product-of-three-numbers/README.md) | Array | Easy | Solved |
+| 877 | [Stone Game](../Array/0877-stone-game/README.md) | Array | Medium | Solved |
 | 908 | [Smallest Range I](../Array/0908-smallest-range-i/README.md) | Array | Easy | Solved |
 | 1248 | [Count Number of Nice Subarrays](../Array/1248-count-number-of-nice-subarrays/README.md) | Array | Medium | Solved |
 | 1979 | [Find Greatest Common Divisor of Array](../Array/1979-find-greatest-common-divisor-of-array/README.md) | Array | Easy | Solved |

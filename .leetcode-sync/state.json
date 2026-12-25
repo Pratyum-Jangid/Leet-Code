@@ -4687,6 +4687,277 @@
         {"id":2101634851,"status":"Accepted","lang":"cpp","timestamp":1786371085,"runtime":null,"memory":null},
         {"id":2188072616,"status":"Accepted","lang":"cpp","timestamp":1793648526,"runtime":"0 ms","memory":"8.6 MB"}
       ]
+    },
+    "stone-game": {
+      "id": "877",
+      "title": "Stone Game",
+      "slug": "stone-game",
+      "difficulty": "Medium",
+      "tags": ["Array","Math","Dynamic Programming","Minimax","Game Theory","Zero-Sum Game"],
+      "topic": "Array",
+      "dir": "Array/0877-stone-game",
+      "first_attempt_at": 1786379845,
+      "last_attempt_at": 1786379864,
+      "solved_at": 1786379845,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2101822494,"status":"Accepted","lang":"cpp","timestamp":1786379864,"runtime":"0 ms","memory":"10.5 MB"}
+      },
+      "submissions": [
+        {"id":2101822057,"status":"Accepted","lang":"cpp","timestamp":1786379845,"runtime":null,"memory":null},
+        {"id":2101822494,"status":"Accepted","lang":"cpp","timestamp":1786379864,"runtime":"0 ms","memory":"10.5 MB"}
+      ]
+    },
+    "binary-prefix-divisible-by-5": {
+      "id": "1018",
+      "title": "Binary Prefix Divisible By 5",
+      "slug": "binary-prefix-divisible-by-5",
+      "difficulty": "Easy",
+      "tags": ["Array","Bit Manipulation"],
+      "topic": "Array",
+      "dir": "Array/1018-binary-prefix-divisible-by-5",
+      "first_attempt_at": 1786386176,
+      "last_attempt_at": 1786386176,
+      "solved_at": 1786386176,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2101931038,"status":"Accepted","lang":"cpp","timestamp":1786386176,"runtime":"0 ms","memory":"18.5 MB"}
+      },
+      "submissions": [
+        {"id":2101931038,"status":"Accepted","lang":"cpp","timestamp":1786386176,"runtime":"0 ms","memory":"18.5 MB"}
+      ]
+    },
+    "smallest-missing-integer-greater-than-sequential-prefix-sum": {
+      "id": "2996",
+      "title": "Smallest Missing Integer Greater Than Sequential Prefix Sum",
+      "slug": "smallest-missing-integer-greater-than-sequential-prefix-sum",
+      "difficulty": "Easy",
+      "tags": ["Array","Hash Table","Sorting"],
+      "topic": "Array",
+      "dir": "Array/2996-smallest-missing-integer-greater-than-sequential-prefix-sum",
+      "first_attempt_at": 1786425300,
+      "last_attempt_at": 1786425300,
+      "solved_at": 1786425300,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2102328397,"status":"Accepted","lang":"cpp","timestamp":1786425300,"runtime":"1 ms","memory":"22.5 MB"}
+      },
+      "submissions": [
+        {"id":2102328397,"status":"Accepted","lang":"cpp","timestamp":1786425300,"runtime":"1 ms","memory":"22.5 MB"}
+      ]
+    },
+    "sum-of-compatible-numbers-in-range-i": {
+      "id": "3954",
+      "title": "Sum of Compatible Numbers in Range I",
+      "slug": "sum-of-compatible-numbers-in-range-i",
+      "difficulty": "Easy",
+      "tags": ["Dynamic Programming","Bit Manipulation","Enumeration"],
+      "topic": "Dynamic Programming",
+      "dir": "Dynamic-Programming/3954-sum-of-compatible-numbers-in-range-i",
+      "first_attempt_at": 1786508215,
+      "last_attempt_at": 1786508215,
+      "solved_at": 1786508215,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2103635343,"status":"Accepted","lang":"cpp","timestamp":1786508215,"runtime":"0 ms","memory":"8.7 MB"}
+      },
+      "submissions": [
+        {"id":2103635343,"status":"Accepted","lang":"cpp","timestamp":1786508215,"runtime":"0 ms","memory":"8.7 MB"}
+      ]
+    },
+    "count-monobit-integers": {
+      "id": "3827",
+      "title": "Count Monobit Integers",
+      "slug": "count-monobit-integers",
+      "difficulty": "Easy",
+      "tags": ["Bit Manipulation","Enumeration"],
+      "topic": "Bit Manipulation",
+      "dir": "Bit-Manipulation/3827-count-monobit-integers",
+      "first_attempt_at": 1786509037,
+      "last_attempt_at": 1786509037,
+      "solved_at": 1786509037,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2103650382,"status":"Accepted","lang":"cpp","timestamp":1786509037,"runtime":"0 ms","memory":"8.5 MB"}
+      },
+      "submissions": [
+        {"id":2103650382,"status":"Accepted","lang":"cpp","timestamp":1786509037,"runtime":"0 ms","memory":"8.5 MB"}
+      ]
+    },
+    "flipping-an-image": {
+      "id": "832",
+      "title": "Flipping an Image",
+      "slug": "flipping-an-image",
+      "difficulty": "Easy",
+      "tags": ["Array","Two Pointers","Bit Manipulation","Matrix","Simulation"],
+      "topic": "Array",
+      "dir": "Array/0832-flipping-an-image",
+      "first_attempt_at": 1786509665,
+      "last_attempt_at": 1786509665,
+      "solved_at": 1786509665,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2103662046,"status":"Accepted","lang":"cpp","timestamp":1786509665,"runtime":"0 ms","memory":"12.8 MB"}
+      },
+      "submissions": [
+        {"id":2103662046,"status":"Accepted","lang":"cpp","timestamp":1786509665,"runtime":"0 ms","memory":"12.8 MB"}
+      ]
+    },
+    "binary-number-with-alternating-bits": {
+      "id": "693",
+      "title": "Binary Number with Alternating Bits",
+      "slug": "binary-number-with-alternating-bits",
+      "difficulty": "Easy",
+      "tags": ["Bit Manipulation"],
+      "topic": "Bit Manipulation",
+      "dir": "Bit-Manipulation/0693-binary-number-with-alternating-bits",
+      "first_attempt_at": 1786519352,
+      "last_attempt_at": 1786519352,
+      "solved_at": 1786519352,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2103857399,"status":"Accepted","lang":"cpp","timestamp":1786519352,"runtime":"0 ms","memory":"7.7 MB"}
+      },
+      "submissions": [
+        {"id":2103857399,"status":"Accepted","lang":"cpp","timestamp":1786519352,"runtime":"0 ms","memory":"7.7 MB"}
+      ]
+    },
+    "decode-xored-array": {
+      "id": "1720",
+      "title": "Decode XORed Array",
+      "slug": "decode-xored-array",
+      "difficulty": "Easy",
+      "tags": ["Array","Bit Manipulation"],
+      "topic": "Array",
+      "dir": "Array/1720-decode-xored-array",
+      "first_attempt_at": 1786520005,
+      "last_attempt_at": 1786520005,
+      "solved_at": 1786520005,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2103867344,"status":"Accepted","lang":"cpp","timestamp":1786520005,"runtime":"4 ms","memory":"30.6 MB"}
+      },
+      "submissions": [
+        {"id":2103867344,"status":"Accepted","lang":"cpp","timestamp":1786520005,"runtime":"4 ms","memory":"30.6 MB"}
+      ]
+    },
+    "length-of-longest-subarray-with-at-most-k-frequency": {
+      "id": "2958",
+      "title": "Length of Longest Subarray With at Most K Frequency",
+      "slug": "length-of-longest-subarray-with-at-most-k-frequency",
+      "difficulty": "Medium",
+      "tags": ["Array","Hash Table","Sliding Window"],
+      "topic": "Array",
+      "dir": "Array/2958-length-of-longest-subarray-with-at-most-k-frequency",
+      "first_attempt_at": 1786543335,
+      "last_attempt_at": 1786543335,
+      "solved_at": 1786543335,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2104263900,"status":"Accepted","lang":"cpp","timestamp":1786543335,"runtime":"70 ms","memory":"149.3 MB"}
+      },
+      "submissions": [
+        {"id":2104263900,"status":"Accepted","lang":"cpp","timestamp":1786543335,"runtime":"70 ms","memory":"149.3 MB"}
+      ]
+    },
+    "minimum-bit-flips-to-convert-number": {
+      "id": "2220",
+      "title": "Minimum Bit Flips to Convert Number",
+      "slug": "minimum-bit-flips-to-convert-number",
+      "difficulty": "Easy",
+      "tags": ["Bit Manipulation"],
+      "topic": "Bit Manipulation",
+      "dir": "Bit-Manipulation/2220-minimum-bit-flips-to-convert-number",
+      "first_attempt_at": 1786596594,
+      "last_attempt_at": 1786596594,
+      "solved_at": 1786596594,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2104961228,"status":"Accepted","lang":"cpp","timestamp":1786596594,"runtime":"0 ms","memory":"8.1 MB"}
+      },
+      "submissions": [
+        {"id":2104961228,"status":"Accepted","lang":"cpp","timestamp":1786596594,"runtime":"0 ms","memory":"8.1 MB"}
+      ]
+    },
+    "subsets": {
+      "id": "78",
+      "title": "Subsets",
+      "slug": "subsets",
+      "difficulty": "Medium",
+      "tags": ["Array","Backtracking","Bit Manipulation"],
+      "topic": "Array",
+      "dir": "Array/0078-subsets",
+      "first_attempt_at": 1786597371,
+      "last_attempt_at": 1786597371,
+      "solved_at": 1786597371,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2104974356,"status":"Accepted","lang":"cpp","timestamp":1786597371,"runtime":"2 ms","memory":"12.8 MB"}
+      },
+      "submissions": [
+        {"id":2104974356,"status":"Accepted","lang":"cpp","timestamp":1786597371,"runtime":"2 ms","memory":"12.8 MB"}
+      ]
+    },
+    "minimum-number-of-operations-to-make-array-xor-equal-to-k": {
+      "id": "2997",
+      "title": "Minimum Number of Operations to Make Array XOR Equal to K",
+      "slug": "minimum-number-of-operations-to-make-array-xor-equal-to-k",
+      "difficulty": "Medium",
+      "tags": ["Array","Bit Manipulation"],
+      "topic": "Array",
+      "dir": "Array/2997-minimum-number-of-operations-to-make-array-xor-equal-to-k",
+      "first_attempt_at": 1786599660,
+      "last_attempt_at": 1786599660,
+      "solved_at": 1786599660,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2105014331,"status":"Accepted","lang":"cpp","timestamp":1786599660,"runtime":"97 ms","memory":"93.2 MB"}
+      },
+      "submissions": [
+        {"id":2105014331,"status":"Accepted","lang":"cpp","timestamp":1786599660,"runtime":"97 ms","memory":"93.2 MB"}
+      ]
+    },
+    "number-of-steps-to-reduce-a-number-to-zero": {
+      "id": "1342",
+      "title": "Number of Steps to Reduce a Number to Zero",
+      "slug": "number-of-steps-to-reduce-a-number-to-zero",
+      "difficulty": "Easy",
+      "tags": ["Math","Bit Manipulation"],
+      "topic": "Math",
+      "dir": "Math/1342-number-of-steps-to-reduce-a-number-to-zero",
+      "first_attempt_at": 1786601555,
+      "last_attempt_at": 1786601555,
+      "solved_at": 1786601555,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2105050454,"status":"Accepted","lang":"cpp","timestamp":1786601555,"runtime":"0 ms","memory":"8 MB"}
+      },
+      "submissions": [
+        {"id":2105050454,"status":"Accepted","lang":"cpp","timestamp":1786601555,"runtime":"0 ms","memory":"8 MB"}
+      ]
+    },
+    "first-letter-to-appear-twice": {
+      "id": "2351",
+      "title": "First Letter to Appear Twice",
+      "slug": "first-letter-to-appear-twice",
+      "difficulty": "Easy",
+      "tags": ["Hash Table","String","Bit Manipulation","Counting"],
+      "topic": "Hash Table",
+      "dir": "Hash-Table/2351-first-letter-to-appear-twice",
+      "first_attempt_at": 1786704291,
+      "last_attempt_at": 1786704291,
+      "solved_at": 1786704291,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2106499134,"status":"Accepted","lang":"cpp","timestamp":1786704291,"runtime":"0 ms","memory":"8.2 MB"}
+      },
+      "submissions": [
+        {"id":2106499134,"status":"Accepted","lang":"cpp","timestamp":1786704291,"runtime":"0 ms","memory":"8.2 MB"}
+      ]
+    },
+    "count-primes": {
+      "id": "204",
+      "title": "Count Primes",
+      "slug": "count-primes",
+      "difficulty": "Medium",
+      "tags": ["Array","Math","Enumeration","Number Theory","Primality Test","Sieve Theory","Prime Number Sieve"],
+      "topic": "Array",
+      "dir": "Array/0204-count-primes",
+      "first_attempt_at": 1786706566,
+      "last_attempt_at": 1786706566,
+      "solved_at": 1786706566,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2106530529,"status":"Accepted","lang":"cpp","timestamp":1786706566,"runtime":"264 ms","memory":"12.6 MB"}
+      },
+      "submissions": [
+        {"id":2106530529,"status":"Accepted","lang":"cpp","timestamp":1786706566,"runtime":"264 ms","memory":"12.6 MB"}
+      ]
     }
   }
 }
