@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 27 | 27 | 0 | 16 | 10 | 1 |
+| 28 | 28 | 0 | 17 | 10 | 1 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -16,6 +16,7 @@
 | 282 | [Expression Add Operators](../Math/0282-expression-add-operators/README.md) | Hard | Solved | 1 | cpp | 2026-08-05 |
 | 326 | [Power of Three](../Math/0326-power-of-three/README.md) | Easy | Solved | 1 | c | 2025-08-13 |
 | 405 | [Convert a Number to Hexadecimal](../Math/0405-convert-a-number-to-hexadecimal/README.md) | Easy | Solved | 1 | cpp | 2026-08-14 |
+| 509 | [Fibonacci Number](../Math/0509-fibonacci-number/README.md) | Easy | Solved | 1 | cpp | 2026-08-27 |
 | 837 | [New 21 Game](../Math/0837-new-21-game/README.md) | Medium | Solved | 1 | c | 2025-08-17 |
 | 1071 | [Greatest Common Divisor of Strings](../Math/1071-greatest-common-divisor-of-strings/README.md) | Easy | Solved | 1 | c | 2025-08-21 |
 | 1342 | [Number of Steps to Reduce a Number to Zero](../Math/1342-number-of-steps-to-reduce-a-number-to-zero/README.md) | Easy | Solved | 1 | cpp | 2026-08-13 |
@@ -45,6 +46,7 @@ Filed under their main topic, but they use this one too.
 | 2 | [Add Two Numbers](../Linked-List/0002-add-two-numbers/README.md) | Linked List | Medium | Solved |
 | 13 | [Roman to Integer](../Hash-Table/0013-roman-to-integer/README.md) | Hash Table | Easy | Solved |
 | 48 | [Rotate Image](../Array/0048-rotate-image/README.md) | Array | Medium | Solved |
+| 150 | [Evaluate Reverse Polish Notation](../Array/0150-evaluate-reverse-polish-notation/README.md) | Array | Medium | Solved |
 | 189 | [Rotate Array](../Array/0189-rotate-array/README.md) | Array | Medium | Solved |
 | 204 | [Count Primes](../Array/0204-count-primes/README.md) | Array | Medium | Solved |
 | 628 | [Maximum Product of Three Numbers](../Array/0628-maximum-product-of-three-numbers/README.md) | Array | Easy | Solved |

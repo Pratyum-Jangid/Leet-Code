@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 21 | 21 | 0 | 8 | 13 | 0 |
+| 23 | 23 | 0 | 8 | 15 | 0 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -18,7 +18,9 @@
 | 205 | [Isomorphic Strings](../Hash-Table/0205-isomorphic-strings/README.md) | Easy | Solved | 1 | cpp | 2026-07-02 |
 | 242 | [Valid Anagram](../Hash-Table/0242-valid-anagram/README.md) | Easy | Solved | 1 | cpp | 2026-07-02 |
 | 355 | [Design Twitter](../Hash-Table/0355-design-twitter/README.md) | Medium | Solved | 1 | cpp | 2026-03-31 |
+| 438 | [Find All Anagrams in a String](../Hash-Table/0438-find-all-anagrams-in-a-string/README.md) | Medium | Solved | 1 | cpp | 2026-08-25 |
 | 451 | [Sort Characters By Frequency](../Hash-Table/0451-sort-characters-by-frequency/README.md) | Medium | Solved | 2 | cpp | 2025-11-11 |
+| 567 | [Permutation in String](../Hash-Table/0567-permutation-in-string/README.md) | Medium | Solved | 1 | cpp | 2026-08-25 |
 | 1189 | [Maximum Number of Balloons](../Hash-Table/1189-maximum-number-of-balloons/README.md) | Easy | Solved | 1 | cpp | 2026-06-22 |
 | 1358 | [Number of Substrings Containing All Three Characters](../Hash-Table/1358-number-of-substrings-containing-all-three-characters/README.md) | Medium | Solved | 1 | cpp | 2026-06-30 |
 | 1657 | [Determine if Two Strings Are Close](../Hash-Table/1657-determine-if-two-strings-are-close/README.md) | Medium | Solved | 1 | cpp | 2026-03-27 |

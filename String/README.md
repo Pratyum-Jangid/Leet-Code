@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 29 | 29 | 0 | 13 | 15 | 1 |
+| 30 | 30 | 0 | 13 | 16 | 1 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -33,6 +33,7 @@
 | 2609 | [Find the Longest Balanced Substring of a Binary String](../String/2609-find-the-longest-balanced-substring-of-a-binary-string/README.md) | Easy | Solved | 1 | c | 2025-08-02 |
 | 2833 | [Furthest Point From Origin](../String/2833-furthest-point-from-origin/README.md) | Easy | Solved | 1 | cpp | 2026-04-24 |
 | 2839 | [Check if Strings Can be Made Equal With Operations I](../String/2839-check-if-strings-can-be-made-equal-with-operations-i/README.md) | Easy | Solved | 1 | cpp | 2026-03-29 |
+| 2904 | [Shortest and Lexicographically Smallest Beautiful String](../String/2904-shortest-and-lexicographically-smallest-beautiful-string/README.md) | Medium | Solved | 1 | cpp | 2026-08-26 |
 | 3499 | [Maximize Active Section with Trade I](../String/3499-maximize-active-section-with-trade-i/README.md) | Medium | Solved | 1 | cpp | 2026-07-21 |
 | 3517 | [Smallest Palindromic Rearrangement I](../String/3517-smallest-palindromic-rearrangement-i/README.md) | Medium | Solved | 2 | cpp | 2026-07-29 |
 | 3582 | [Generate Tag for Video Caption](../String/3582-generate-tag-for-video-caption/README.md) | Easy | Solved | 1 | c | 2025-08-09 |
@@ -55,12 +56,15 @@ Filed under their main topic, but they use this one too.
 | 205 | [Isomorphic Strings](../Hash-Table/0205-isomorphic-strings/README.md) | Hash Table | Easy | Solved |
 | 242 | [Valid Anagram](../Hash-Table/0242-valid-anagram/README.md) | Hash Table | Easy | Solved |
 | 282 | [Expression Add Operators](../Math/0282-expression-add-operators/README.md) | Math | Hard | Solved |
+| 344 | [Reverse String](../Two-Pointers/0344-reverse-string/README.md) | Two Pointers | Easy | Solved |
 | 345 | [Reverse Vowels of a String](../Two-Pointers/0345-reverse-vowels-of-a-string/README.md) | Two Pointers | Easy | Solved |
 | 392 | [Is Subsequence](../Two-Pointers/0392-is-subsequence/README.md) | Two Pointers | Easy | Solved |
 | 405 | [Convert a Number to Hexadecimal](../Math/0405-convert-a-number-to-hexadecimal/README.md) | Math | Easy | Solved |
+| 438 | [Find All Anagrams in a String](../Hash-Table/0438-find-all-anagrams-in-a-string/README.md) | Hash Table | Medium | Solved |
 | 443 | [String Compression](../Two-Pointers/0443-string-compression/README.md) | Two Pointers | Medium | Solved |
 | 451 | [Sort Characters By Frequency](../Hash-Table/0451-sort-characters-by-frequency/README.md) | Hash Table | Medium | Solved |
 | 474 | [Ones and Zeroes](../Array/0474-ones-and-zeroes/README.md) | Array | Medium | Solved |
+| 567 | [Permutation in String](../Hash-Table/0567-permutation-in-string/README.md) | Hash Table | Medium | Solved |
 | 806 | [Number of Lines To Write String](../Array/0806-number-of-lines-to-write-string/README.md) | Array | Easy | Solved |
 | 844 | [Backspace String Compare](../Two-Pointers/0844-backspace-string-compare/README.md) | Two Pointers | Easy | Solved |
 | 929 | [Unique Email Addresses](../Array/0929-unique-email-addresses/README.md) | Array | Easy | Solved |

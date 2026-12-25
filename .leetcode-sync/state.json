@@ -5505,6 +5505,278 @@
       "submissions": [
         {"id":2119269827,"status":"Accepted","lang":"cpp","timestamp":1787638028,"runtime":"1 ms","memory":"25 MB"}
       ]
+    },
+    "number-of-students-unable-to-eat-lunch": {
+      "id": "1700",
+      "title": "Number of Students Unable to Eat Lunch",
+      "slug": "number-of-students-unable-to-eat-lunch",
+      "difficulty": "Easy",
+      "tags": ["Array","Stack","Queue","Simulation"],
+      "topic": "Array",
+      "dir": "Array/1700-number-of-students-unable-to-eat-lunch",
+      "first_attempt_at": 1787644933,
+      "last_attempt_at": 1787644933,
+      "solved_at": 1787644933,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2119386063,"status":"Accepted","lang":"cpp","timestamp":1787644933,"runtime":"0 ms","memory":"12 MB"}
+      },
+      "submissions": [
+        {"id":2119386063,"status":"Accepted","lang":"cpp","timestamp":1787644933,"runtime":"0 ms","memory":"12 MB"}
+      ]
+    },
+    "reveal-cards-in-increasing-order": {
+      "id": "950",
+      "title": "Reveal Cards In Increasing Order",
+      "slug": "reveal-cards-in-increasing-order",
+      "difficulty": "Medium",
+      "tags": ["Array","Queue","Sorting","Simulation"],
+      "topic": "Array",
+      "dir": "Array/0950-reveal-cards-in-increasing-order",
+      "first_attempt_at": 1787648400,
+      "last_attempt_at": 1787648400,
+      "solved_at": 1787648400,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2119436422,"status":"Accepted","lang":"cpp","timestamp":1787648400,"runtime":"0 ms","memory":"12.7 MB"}
+      },
+      "submissions": [
+        {"id":2119436422,"status":"Accepted","lang":"cpp","timestamp":1787648400,"runtime":"0 ms","memory":"12.7 MB"}
+      ]
+    },
+    "find-all-anagrams-in-a-string": {
+      "id": "438",
+      "title": "Find All Anagrams in a String",
+      "slug": "find-all-anagrams-in-a-string",
+      "difficulty": "Medium",
+      "tags": ["Hash Table","String","Sliding Window"],
+      "topic": "Hash Table",
+      "dir": "Hash-Table/0438-find-all-anagrams-in-a-string",
+      "first_attempt_at": 1787672659,
+      "last_attempt_at": 1787672659,
+      "solved_at": 1787672659,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2119835367,"status":"Accepted","lang":"cpp","timestamp":1787672659,"runtime":"5 ms","memory":"11.6 MB"}
+      },
+      "submissions": [
+        {"id":2119835367,"status":"Accepted","lang":"cpp","timestamp":1787672659,"runtime":"5 ms","memory":"11.6 MB"}
+      ]
+    },
+    "permutation-in-string": {
+      "id": "567",
+      "title": "Permutation in String",
+      "slug": "permutation-in-string",
+      "difficulty": "Medium",
+      "tags": ["Hash Table","Two Pointers","String","Sliding Window"],
+      "topic": "Hash Table",
+      "dir": "Hash-Table/0567-permutation-in-string",
+      "first_attempt_at": 1787672963,
+      "last_attempt_at": 1787672963,
+      "solved_at": 1787672963,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2119841162,"status":"Accepted","lang":"cpp","timestamp":1787672963,"runtime":"3 ms","memory":"9.9 MB"}
+      },
+      "submissions": [
+        {"id":2119841162,"status":"Accepted","lang":"cpp","timestamp":1787672963,"runtime":"3 ms","memory":"9.9 MB"}
+      ]
+    },
+    "squares-of-a-sorted-array": {
+      "id": "977",
+      "title": "Squares of a Sorted Array",
+      "slug": "squares-of-a-sorted-array",
+      "difficulty": "Easy",
+      "tags": ["Array","Two Pointers","Sorting"],
+      "topic": "Array",
+      "dir": "Array/0977-squares-of-a-sorted-array",
+      "first_attempt_at": 1787673069,
+      "last_attempt_at": 1787673069,
+      "solved_at": 1787673069,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2119843308,"status":"Accepted","lang":"cpp","timestamp":1787673069,"runtime":"9 ms","memory":"30.1 MB"}
+      },
+      "submissions": [
+        {"id":2119843308,"status":"Accepted","lang":"cpp","timestamp":1787673069,"runtime":"9 ms","memory":"30.1 MB"}
+      ]
+    },
+    "shortest-and-lexicographically-smallest-beautiful-string": {
+      "id": "2904",
+      "title": "Shortest and Lexicographically Smallest Beautiful String",
+      "slug": "shortest-and-lexicographically-smallest-beautiful-string",
+      "difficulty": "Medium",
+      "tags": ["String","Sliding Window"],
+      "topic": "String",
+      "dir": "String/2904-shortest-and-lexicographically-smallest-beautiful-string",
+      "first_attempt_at": 1787753643,
+      "last_attempt_at": 1787753643,
+      "solved_at": 1787753643,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2120884248,"status":"Accepted","lang":"cpp","timestamp":1787753643,"runtime":"0 ms","memory":"8.8 MB"}
+      },
+      "submissions": [
+        {"id":2120884248,"status":"Accepted","lang":"cpp","timestamp":1787753643,"runtime":"0 ms","memory":"8.8 MB"}
+      ]
+    },
+    "boats-to-save-people": {
+      "id": "881",
+      "title": "Boats to Save People",
+      "slug": "boats-to-save-people",
+      "difficulty": "Medium",
+      "tags": ["Array","Two Pointers","Greedy","Sorting","Timsort"],
+      "topic": "Array",
+      "dir": "Array/0881-boats-to-save-people",
+      "first_attempt_at": 1787754698,
+      "last_attempt_at": 1787754698,
+      "solved_at": 1787754698,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2120903115,"status":"Accepted","lang":"cpp","timestamp":1787754698,"runtime":"13 ms","memory":"45.9 MB"}
+      },
+      "submissions": [
+        {"id":2120903115,"status":"Accepted","lang":"cpp","timestamp":1787754698,"runtime":"13 ms","memory":"45.9 MB"}
+      ]
+    },
+    "final-prices-with-a-special-discount-in-a-shop": {
+      "id": "1475",
+      "title": "Final Prices With a Special Discount in a Shop",
+      "slug": "final-prices-with-a-special-discount-in-a-shop",
+      "difficulty": "Easy",
+      "tags": ["Array","Stack","Monotonic Stack"],
+      "topic": "Array",
+      "dir": "Array/1475-final-prices-with-a-special-discount-in-a-shop",
+      "first_attempt_at": 1787758634,
+      "last_attempt_at": 1787758634,
+      "solved_at": 1787758634,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2120970110,"status":"Accepted","lang":"cpp","timestamp":1787758634,"runtime":"0 ms","memory":"14 MB"}
+      },
+      "submissions": [
+        {"id":2120970110,"status":"Accepted","lang":"cpp","timestamp":1787758634,"runtime":"0 ms","memory":"14 MB"}
+      ]
+    },
+    "daily-temperatures": {
+      "id": "739",
+      "title": "Daily Temperatures",
+      "slug": "daily-temperatures",
+      "difficulty": "Medium",
+      "tags": ["Array","Stack","Monotonic Stack"],
+      "topic": "Array",
+      "dir": "Array/0739-daily-temperatures",
+      "first_attempt_at": 1787760354,
+      "last_attempt_at": 1787760354,
+      "solved_at": 1787760354,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2121000511,"status":"Accepted","lang":"cpp","timestamp":1787760354,"runtime":"35 ms","memory":"107.3 MB"}
+      },
+      "submissions": [
+        {"id":2121000511,"status":"Accepted","lang":"cpp","timestamp":1787760354,"runtime":"35 ms","memory":"107.3 MB"}
+      ]
+    },
+    "online-stock-span": {
+      "id": "901",
+      "title": "Online Stock Span",
+      "slug": "online-stock-span",
+      "difficulty": "Medium",
+      "tags": ["Stack","Design","Monotonic Stack","Data Stream"],
+      "topic": "Stack",
+      "dir": "Stack/0901-online-stock-span",
+      "first_attempt_at": 1787775832,
+      "last_attempt_at": 1788531233,
+      "solved_at": 1787775832,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2130778337,"status":"Accepted","lang":"cpp","timestamp":1788531233,"runtime":"34 ms","memory":"97.1 MB"}
+      },
+      "submissions": [
+        {"id":2121270575,"status":"Accepted","lang":"cpp","timestamp":1787775832,"runtime":null,"memory":null},
+        {"id":2130778337,"status":"Accepted","lang":"cpp","timestamp":1788531233,"runtime":"34 ms","memory":"97.1 MB"}
+      ]
+    },
+    "next-greater-node-in-linked-list": {
+      "id": "1019",
+      "title": "Next Greater Node In Linked List",
+      "slug": "next-greater-node-in-linked-list",
+      "difficulty": "Medium",
+      "tags": ["Array","Linked List","Stack","Monotonic Stack"],
+      "topic": "Array",
+      "dir": "Array/1019-next-greater-node-in-linked-list",
+      "first_attempt_at": 1787812111,
+      "last_attempt_at": 1787812111,
+      "solved_at": 1787812111,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2121580335,"status":"Accepted","lang":"cpp","timestamp":1787812111,"runtime":"14 ms","memory":"46.9 MB"}
+      },
+      "submissions": [
+        {"id":2121580335,"status":"Accepted","lang":"cpp","timestamp":1787812111,"runtime":"14 ms","memory":"46.9 MB"}
+      ]
+    },
+    "number-of-visible-people-in-a-queue": {
+      "id": "1944",
+      "title": "Number of Visible People in a Queue",
+      "slug": "number-of-visible-people-in-a-queue",
+      "difficulty": "Hard",
+      "tags": ["Array","Stack","Monotonic Stack"],
+      "topic": "Array",
+      "dir": "Array/1944-number-of-visible-people-in-a-queue",
+      "first_attempt_at": 1787815946,
+      "last_attempt_at": 1787815946,
+      "solved_at": 1787815946,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2121640088,"status":"Accepted","lang":"cpp","timestamp":1787815946,"runtime":"20 ms","memory":"88.8 MB"}
+      },
+      "submissions": [
+        {"id":2121640088,"status":"Accepted","lang":"cpp","timestamp":1787815946,"runtime":"20 ms","memory":"88.8 MB"}
+      ]
+    },
+    "fibonacci-number": {
+      "id": "509",
+      "title": "Fibonacci Number",
+      "slug": "fibonacci-number",
+      "difficulty": "Easy",
+      "tags": ["Math","Dynamic Programming","Recursion","Memoization"],
+      "topic": "Math",
+      "dir": "Math/0509-fibonacci-number",
+      "first_attempt_at": 1787841590,
+      "last_attempt_at": 1787841590,
+      "solved_at": 1787841590,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2122002016,"status":"Accepted","lang":"cpp","timestamp":1787841590,"runtime":"0 ms","memory":"7.8 MB"}
+      },
+      "submissions": [
+        {"id":2122002016,"status":"Accepted","lang":"cpp","timestamp":1787841590,"runtime":"0 ms","memory":"7.8 MB"}
+      ]
+    },
+    "reverse-string": {
+      "id": "344",
+      "title": "Reverse String",
+      "slug": "reverse-string",
+      "difficulty": "Easy",
+      "tags": ["Two Pointers","String"],
+      "topic": "Two Pointers",
+      "dir": "Two-Pointers/0344-reverse-string",
+      "first_attempt_at": 1787841662,
+      "last_attempt_at": 1788675077,
+      "solved_at": 1787841662,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2132513671,"status":"Accepted","lang":"cpp","timestamp":1788675077,"runtime":"0 ms","memory":"27.1 MB"}
+      },
+      "submissions": [
+        {"id":2122003197,"status":"Accepted","lang":"cpp","timestamp":1787841662,"runtime":null,"memory":null},
+        {"id":2132513671,"status":"Accepted","lang":"cpp","timestamp":1788675077,"runtime":"0 ms","memory":"27.1 MB"}
+      ]
+    },
+    "evaluate-reverse-polish-notation": {
+      "id": "150",
+      "title": "Evaluate Reverse Polish Notation",
+      "slug": "evaluate-reverse-polish-notation",
+      "difficulty": "Medium",
+      "tags": ["Array","Math","Stack"],
+      "topic": "Array",
+      "dir": "Array/0150-evaluate-reverse-polish-notation",
+      "first_attempt_at": 1787901578,
+      "last_attempt_at": 1787901578,
+      "solved_at": 1787901578,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2122654516,"status":"Accepted","lang":"cpp","timestamp":1787901578,"runtime":"4 ms","memory":"17.2 MB"}
+      },
+      "submissions": [
+        {"id":2122654516,"status":"Accepted","lang":"cpp","timestamp":1787901578,"runtime":"4 ms","memory":"17.2 MB"}
+      ]
     }
   }
 }
