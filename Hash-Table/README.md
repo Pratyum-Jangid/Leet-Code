@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 6 | 6 | 0 | 1 | 5 | 0 |
+| 8 | 8 | 0 | 1 | 7 | 0 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14,6 +14,8 @@
 | 451 | [Sort Characters By Frequency](../Hash-Table/0451-sort-characters-by-frequency/README.md) | Medium | Solved | 2 | cpp | 2025-11-11 |
 | 1657 | [Determine if Two Strings Are Close](../Hash-Table/1657-determine-if-two-strings-are-close/README.md) | Medium | Solved | 1 | cpp | 2026-03-27 |
 | 3137 | [Minimum Number of Operations to Make Word K-Periodic](../Hash-Table/3137-minimum-number-of-operations-to-make-word-k-periodic/README.md) | Medium | Solved | 1 | python | 2025-08-09 |
+| 3889 | [Mirror Frequency Distance](../Hash-Table/3889-mirror-frequency-distance/README.md) | Medium | Solved | 1 | cpp | 2026-04-05 |
+| 3890 | [Integers With Multiple Sum of Two Cubes](../Hash-Table/3890-integers-with-multiple-sum-of-two-cubes/README.md) | Medium | Solved | 1 | cpp | 2026-04-05 |
 
 ## Also tagged Hash Table
 
@@ -26,6 +28,7 @@ Filed under their main topic, but they use this one too.
 | 229 | [Majority Element II](../Array/0229-majority-element-ii/README.md) | Array | Medium | Solved |
 | 888 | [Fair Candy Swap](../Array/0888-fair-candy-swap/README.md) | Array | Easy | Solved |
 | 929 | [Unique Email Addresses](../Array/0929-unique-email-addresses/README.md) | Array | Easy | Solved |
+| 930 | [Binary Subarrays With Sum](../Array/0930-binary-subarrays-with-sum/README.md) | Array | Medium | Solved |
 | 1110 | [Delete Nodes And Return Forest](../Array/1110-delete-nodes-and-return-forest/README.md) | Array | Medium | Solved |
 | 1207 | [Unique Number of Occurrences](../Array/1207-unique-number-of-occurrences/README.md) | Array | Easy | Solved |
 | 1248 | [Count Number of Nice Subarrays](../Array/1248-count-number-of-nice-subarrays/README.md) | Array | Medium | Solved |
@@ -41,5 +44,6 @@ Filed under their main topic, but they use this one too.
 | 3487 | [Maximum Unique Subarray Sum After Deletion](../Array/3487-maximum-unique-subarray-sum-after-deletion/README.md) | Array | Easy | Solved |
 | 3507 | [Minimum Pair Removal to Sort Array I](../Array/3507-minimum-pair-removal-to-sort-array-i/README.md) | Array | Easy | Solved |
 | 3731 | [Find Missing Elements](../Array/3731-find-missing-elements/README.md) | Array | Easy | Solved |
+| 3740 | [Minimum Distance Between Three Equal Elements I](../Array/3740-minimum-distance-between-three-equal-elements-i/README.md) | Array | Easy | Solved |
 | 3866 | [First Unique Even Element](../Array/3866-first-unique-even-element/README.md) | Array | Easy | Solved |
 | 3868 | [Minimum Cost to Equalize Arrays Using Swaps](../Array/3868-minimum-cost-to-equalize-arrays-using-swaps/README.md) | Array | Medium | Solved |

@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 68 | 68 | 0 | 31 | 33 | 4 |
+| 77 | 77 | 0 | 32 | 40 | 5 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -26,10 +26,13 @@
 | 605 | [Can Place Flowers](../Array/0605-can-place-flowers/README.md) | Easy | Solved | 1 | c | 2025-08-26 |
 | 643 | [Maximum Average Subarray I](../Array/0643-maximum-average-subarray-i/README.md) | Easy | Solved | 1 | cpp | 2026-03-12 |
 | 724 | [Find Pivot Index](../Array/0724-find-pivot-index/README.md) | Easy | Solved | 1 | cpp | 2026-03-17 |
+| 735 | [Asteroid Collision](../Array/0735-asteroid-collision/README.md) | Medium | Solved | 2 | cpp | 2026-04-06 |
 | 806 | [Number of Lines To Write String](../Array/0806-number-of-lines-to-write-string/README.md) | Easy | Solved | 1 | cpp | 2026-01-24 |
 | 888 | [Fair Candy Swap](../Array/0888-fair-candy-swap/README.md) | Easy | Solved | 1 | cpp | 2026-03-31 |
+| 907 | [Sum of Subarray Minimums](../Array/0907-sum-of-subarray-minimums/README.md) | Medium | Solved | 2 | cpp | 2026-04-07 |
 | 912 | [Sort an Array](../Array/0912-sort-an-array/README.md) | Medium | Solved | 1 | cpp | 2025-11-11 |
 | 929 | [Unique Email Addresses](../Array/0929-unique-email-addresses/README.md) | Easy | Solved | 1 | cpp | 2025-10-29 |
+| 930 | [Binary Subarrays With Sum](../Array/0930-binary-subarrays-with-sum/README.md) | Medium | Solved | 1 | cpp | 2026-04-01 |
 | 1004 | [Max Consecutive Ones III](../Array/1004-max-consecutive-ones-iii/README.md) | Medium | Solved | 1 | cpp | 2026-03-15 |
 | 1110 | [Delete Nodes And Return Forest](../Array/1110-delete-nodes-and-return-forest/README.md) | Medium | Solved | 1 | cpp | 2026-02-04 |
 | 1200 | [Minimum Absolute Difference](../Array/1200-minimum-absolute-difference/README.md) | Easy | Solved | 1 | cpp | 2026-01-26 |
@@ -37,13 +40,16 @@
 | 1248 | [Count Number of Nice Subarrays](../Array/1248-count-number-of-nice-subarrays/README.md) | Medium | Solved | 1 | cpp | 2026-04-01 |
 | 1275 | [Find Winner on a Tic Tac Toe Game](../Array/1275-find-winner-on-a-tic-tac-toe-game/README.md) | Easy | Solved | 1 | cpp | 2026-03-31 |
 | 1431 | [Kids With the Greatest Number of Candies](../Array/1431-kids-with-the-greatest-number-of-candies/README.md) | Easy | Solved | 1 | c | 2025-08-26 |
+| 1472 | [Design Browser History](../Array/1472-design-browser-history/README.md) | Medium | Solved | 1 | cpp | 2026-04-08 |
 | 1493 | [Longest Subarray of 1's After Deleting One Element](../Array/1493-longest-subarray-of-1s-after-deleting-one-element/README.md) | Medium | Solved | 1 | cpp | 2026-03-16 |
 | 1502 | [Can Make Arithmetic Progression From Sequence](../Array/1502-can-make-arithmetic-progression-from-sequence/README.md) | Easy | Solved | 1 | cpp | 2026-03-31 |
 | 1526 | [Minimum Number of Increments on Subarrays to Form a Target Array](../Array/1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array/README.md) | Hard | Solved | 1 | c | 2025-10-30 |
+| 1673 | [Find the Most Competitive Subsequence](../Array/1673-find-the-most-competitive-subsequence/README.md) | Medium | Solved | 1 | cpp | 2026-04-10 |
 | 1679 | [Max Number of K-Sum Pairs](../Array/1679-max-number-of-k-sum-pairs/README.md) | Medium | Solved | 1 | cpp | 2026-03-10 |
 | 1732 | [Find the Highest Altitude](../Array/1732-find-the-highest-altitude/README.md) | Easy | Solved | 2 | cpp | 2026-03-16 |
 | 1877 | [Minimize Maximum Pair Sum in Array](../Array/1877-minimize-maximum-pair-sum-in-array/README.md) | Medium | Solved | 1 | cpp | 2026-01-25 |
 | 1984 | [Minimum Difference Between Highest and Lowest of K Scores](../Array/1984-minimum-difference-between-highest-and-lowest-of-k-scores/README.md) | Easy | Solved | 1 | cpp | 2026-01-26 |
+| 2059 | [Minimum Operations to Convert Number](../Array/2059-minimum-operations-to-convert-number/README.md) | Medium | Solved | 1 | cpp | 2026-04-07 |
 | 2110 | [Number of Smooth Descent Periods of a Stock](../Array/2110-number-of-smooth-descent-periods-of-a-stock/README.md) | Medium | Solved | 1 | cpp | 2025-12-15 |
 | 2210 | [Count Hills and Valleys in an Array](../Array/2210-count-hills-and-valleys-in-an-array/README.md) | Easy | Solved | 1 | c | 2025-07-27 |
 | 2215 | [Find the Difference of Two Arrays](../Array/2215-find-the-difference-of-two-arrays/README.md) | Easy | Solved | 1 | cpp | 2026-03-26 |
@@ -58,6 +64,7 @@
 | 3010 | [Divide an Array Into Subarrays With Minimum Cost I](../Array/3010-divide-an-array-into-subarrays-with-minimum-cost-i/README.md) | Easy | Solved | 1 | cpp | 2026-02-01 |
 | 3013 | [Divide an Array Into Subarrays With Minimum Cost II](../Array/3013-divide-an-array-into-subarrays-with-minimum-cost-ii/README.md) | Hard | Solved | 2 | cpp | 2026-02-02 |
 | 3071 | [Minimum Operations to Write the Letter Y on a Grid](../Array/3071-minimum-operations-to-write-the-letter-y-on-a-grid/README.md) | Medium | Solved | 1 | python | 2025-08-12 |
+| 3113 | [Find the Number of Subarrays Where Boundary Elements Are Maximum](../Array/3113-find-the-number-of-subarrays-where-boundary-elements-are-maximum/README.md) | Hard | Solved | 1 | cpp | 2026-04-10 |
 | 3289 | [The Two Sneaky Numbers of Digitville](../Array/3289-the-two-sneaky-numbers-of-digitville/README.md) | Easy | Solved | 2 | cpp | 2025-10-31 |
 | 3318 | [Find X-Sum of All K-Long Subarrays I](../Array/3318-find-x-sum-of-all-k-long-subarrays-i/README.md) | Easy | Solved | 1 | cpp | 2025-11-05 |
 | 3379 | [Transformed Array](../Array/3379-transformed-array/README.md) | Easy | Solved | 3 | cpp | 2026-02-06 |
@@ -65,10 +72,12 @@
 | 3507 | [Minimum Pair Removal to Sort Array I](../Array/3507-minimum-pair-removal-to-sort-array-i/README.md) | Easy | Solved | 1 | cpp | 2026-01-22 |
 | 3634 | [Minimum Removals to Balance Array](../Array/3634-minimum-removals-to-balance-array/README.md) | Medium | Solved | 1 | cpp | 2026-02-06 |
 | 3637 | [Trionic Array I](../Array/3637-trionic-array-i/README.md) | Easy | Solved | 1 | cpp | 2026-02-03 |
+| 3653 | [XOR After Range Multiplication Queries I](../Array/3653-xor-after-range-multiplication-queries-i/README.md) | Medium | Solved | 1 | cpp | 2026-04-08 |
 | 3708 | [Longest Fibonacci Subarray](../Array/3708-longest-fibonacci-subarray/README.md) | Medium | Solved | 1 | c | 2025-10-11 |
 | 3709 | [Design Exam Scores Tracker](../Array/3709-design-exam-scores-tracker/README.md) | Medium | Solved | 1 | cpp | 2025-10-11 |
 | 3731 | [Find Missing Elements](../Array/3731-find-missing-elements/README.md) | Easy | Solved | 2 | cpp | 2025-11-02 |
 | 3732 | [Maximum Product of Three Elements After One Replacement](../Array/3732-maximum-product-of-three-elements-after-one-replacement/README.md) | Medium | Solved | 1 | cpp | 2025-11-11 |
+| 3740 | [Minimum Distance Between Three Equal Elements I](../Array/3740-minimum-distance-between-three-equal-elements-i/README.md) | Easy | Solved | 1 | cpp | 2026-04-10 |
 | 3833 | [Count Dominant Indices](../Array/3833-count-dominant-indices/README.md) | Easy | Solved | 1 | cpp | 2026-02-08 |
 | 3834 | [Merge Adjacent Equal Elements](../Array/3834-merge-adjacent-equal-elements/README.md) | Medium | Solved | 1 | cpp | 2026-02-08 |
 | 3866 | [First Unique Even Element](../Array/3866-first-unique-even-element/README.md) | Easy | Solved | 1 | cpp | 2026-03-14 |

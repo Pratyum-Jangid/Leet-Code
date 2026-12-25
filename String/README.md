@@ -4,15 +4,19 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 9 | 9 | 0 | 6 | 3 | 0 |
+| 13 | 13 | 0 | 6 | 6 | 1 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
 | 97 | [Interleaving String](../String/0097-interleaving-string/README.md) | Medium | Solved | 2 | cpp | 2026-01-26 |
+| 394 | [Decode String](../String/0394-decode-string/README.md) | Medium | Solved | 2 | cpp | 2026-04-06 |
 | 921 | [Minimum Add to Make Parentheses Valid](../String/0921-minimum-add-to-make-parentheses-valid/README.md) | Medium | Solved | 2 | cpp, python | 2025-08-03 |
+| 1003 | [Check If Word Is Valid After Substitutions](../String/1003-check-if-word-is-valid-after-substitutions/README.md) | Medium | Solved | 1 | cpp | 2026-04-07 |
 | 1456 | [Maximum Number of Vowels in a Substring of Given Length](../String/1456-maximum-number-of-vowels-in-a-substring-of-given-length/README.md) | Medium | Solved | 1 | cpp | 2026-03-14 |
 | 1678 | [Goal Parser Interpretation](../String/1678-goal-parser-interpretation/README.md) | Easy | Solved | 1 | cpp | 2025-12-21 |
+| 2030 | [Smallest K-Length Subsequence With Occurrences of a Letter](../String/2030-smallest-k-length-subsequence-with-occurrences-of-a-letter/README.md) | Hard | Solved | 1 | cpp | 2026-04-10 |
 | 2264 | [Largest 3-Same-Digit Number in String](../String/2264-largest-3-same-digit-number-in-string/README.md) | Easy | Solved | 1 | cpp | 2026-03-28 |
+| 2390 | [Removing Stars From a String](../String/2390-removing-stars-from-a-string/README.md) | Medium | Solved | 1 | cpp | 2026-04-06 |
 | 2609 | [Find the Longest Balanced Substring of a Binary String](../String/2609-find-the-longest-balanced-substring-of-a-binary-string/README.md) | Easy | Solved | 1 | c | 2025-08-02 |
 | 2839 | [Check if Strings Can be Made Equal With Operations I](../String/2839-check-if-strings-can-be-made-equal-with-operations-i/README.md) | Easy | Solved | 1 | cpp | 2026-03-29 |
 | 3582 | [Generate Tag for Video Caption](../String/3582-generate-tag-for-video-caption/README.md) | Easy | Solved | 1 | c | 2025-08-09 |
@@ -41,3 +45,4 @@ Filed under their main topic, but they use this one too.
 | 1768 | [Merge Strings Alternately](../Two-Pointers/1768-merge-strings-alternately/README.md) | Two Pointers | Easy | Solved |
 | 2343 | [Query Kth Smallest Trimmed Number](../Array/2343-query-kth-smallest-trimmed-number/README.md) | Array | Medium | Solved |
 | 3137 | [Minimum Number of Operations to Make Word K-Periodic](../Hash-Table/3137-minimum-number-of-operations-to-make-word-k-periodic/README.md) | Hash Table | Medium | Solved |
+| 3889 | [Mirror Frequency Distance](../Hash-Table/3889-mirror-frequency-distance/README.md) | Hash Table | Medium | Solved |

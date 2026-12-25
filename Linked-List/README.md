@@ -19,4 +19,5 @@ Filed under their main topic, but they use this one too.
 | # | Problem | Filed under | Difficulty | Status |
 | --- | --- | --- | --- | --- |
 | 355 | [Design Twitter](../Hash-Table/0355-design-twitter/README.md) | Hash Table | Medium | Solved |
+| 1472 | [Design Browser History](../Array/1472-design-browser-history/README.md) | Array | Medium | Solved |
 | 3507 | [Minimum Pair Removal to Sort Array I](../Array/3507-minimum-pair-removal-to-sort-array-i/README.md) | Array | Easy | Solved |

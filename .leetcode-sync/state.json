@@ -1955,6 +1955,279 @@
       "submissions": [
         {"id":1965932062,"status":"Accepted","lang":"cpp","timestamp":1775054791,"runtime":"71 ms","memory":"94.3 MB"}
       ]
+    },
+    "binary-subarrays-with-sum": {
+      "id": "930",
+      "title": "Binary Subarrays With Sum",
+      "slug": "binary-subarrays-with-sum",
+      "difficulty": "Medium",
+      "tags": ["Array","Hash Table","Sliding Window","Prefix Sum"],
+      "topic": "Array",
+      "dir": "Array/0930-binary-subarrays-with-sum",
+      "first_attempt_at": 1775055037,
+      "last_attempt_at": 1775055037,
+      "solved_at": 1775055037,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":1965935669,"status":"Accepted","lang":"cpp","timestamp":1775055037,"runtime":"19 ms","memory":"38.8 MB"}
+      },
+      "submissions": [
+        {"id":1965935669,"status":"Accepted","lang":"cpp","timestamp":1775055037,"runtime":"19 ms","memory":"38.8 MB"}
+      ]
+    },
+    "mirror-frequency-distance": {
+      "id": "3889",
+      "title": "Mirror Frequency Distance",
+      "slug": "mirror-frequency-distance",
+      "difficulty": "Medium",
+      "tags": ["Hash Table","String","Counting"],
+      "topic": "Hash Table",
+      "dir": "Hash-Table/3889-mirror-frequency-distance",
+      "first_attempt_at": 1775373252,
+      "last_attempt_at": 1775373252,
+      "solved_at": 1775373252,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":1969385122,"status":"Accepted","lang":"cpp","timestamp":1775373252,"runtime":"10 ms","memory":"57.9 MB"}
+      },
+      "submissions": [
+        {"id":1969385122,"status":"Accepted","lang":"cpp","timestamp":1775373252,"runtime":"10 ms","memory":"57.9 MB"}
+      ]
+    },
+    "integers-with-multiple-sum-of-two-cubes": {
+      "id": "3890",
+      "title": "Integers With Multiple Sum of Two Cubes",
+      "slug": "integers-with-multiple-sum-of-two-cubes",
+      "difficulty": "Medium",
+      "tags": ["Hash Table","Sorting","Counting","Enumeration"],
+      "topic": "Hash Table",
+      "dir": "Hash-Table/3890-integers-with-multiple-sum-of-two-cubes",
+      "first_attempt_at": 1775375509,
+      "last_attempt_at": 1775375509,
+      "solved_at": 1775375509,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":1969413543,"status":"Accepted","lang":"cpp","timestamp":1775375509,"runtime":"860 ms","memory":"223 MB"}
+      },
+      "submissions": [
+        {"id":1969413543,"status":"Accepted","lang":"cpp","timestamp":1775375509,"runtime":"860 ms","memory":"223 MB"}
+      ]
+    },
+    "removing-stars-from-a-string": {
+      "id": "2390",
+      "title": "Removing Stars From a String",
+      "slug": "removing-stars-from-a-string",
+      "difficulty": "Medium",
+      "tags": ["String","Stack","Simulation"],
+      "topic": "String",
+      "dir": "String/2390-removing-stars-from-a-string",
+      "first_attempt_at": 1775484405,
+      "last_attempt_at": 1775484405,
+      "solved_at": 1775484405,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":1970606939,"status":"Accepted","lang":"cpp","timestamp":1775484405,"runtime":"12 ms","memory":"29.8 MB"}
+      },
+      "submissions": [
+        {"id":1970606939,"status":"Accepted","lang":"cpp","timestamp":1775484405,"runtime":"12 ms","memory":"29.8 MB"}
+      ]
+    },
+    "asteroid-collision": {
+      "id": "735",
+      "title": "Asteroid Collision",
+      "slug": "asteroid-collision",
+      "difficulty": "Medium",
+      "tags": ["Array","Stack","Simulation"],
+      "topic": "Array",
+      "dir": "Array/0735-asteroid-collision",
+      "first_attempt_at": 1775485740,
+      "last_attempt_at": 1787330308,
+      "solved_at": 1775485740,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2115277068,"status":"Accepted","lang":"cpp","timestamp":1787330308,"runtime":"0 ms","memory":"21.5 MB"}
+      },
+      "submissions": [
+        {"id":1970627388,"status":"Accepted","lang":"cpp","timestamp":1775485740,"runtime":null,"memory":null},
+        {"id":2115277068,"status":"Accepted","lang":"cpp","timestamp":1787330308,"runtime":"0 ms","memory":"21.5 MB"}
+      ]
+    },
+    "decode-string": {
+      "id": "394",
+      "title": "Decode String",
+      "slug": "decode-string",
+      "difficulty": "Medium",
+      "tags": ["String","Stack","Recursion"],
+      "topic": "String",
+      "dir": "String/0394-decode-string",
+      "first_attempt_at": 1775486516,
+      "last_attempt_at": 1787921794,
+      "solved_at": 1775486516,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2122883786,"status":"Accepted","lang":"cpp","timestamp":1787921794,"runtime":"0 ms","memory":"9.5 MB"}
+      },
+      "submissions": [
+        {"id":1970639734,"status":"Accepted","lang":"cpp","timestamp":1775486516,"runtime":null,"memory":null},
+        {"id":2122883786,"status":"Accepted","lang":"cpp","timestamp":1787921794,"runtime":"0 ms","memory":"9.5 MB"}
+      ]
+    },
+    "sum-of-subarray-minimums": {
+      "id": "907",
+      "title": "Sum of Subarray Minimums",
+      "slug": "sum-of-subarray-minimums",
+      "difficulty": "Medium",
+      "tags": ["Array","Dynamic Programming","Stack","Monotonic Stack"],
+      "topic": "Array",
+      "dir": "Array/0907-sum-of-subarray-minimums",
+      "first_attempt_at": 1775548809,
+      "last_attempt_at": 1787988902,
+      "solved_at": 1775548809,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2123588688,"status":"Accepted","lang":"cpp","timestamp":1787988902,"runtime":"126 ms","memory":"202 MB"}
+      },
+      "submissions": [
+        {"id":1971345688,"status":"Accepted","lang":"cpp","timestamp":1775548809,"runtime":null,"memory":null},
+        {"id":2123588688,"status":"Accepted","lang":"cpp","timestamp":1787988902,"runtime":"126 ms","memory":"202 MB"}
+      ]
+    },
+    "minimum-operations-to-convert-number": {
+      "id": "2059",
+      "title": "Minimum Operations to Convert Number",
+      "slug": "minimum-operations-to-convert-number",
+      "difficulty": "Medium",
+      "tags": ["Array","Breadth-First Search"],
+      "topic": "Array",
+      "dir": "Array/2059-minimum-operations-to-convert-number",
+      "first_attempt_at": 1775575091,
+      "last_attempt_at": 1775575091,
+      "solved_at": 1775575091,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":1971695084,"status":"Accepted","lang":"cpp","timestamp":1775575091,"runtime":"771 ms","memory":"214.6 MB"}
+      },
+      "submissions": [
+        {"id":1971695084,"status":"Accepted","lang":"cpp","timestamp":1775575091,"runtime":"771 ms","memory":"214.6 MB"}
+      ]
+    },
+    "check-if-word-is-valid-after-substitutions": {
+      "id": "1003",
+      "title": "Check If Word Is Valid After Substitutions",
+      "slug": "check-if-word-is-valid-after-substitutions",
+      "difficulty": "Medium",
+      "tags": ["String","Stack"],
+      "topic": "String",
+      "dir": "String/1003-check-if-word-is-valid-after-substitutions",
+      "first_attempt_at": 1775575688,
+      "last_attempt_at": 1775575688,
+      "solved_at": 1775575688,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":1971704707,"status":"Accepted","lang":"cpp","timestamp":1775575688,"runtime":"7 ms","memory":"12.2 MB"}
+      },
+      "submissions": [
+        {"id":1971704707,"status":"Accepted","lang":"cpp","timestamp":1775575688,"runtime":"7 ms","memory":"12.2 MB"}
+      ]
+    },
+    "xor-after-range-multiplication-queries-i": {
+      "id": "3653",
+      "title": "XOR After Range Multiplication Queries I",
+      "slug": "xor-after-range-multiplication-queries-i",
+      "difficulty": "Medium",
+      "tags": ["Array","Divide and Conquer","Simulation","Prefix Sum"],
+      "topic": "Array",
+      "dir": "Array/3653-xor-after-range-multiplication-queries-i",
+      "first_attempt_at": 1775631252,
+      "last_attempt_at": 1775631252,
+      "solved_at": 1775631252,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":1972320183,"status":"Accepted","lang":"cpp","timestamp":1775631252,"runtime":"82 ms","memory":"158.2 MB"}
+      },
+      "submissions": [
+        {"id":1972320183,"status":"Accepted","lang":"cpp","timestamp":1775631252,"runtime":"82 ms","memory":"158.2 MB"}
+      ]
+    },
+    "design-browser-history": {
+      "id": "1472",
+      "title": "Design Browser History",
+      "slug": "design-browser-history",
+      "difficulty": "Medium",
+      "tags": ["Array","Linked List","Stack","Design","Doubly-Linked List","Data Stream"],
+      "topic": "Array",
+      "dir": "Array/1472-design-browser-history",
+      "first_attempt_at": 1775672386,
+      "last_attempt_at": 1775672386,
+      "solved_at": 1775672386,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":1972894857,"status":"Accepted","lang":"cpp","timestamp":1775672386,"runtime":"78 ms","memory":"95.4 MB"}
+      },
+      "submissions": [
+        {"id":1972894857,"status":"Accepted","lang":"cpp","timestamp":1775672386,"runtime":"78 ms","memory":"95.4 MB"}
+      ]
+    },
+    "find-the-number-of-subarrays-where-boundary-elements-are-maximum": {
+      "id": "3113",
+      "title": "Find the Number of Subarrays Where Boundary Elements Are Maximum",
+      "slug": "find-the-number-of-subarrays-where-boundary-elements-are-maximum",
+      "difficulty": "Hard",
+      "tags": ["Array","Binary Search","Stack","Monotonic Stack"],
+      "topic": "Array",
+      "dir": "Array/3113-find-the-number-of-subarrays-where-boundary-elements-are-maximum",
+      "first_attempt_at": 1775761230,
+      "last_attempt_at": 1775761230,
+      "solved_at": 1775761230,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":1973888445,"status":"Accepted","lang":"cpp","timestamp":1775761230,"runtime":"24 ms","memory":"129.1 MB"}
+      },
+      "submissions": [
+        {"id":1973888445,"status":"Accepted","lang":"cpp","timestamp":1775761230,"runtime":"24 ms","memory":"129.1 MB"}
+      ]
+    },
+    "smallest-k-length-subsequence-with-occurrences-of-a-letter": {
+      "id": "2030",
+      "title": "Smallest K-Length Subsequence With Occurrences of a Letter",
+      "slug": "smallest-k-length-subsequence-with-occurrences-of-a-letter",
+      "difficulty": "Hard",
+      "tags": ["String","Stack","Greedy","Monotonic Stack"],
+      "topic": "String",
+      "dir": "String/2030-smallest-k-length-subsequence-with-occurrences-of-a-letter",
+      "first_attempt_at": 1775761877,
+      "last_attempt_at": 1775761877,
+      "solved_at": 1775761877,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":1973896394,"status":"Accepted","lang":"cpp","timestamp":1775761877,"runtime":"29 ms","memory":"36.6 MB"}
+      },
+      "submissions": [
+        {"id":1973896394,"status":"Accepted","lang":"cpp","timestamp":1775761877,"runtime":"29 ms","memory":"36.6 MB"}
+      ]
+    },
+    "find-the-most-competitive-subsequence": {
+      "id": "1673",
+      "title": "Find the Most Competitive Subsequence",
+      "slug": "find-the-most-competitive-subsequence",
+      "difficulty": "Medium",
+      "tags": ["Array","Stack","Greedy","Monotonic Stack"],
+      "topic": "Array",
+      "dir": "Array/1673-find-the-most-competitive-subsequence",
+      "first_attempt_at": 1775762001,
+      "last_attempt_at": 1775762001,
+      "solved_at": 1775762001,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":1973897850,"status":"Accepted","lang":"cpp","timestamp":1775762001,"runtime":"14 ms","memory":"114.2 MB"}
+      },
+      "submissions": [
+        {"id":1973897850,"status":"Accepted","lang":"cpp","timestamp":1775762001,"runtime":"14 ms","memory":"114.2 MB"}
+      ]
+    },
+    "minimum-distance-between-three-equal-elements-i": {
+      "id": "3740",
+      "title": "Minimum Distance Between Three Equal Elements I",
+      "slug": "minimum-distance-between-three-equal-elements-i",
+      "difficulty": "Easy",
+      "tags": ["Array","Hash Table"],
+      "topic": "Array",
+      "dir": "Array/3740-minimum-distance-between-three-equal-elements-i",
+      "first_attempt_at": 1775828092,
+      "last_attempt_at": 1775828092,
+      "solved_at": 1775828092,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":1974488400,"status":"Accepted","lang":"cpp","timestamp":1775828092,"runtime":"4 ms","memory":"28.7 MB"}
+      },
+      "submissions": [
+        {"id":1974488400,"status":"Accepted","lang":"cpp","timestamp":1775828092,"runtime":"4 ms","memory":"28.7 MB"}
+      ]
     }
   }
 }
