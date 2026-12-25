@@ -27,3 +27,4 @@ Filed under their main topic, but they use this one too.
 | 3880 | [Minimum Absolute Difference Between Two Values](../Array/3880-minimum-absolute-difference-between-two-values/README.md) | Array | Easy | Solved |
 | 3890 | [Integers With Multiple Sum of Two Cubes](../Hash-Table/3890-integers-with-multiple-sum-of-two-cubes/README.md) | Hash Table | Medium | Solved |
 | 3954 | [Sum of Compatible Numbers in Range I](../Dynamic-Programming/3954-sum-of-compatible-numbers-in-range-i/README.md) | Dynamic Programming | Easy | Solved |
+| 4021 | [Minimum Operations to Make a Rotated Palindrome I](../Math/4021-minimum-operations-to-make-a-rotated-palindrome-i/README.md) | Math | Medium | Solved |

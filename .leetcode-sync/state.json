@@ -4958,6 +4958,277 @@
       "submissions": [
         {"id":2106530529,"status":"Accepted","lang":"cpp","timestamp":1786706566,"runtime":"264 ms","memory":"12.6 MB"}
       ]
+    },
+    "convert-a-number-to-hexadecimal": {
+      "id": "405",
+      "title": "Convert a Number to Hexadecimal",
+      "slug": "convert-a-number-to-hexadecimal",
+      "difficulty": "Easy",
+      "tags": ["Math","String","Bit Manipulation"],
+      "topic": "Math",
+      "dir": "Math/0405-convert-a-number-to-hexadecimal",
+      "first_attempt_at": 1786708058,
+      "last_attempt_at": 1786708058,
+      "solved_at": 1786708058,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2106549416,"status":"Accepted","lang":"cpp","timestamp":1786708058,"runtime":"0 ms","memory":"7.8 MB"}
+      },
+      "submissions": [
+        {"id":2106549416,"status":"Accepted","lang":"cpp","timestamp":1786708058,"runtime":"0 ms","memory":"7.8 MB"}
+      ]
+    },
+    "maximum-length-substring-with-two-occurrences": {
+      "id": "3090",
+      "title": "Maximum Length Substring With Two Occurrences",
+      "slug": "maximum-length-substring-with-two-occurrences",
+      "difficulty": "Easy",
+      "tags": ["Hash Table","String","Sliding Window"],
+      "topic": "Hash Table",
+      "dir": "Hash-Table/3090-maximum-length-substring-with-two-occurrences",
+      "first_attempt_at": 1786708360,
+      "last_attempt_at": 1786708360,
+      "solved_at": 1786708360,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2106553394,"status":"Accepted","lang":"cpp","timestamp":1786708360,"runtime":"0 ms","memory":"9.1 MB"}
+      },
+      "submissions": [
+        {"id":2106553394,"status":"Accepted","lang":"cpp","timestamp":1786708360,"runtime":"0 ms","memory":"9.1 MB"}
+      ]
+    },
+    "number-of-even-and-odd-bits": {
+      "id": "2595",
+      "title": "Number of Even and Odd Bits",
+      "slug": "number-of-even-and-odd-bits",
+      "difficulty": "Easy",
+      "tags": ["Bit Manipulation"],
+      "topic": "Bit Manipulation",
+      "dir": "Bit-Manipulation/2595-number-of-even-and-odd-bits",
+      "first_attempt_at": 1786708508,
+      "last_attempt_at": 1786708508,
+      "solved_at": 1786708508,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2106555334,"status":"Accepted","lang":"cpp","timestamp":1786708508,"runtime":"0 ms","memory":"9.4 MB"}
+      },
+      "submissions": [
+        {"id":2106555334,"status":"Accepted","lang":"cpp","timestamp":1786708508,"runtime":"0 ms","memory":"9.4 MB"}
+      ]
+    },
+    "longest-subsequence-with-non-zero-bitwise-xor": {
+      "id": "3702",
+      "title": "Longest Subsequence With Non-Zero Bitwise XOR",
+      "slug": "longest-subsequence-with-non-zero-bitwise-xor",
+      "difficulty": "Medium",
+      "tags": ["Array","Bit Manipulation"],
+      "topic": "Array",
+      "dir": "Array/3702-longest-subsequence-with-non-zero-bitwise-xor",
+      "first_attempt_at": 1786774130,
+      "last_attempt_at": 1786774130,
+      "solved_at": 1786774130,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2107287985,"status":"Accepted","lang":"cpp","timestamp":1786774130,"runtime":"7 ms","memory":"171.1 MB"}
+      },
+      "submissions": [
+        {"id":2107287985,"status":"Accepted","lang":"cpp","timestamp":1786774130,"runtime":"7 ms","memory":"171.1 MB"}
+      ]
+    },
+    "implement-stack-using-queues": {
+      "id": "225",
+      "title": "Implement Stack using Queues",
+      "slug": "implement-stack-using-queues",
+      "difficulty": "Easy",
+      "tags": ["Stack","Design","Queue"],
+      "topic": "Stack",
+      "dir": "Stack/0225-implement-stack-using-queues",
+      "first_attempt_at": 1786792940,
+      "last_attempt_at": 1788462997,
+      "solved_at": 1786792940,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2130032175,"status":"Accepted","lang":"cpp","timestamp":1788462997,"runtime":"0 ms","memory":"10.1 MB"}
+      },
+      "submissions": [
+        {"id":2107574595,"status":"Accepted","lang":"cpp","timestamp":1786792940,"runtime":null,"memory":null},
+        {"id":2130032175,"status":"Accepted","lang":"cpp","timestamp":1788462997,"runtime":"0 ms","memory":"10.1 MB"}
+      ]
+    },
+    "elevator-requests-i": {
+      "id": "4020",
+      "title": "Elevator Requests I",
+      "slug": "elevator-requests-i",
+      "difficulty": "Easy",
+      "tags": ["Array","Simulation"],
+      "topic": "Array",
+      "dir": "Array/4020-elevator-requests-i",
+      "first_attempt_at": 1786804419,
+      "last_attempt_at": 1786804419,
+      "solved_at": 1786804419,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2107764904,"status":"Accepted","lang":"cpp","timestamp":1786804419,"runtime":"0 ms","memory":"30.9 MB"}
+      },
+      "submissions": [
+        {"id":2107764904,"status":"Accepted","lang":"cpp","timestamp":1786804419,"runtime":"0 ms","memory":"30.9 MB"}
+      ]
+    },
+    "minimum-operations-to-make-a-rotated-palindrome-i": {
+      "id": "4021",
+      "title": "Minimum Operations to Make a Rotated Palindrome I",
+      "slug": "minimum-operations-to-make-a-rotated-palindrome-i",
+      "difficulty": "Medium",
+      "tags": ["Math","String","Enumeration"],
+      "topic": "Math",
+      "dir": "Math/4021-minimum-operations-to-make-a-rotated-palindrome-i",
+      "first_attempt_at": 1786805489,
+      "last_attempt_at": 1786805489,
+      "solved_at": 1786805489,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2107815084,"status":"Accepted","lang":"cpp","timestamp":1786805489,"runtime":"297 ms","memory":"251.9 MB"}
+      },
+      "submissions": [
+        {"id":2107815084,"status":"Accepted","lang":"cpp","timestamp":1786805489,"runtime":"297 ms","memory":"251.9 MB"}
+      ]
+    },
+    "k-th-digit-in-infinite-string": {
+      "id": "4022",
+      "title": "K-th Digit in Infinite String",
+      "slug": "k-th-digit-in-infinite-string",
+      "difficulty": "Medium",
+      "tags": ["Math","Binary Search"],
+      "topic": "Math",
+      "dir": "Math/4022-k-th-digit-in-infinite-string",
+      "first_attempt_at": 1786807991,
+      "last_attempt_at": 1786807991,
+      "solved_at": 1786807991,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2107901389,"status":"Accepted","lang":"cpp","timestamp":1786807991,"runtime":"0 ms","memory":"9.3 MB"}
+      },
+      "submissions": [
+        {"id":2107901389,"status":"Accepted","lang":"cpp","timestamp":1786807991,"runtime":"0 ms","memory":"9.3 MB"}
+      ]
+    },
+    "implement-queue-using-stacks": {
+      "id": "232",
+      "title": "Implement Queue using Stacks",
+      "slug": "implement-queue-using-stacks",
+      "difficulty": "Easy",
+      "tags": ["Stack","Design","Queue"],
+      "topic": "Stack",
+      "dir": "Stack/0232-implement-queue-using-stacks",
+      "first_attempt_at": 1786975807,
+      "last_attempt_at": 1786975807,
+      "solved_at": 1786975807,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2110217727,"status":"Accepted","lang":"cpp","timestamp":1786975807,"runtime":"0 ms","memory":"10.2 MB"}
+      },
+      "submissions": [
+        {"id":2110217727,"status":"Accepted","lang":"cpp","timestamp":1786975807,"runtime":"0 ms","memory":"10.2 MB"}
+      ]
+    },
+    "valid-parentheses": {
+      "id": "20",
+      "title": "Valid Parentheses",
+      "slug": "valid-parentheses",
+      "difficulty": "Easy",
+      "tags": ["String","Stack","Bracket Sequences"],
+      "topic": "String",
+      "dir": "String/0020-valid-parentheses",
+      "first_attempt_at": 1786976475,
+      "last_attempt_at": 1786976475,
+      "solved_at": 1786976475,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2110230294,"status":"Accepted","lang":"cpp","timestamp":1786976475,"runtime":"0 ms","memory":"9.9 MB"}
+      },
+      "submissions": [
+        {"id":2110230294,"status":"Accepted","lang":"cpp","timestamp":1786976475,"runtime":"0 ms","memory":"9.9 MB"}
+      ]
+    },
+    "min-stack": {
+      "id": "155",
+      "title": "Min Stack",
+      "slug": "min-stack",
+      "difficulty": "Medium",
+      "tags": ["Stack","Design"],
+      "topic": "Stack",
+      "dir": "Stack/0155-min-stack",
+      "first_attempt_at": 1786976917,
+      "last_attempt_at": 1786976917,
+      "solved_at": 1786976917,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2110238604,"status":"Accepted","lang":"cpp","timestamp":1786976917,"runtime":"83 ms","memory":"151.1 MB"}
+      },
+      "submissions": [
+        {"id":2110238604,"status":"Accepted","lang":"cpp","timestamp":1786976917,"runtime":"83 ms","memory":"151.1 MB"}
+      ]
+    },
+    "increasing-order-search-tree": {
+      "id": "897",
+      "title": "Increasing Order Search Tree",
+      "slug": "increasing-order-search-tree",
+      "difficulty": "Easy",
+      "tags": ["Stack","Tree","Depth-First Search","Binary Search Tree","Binary Tree"],
+      "topic": "Stack",
+      "dir": "Stack/0897-increasing-order-search-tree",
+      "first_attempt_at": 1786977942,
+      "last_attempt_at": 1786977942,
+      "solved_at": 1786977942,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2110256988,"status":"Accepted","lang":"cpp","timestamp":1786977942,"runtime":"0 ms","memory":"11.3 MB"}
+      },
+      "submissions": [
+        {"id":2110256988,"status":"Accepted","lang":"cpp","timestamp":1786977942,"runtime":"0 ms","memory":"11.3 MB"}
+      ]
+    },
+    "baseball-game": {
+      "id": "682",
+      "title": "Baseball Game",
+      "slug": "baseball-game",
+      "difficulty": "Easy",
+      "tags": ["Array","Stack","Simulation"],
+      "topic": "Array",
+      "dir": "Array/0682-baseball-game",
+      "first_attempt_at": 1786979026,
+      "last_attempt_at": 1786979026,
+      "solved_at": 1786979026,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2110276440,"status":"Accepted","lang":"cpp","timestamp":1786979026,"runtime":"0 ms","memory":"12.4 MB"}
+      },
+      "submissions": [
+        {"id":2110276440,"status":"Accepted","lang":"cpp","timestamp":1786979026,"runtime":"0 ms","memory":"12.4 MB"}
+      ]
+    },
+    "backspace-string-compare": {
+      "id": "844",
+      "title": "Backspace String Compare",
+      "slug": "backspace-string-compare",
+      "difficulty": "Easy",
+      "tags": ["Two Pointers","String","Stack","Simulation"],
+      "topic": "Two Pointers",
+      "dir": "Two-Pointers/0844-backspace-string-compare",
+      "first_attempt_at": 1787030418,
+      "last_attempt_at": 1787030418,
+      "solved_at": 1787030418,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2110940640,"status":"Accepted","lang":"cpp","timestamp":1787030418,"runtime":"0 ms","memory":"8.5 MB"}
+      },
+      "submissions": [
+        {"id":2110940640,"status":"Accepted","lang":"cpp","timestamp":1787030418,"runtime":"0 ms","memory":"8.5 MB"}
+      ]
+    },
+    "find-the-largest-almost-missing-integer": {
+      "id": "3471",
+      "title": "Find the Largest Almost Missing Integer",
+      "slug": "find-the-largest-almost-missing-integer",
+      "difficulty": "Easy",
+      "tags": ["Array","Hash Table"],
+      "topic": "Array",
+      "dir": "Array/3471-find-the-largest-almost-missing-integer",
+      "first_attempt_at": 1787064167,
+      "last_attempt_at": 1787064167,
+      "solved_at": 1787064167,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2111552932,"status":"Accepted","lang":"cpp","timestamp":1787064167,"runtime":"0 ms","memory":"28.9 MB"}
+      },
+      "submissions": [
+        {"id":2111552932,"status":"Accepted","lang":"cpp","timestamp":1787064167,"runtime":"0 ms","memory":"28.9 MB"}
+      ]
     }
   }
 }

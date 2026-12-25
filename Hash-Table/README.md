@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 20 | 20 | 0 | 7 | 13 | 0 |
+| 21 | 21 | 0 | 8 | 13 | 0 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -25,6 +25,7 @@
 | 1781 | [Sum of Beauty of All Substrings](../Hash-Table/1781-sum-of-beauty-of-all-substrings/README.md) | Medium | Solved | 1 | cpp | 2026-07-05 |
 | 2351 | [First Letter to Appear Twice](../Hash-Table/2351-first-letter-to-appear-twice/README.md) | Easy | Solved | 1 | cpp | 2026-08-14 |
 | 3016 | [Minimum Number of Pushes to Type Word II](../Hash-Table/3016-minimum-number-of-pushes-to-type-word-ii/README.md) | Medium | Solved | 2 | cpp | 2026-07-31 |
+| 3090 | [Maximum Length Substring With Two Occurrences](../Hash-Table/3090-maximum-length-substring-with-two-occurrences/README.md) | Easy | Solved | 1 | cpp | 2026-08-14 |
 | 3137 | [Minimum Number of Operations to Make Word K-Periodic](../Hash-Table/3137-minimum-number-of-operations-to-make-word-k-periodic/README.md) | Medium | Solved | 1 | python | 2025-08-09 |
 | 3889 | [Mirror Frequency Distance](../Hash-Table/3889-mirror-frequency-distance/README.md) | Medium | Solved | 1 | cpp | 2026-04-05 |
 | 3890 | [Integers With Multiple Sum of Two Cubes](../Hash-Table/3890-integers-with-multiple-sum-of-two-cubes/README.md) | Medium | Solved | 1 | cpp | 2026-04-05 |
@@ -61,6 +62,7 @@ Filed under their main topic, but they use this one too.
 | 3071 | [Minimum Operations to Write the Letter Y on a Grid](../Array/3071-minimum-operations-to-write-the-letter-y-on-a-grid/README.md) | Array | Medium | Solved |
 | 3289 | [The Two Sneaky Numbers of Digitville](../Array/3289-the-two-sneaky-numbers-of-digitville/README.md) | Array | Easy | Solved |
 | 3318 | [Find X-Sum of All K-Long Subarrays I](../Array/3318-find-x-sum-of-all-k-long-subarrays-i/README.md) | Array | Easy | Solved |
+| 3471 | [Find the Largest Almost Missing Integer](../Array/3471-find-the-largest-almost-missing-integer/README.md) | Array | Easy | Solved |
 | 3487 | [Maximum Unique Subarray Sum After Deletion](../Array/3487-maximum-unique-subarray-sum-after-deletion/README.md) | Array | Easy | Solved |
 | 3488 | [Closest Equal Element Queries](../Array/3488-closest-equal-element-queries/README.md) | Array | Medium | Solved |
 | 3507 | [Minimum Pair Removal to Sort Array I](../Array/3507-minimum-pair-removal-to-sort-array-i/README.md) | Array | Easy | Solved |

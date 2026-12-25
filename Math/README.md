@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 24 | 24 | 0 | 15 | 8 | 1 |
+| 27 | 27 | 0 | 16 | 10 | 1 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -15,6 +15,7 @@
 | 231 | [Power of Two](../Math/0231-power-of-two/README.md) | Easy | Solved | 1 | cpp | 2026-08-10 |
 | 282 | [Expression Add Operators](../Math/0282-expression-add-operators/README.md) | Hard | Solved | 1 | cpp | 2026-08-05 |
 | 326 | [Power of Three](../Math/0326-power-of-three/README.md) | Easy | Solved | 1 | c | 2025-08-13 |
+| 405 | [Convert a Number to Hexadecimal](../Math/0405-convert-a-number-to-hexadecimal/README.md) | Easy | Solved | 1 | cpp | 2026-08-14 |
 | 837 | [New 21 Game](../Math/0837-new-21-game/README.md) | Medium | Solved | 1 | c | 2025-08-17 |
 | 1071 | [Greatest Common Divisor of Strings](../Math/1071-greatest-common-divisor-of-strings/README.md) | Easy | Solved | 1 | c | 2025-08-21 |
 | 1342 | [Number of Steps to Reduce a Number to Zero](../Math/1342-number-of-steps-to-reduce-a-number-to-zero/README.md) | Easy | Solved | 1 | cpp | 2026-08-13 |
@@ -32,6 +33,8 @@
 | 3783 | [Mirror Distance of an Integer](../Math/3783-mirror-distance-of-an-integer/README.md) | Easy | Solved | 1 | cpp | 2026-04-19 |
 | 3881 | [Direction Assignments with Exactly K Visible People](../Math/3881-direction-assignments-with-exactly-k-visible-people/README.md) | Medium | Solved | 1 | cpp | 2026-03-28 |
 | 3894 | [Traffic Signal Color](../Math/3894-traffic-signal-color/README.md) | Easy | Solved | 1 | cpp | 2026-04-11 |
+| 4021 | [Minimum Operations to Make a Rotated Palindrome I](../Math/4021-minimum-operations-to-make-a-rotated-palindrome-i/README.md) | Medium | Solved | 1 | cpp | 2026-08-15 |
+| 4022 | [K-th Digit in Infinite String](../Math/4022-k-th-digit-in-infinite-string/README.md) | Medium | Solved | 1 | cpp | 2026-08-15 |
 
 ## Also tagged Math
 

@@ -4,11 +4,12 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 24 | 24 | 0 | 10 | 13 | 1 |
+| 25 | 25 | 0 | 11 | 13 | 1 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
 | 8 | [String to Integer (atoi)](../String/0008-string-to-integer-atoi/README.md) | Medium | Solved | 2 | cpp | 2026-07-05 |
+| 20 | [Valid Parentheses](../String/0020-valid-parentheses/README.md) | Easy | Solved | 1 | cpp | 2026-08-17 |
 | 22 | [Generate Parentheses](../String/0022-generate-parentheses/README.md) | Medium | Solved | 1 | cpp | 2026-07-15 |
 | 97 | [Interleaving String](../String/0097-interleaving-string/README.md) | Medium | Solved | 2 | cpp | 2026-01-26 |
 | 316 | [Remove Duplicate Letters](../String/0316-remove-duplicate-letters/README.md) | Medium | Solved | 2 | cpp | 2026-07-19 |
@@ -52,10 +53,12 @@ Filed under their main topic, but they use this one too.
 | 282 | [Expression Add Operators](../Math/0282-expression-add-operators/README.md) | Math | Hard | Solved |
 | 345 | [Reverse Vowels of a String](../Two-Pointers/0345-reverse-vowels-of-a-string/README.md) | Two Pointers | Easy | Solved |
 | 392 | [Is Subsequence](../Two-Pointers/0392-is-subsequence/README.md) | Two Pointers | Easy | Solved |
+| 405 | [Convert a Number to Hexadecimal](../Math/0405-convert-a-number-to-hexadecimal/README.md) | Math | Easy | Solved |
 | 443 | [String Compression](../Two-Pointers/0443-string-compression/README.md) | Two Pointers | Medium | Solved |
 | 451 | [Sort Characters By Frequency](../Hash-Table/0451-sort-characters-by-frequency/README.md) | Hash Table | Medium | Solved |
 | 474 | [Ones and Zeroes](../Array/0474-ones-and-zeroes/README.md) | Array | Medium | Solved |
 | 806 | [Number of Lines To Write String](../Array/0806-number-of-lines-to-write-string/README.md) | Array | Easy | Solved |
+| 844 | [Backspace String Compare](../Two-Pointers/0844-backspace-string-compare/README.md) | Two Pointers | Easy | Solved |
 | 929 | [Unique Email Addresses](../Array/0929-unique-email-addresses/README.md) | Array | Easy | Solved |
 | 1071 | [Greatest Common Divisor of Strings](../Math/1071-greatest-common-divisor-of-strings/README.md) | Math | Easy | Solved |
 | 1189 | [Maximum Number of Balloons](../Hash-Table/1189-maximum-number-of-balloons/README.md) | Hash Table | Easy | Solved |
@@ -72,9 +75,11 @@ Filed under their main topic, but they use this one too.
 | 3014 | [Minimum Number of Pushes to Type Word I](../Math/3014-minimum-number-of-pushes-to-type-word-i/README.md) | Math | Easy | Solved |
 | 3016 | [Minimum Number of Pushes to Type Word II](../Hash-Table/3016-minimum-number-of-pushes-to-type-word-ii/README.md) | Hash Table | Medium | Solved |
 | 3043 | [Find the Length of the Longest Common Prefix](../Array/3043-find-the-length-of-the-longest-common-prefix/README.md) | Array | Medium | Solved |
+| 3090 | [Maximum Length Substring With Two Occurrences](../Hash-Table/3090-maximum-length-substring-with-two-occurrences/README.md) | Hash Table | Easy | Solved |
 | 3137 | [Minimum Number of Operations to Make Word K-Periodic](../Hash-Table/3137-minimum-number-of-operations-to-make-word-k-periodic/README.md) | Hash Table | Medium | Solved |
 | 3302 | [Find the Lexicographically Smallest Valid Sequence](../Two-Pointers/3302-find-the-lexicographically-smallest-valid-sequence/README.md) | Two Pointers | Medium | Solved |
 | 3756 | [Concatenate Non-Zero Digits and Multiply by Sum II](../Math/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii/README.md) | Math | Medium | Solved |
 | 3838 | [Weighted Word Mapping](../Array/3838-weighted-word-mapping/README.md) | Array | Easy | Solved |
 | 3889 | [Mirror Frequency Distance](../Hash-Table/3889-mirror-frequency-distance/README.md) | Hash Table | Medium | Solved |
 | 3894 | [Traffic Signal Color](../Math/3894-traffic-signal-color/README.md) | Math | Easy | Solved |
+| 4021 | [Minimum Operations to Make a Rotated Palindrome I](../Math/4021-minimum-operations-to-make-a-rotated-palindrome-i/README.md) | Math | Medium | Solved |

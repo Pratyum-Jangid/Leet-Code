@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 166 | 166 | 0 | 59 | 97 | 10 |
+| 170 | 170 | 0 | 62 | 98 | 10 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -64,6 +64,7 @@
 | 605 | [Can Place Flowers](../Array/0605-can-place-flowers/README.md) | Easy | Solved | 1 | c | 2025-08-26 |
 | 628 | [Maximum Product of Three Numbers](../Array/0628-maximum-product-of-three-numbers/README.md) | Easy | Solved | 1 | cpp | 2026-07-27 |
 | 643 | [Maximum Average Subarray I](../Array/0643-maximum-average-subarray-i/README.md) | Easy | Solved | 1 | cpp | 2026-03-12 |
+| 682 | [Baseball Game](../Array/0682-baseball-game/README.md) | Easy | Solved | 1 | cpp | 2026-08-17 |
 | 704 | [Binary Search](../Array/0704-binary-search/README.md) | Easy | Solved | 1 | cpp | 2026-06-09 |
 | 713 | [Subarray Product Less Than K](../Array/0713-subarray-product-less-than-k/README.md) | Medium | Solved | 1 | cpp | 2026-08-05 |
 | 724 | [Find Pivot Index](../Array/0724-find-pivot-index/README.md) | Easy | Solved | 1 | cpp | 2026-03-17 |
@@ -143,6 +144,7 @@
 | 3289 | [The Two Sneaky Numbers of Digitville](../Array/3289-the-two-sneaky-numbers-of-digitville/README.md) | Easy | Solved | 2 | cpp | 2025-10-31 |
 | 3318 | [Find X-Sum of All K-Long Subarrays I](../Array/3318-find-x-sum-of-all-k-long-subarrays-i/README.md) | Easy | Solved | 1 | cpp | 2025-11-05 |
 | 3379 | [Transformed Array](../Array/3379-transformed-array/README.md) | Easy | Solved | 3 | cpp | 2026-02-06 |
+| 3471 | [Find the Largest Almost Missing Integer](../Array/3471-find-the-largest-almost-missing-integer/README.md) | Easy | Solved | 1 | cpp | 2026-08-18 |
 | 3487 | [Maximum Unique Subarray Sum After Deletion](../Array/3487-maximum-unique-subarray-sum-after-deletion/README.md) | Easy | Solved | 1 | c | 2025-07-26 |
 | 3488 | [Closest Equal Element Queries](../Array/3488-closest-equal-element-queries/README.md) | Medium | Solved | 1 | cpp | 2026-04-16 |
 | 3507 | [Minimum Pair Removal to Sort Array I](../Array/3507-minimum-pair-removal-to-sort-array-i/README.md) | Easy | Solved | 1 | cpp | 2026-01-22 |
@@ -154,6 +156,7 @@
 | 3634 | [Minimum Removals to Balance Array](../Array/3634-minimum-removals-to-balance-array/README.md) | Medium | Solved | 1 | cpp | 2026-02-06 |
 | 3637 | [Trionic Array I](../Array/3637-trionic-array-i/README.md) | Easy | Solved | 1 | cpp | 2026-02-03 |
 | 3653 | [XOR After Range Multiplication Queries I](../Array/3653-xor-after-range-multiplication-queries-i/README.md) | Medium | Solved | 1 | cpp | 2026-04-08 |
+| 3702 | [Longest Subsequence With Non-Zero Bitwise XOR](../Array/3702-longest-subsequence-with-non-zero-bitwise-xor/README.md) | Medium | Solved | 1 | cpp | 2026-08-15 |
 | 3708 | [Longest Fibonacci Subarray](../Array/3708-longest-fibonacci-subarray/README.md) | Medium | Solved | 1 | c | 2025-10-11 |
 | 3709 | [Design Exam Scores Tracker](../Array/3709-design-exam-scores-tracker/README.md) | Medium | Solved | 1 | cpp | 2025-10-11 |
 | 3731 | [Find Missing Elements](../Array/3731-find-missing-elements/README.md) | Easy | Solved | 2 | cpp | 2025-11-02 |
@@ -174,3 +177,4 @@
 | 3897 | [Maximum Value of Concatenated Binary Segments](../Array/3897-maximum-value-of-concatenated-binary-segments/README.md) | Hard | Solved | 1 | cpp | 2026-04-12 |
 | 3898 | [Find the Degree of Each Vertex](../Array/3898-find-the-degree-of-each-vertex/README.md) | Easy | Solved | 1 | cpp | 2026-04-12 |
 | 3899 | [Angles of a Triangle](../Array/3899-angles-of-a-triangle/README.md) | Medium | Solved | 1 | cpp | 2026-04-12 |
+| 4020 | [Elevator Requests I](../Array/4020-elevator-requests-i/README.md) | Easy | Solved | 1 | cpp | 2026-08-15 |

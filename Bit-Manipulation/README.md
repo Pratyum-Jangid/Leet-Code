@@ -4,13 +4,14 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 4 | 4 | 0 | 4 | 0 | 0 |
+| 5 | 5 | 0 | 5 | 0 | 0 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
 | 190 | [Reverse Bits](../Bit-Manipulation/0190-reverse-bits/README.md) | Easy | Solved | 3 | python, python3 | 2025-08-03 |
 | 693 | [Binary Number with Alternating Bits](../Bit-Manipulation/0693-binary-number-with-alternating-bits/README.md) | Easy | Solved | 1 | cpp | 2026-08-12 |
 | 2220 | [Minimum Bit Flips to Convert Number](../Bit-Manipulation/2220-minimum-bit-flips-to-convert-number/README.md) | Easy | Solved | 1 | cpp | 2026-08-13 |
+| 2595 | [Number of Even and Odd Bits](../Bit-Manipulation/2595-number-of-even-and-odd-bits/README.md) | Easy | Solved | 1 | cpp | 2026-08-14 |
 | 3827 | [Count Monobit Integers](../Bit-Manipulation/3827-count-monobit-integers/README.md) | Easy | Solved | 1 | cpp | 2026-08-12 |
 
 ## Also tagged Bit Manipulation
@@ -24,6 +25,7 @@ Filed under their main topic, but they use this one too.
 | 90 | [Subsets II](../Array/0090-subsets-ii/README.md) | Array | Medium | Solved |
 | 136 | [Single Number](../Array/0136-single-number/README.md) | Array | Easy | Solved |
 | 231 | [Power of Two](../Math/0231-power-of-two/README.md) | Math | Easy | Solved |
+| 405 | [Convert a Number to Hexadecimal](../Math/0405-convert-a-number-to-hexadecimal/README.md) | Math | Easy | Solved |
 | 832 | [Flipping an Image](../Array/0832-flipping-an-image/README.md) | Array | Easy | Solved |
 | 1018 | [Binary Prefix Divisible By 5](../Array/1018-binary-prefix-divisible-by-5/README.md) | Array | Easy | Solved |
 | 1342 | [Number of Steps to Reduce a Number to Zero](../Math/1342-number-of-steps-to-reduce-a-number-to-zero/README.md) | Math | Easy | Solved |
@@ -34,5 +36,6 @@ Filed under their main topic, but they use this one too.
 | 3370 | [Smallest Number With All Set Bits](../Math/3370-smallest-number-with-all-set-bits/README.md) | Math | Easy | Solved |
 | 3513 | [Number of Unique XOR Triplets I](../Array/3513-number-of-unique-xor-triplets-i/README.md) | Array | Medium | Solved |
 | 3514 | [Number of Unique XOR Triplets II](../Array/3514-number-of-unique-xor-triplets-ii/README.md) | Array | Medium | Solved |
+| 3702 | [Longest Subsequence With Non-Zero Bitwise XOR](../Array/3702-longest-subsequence-with-non-zero-bitwise-xor/README.md) | Array | Medium | Solved |
 | 3882 | [Minimum XOR Path in a Grid](../Array/3882-minimum-xor-path-in-a-grid/README.md) | Array | Medium | Solved |
 | 3954 | [Sum of Compatible Numbers in Range I](../Dynamic-Programming/3954-sum-of-compatible-numbers-in-range-i/README.md) | Dynamic Programming | Easy | Solved |

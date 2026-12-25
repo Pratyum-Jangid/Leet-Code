@@ -18,5 +18,6 @@ Filed under their main topic, but they use this one too.
 
 | # | Problem | Filed under | Difficulty | Status |
 | --- | --- | --- | --- | --- |
+| 897 | [Increasing Order Search Tree](../Stack/0897-increasing-order-search-tree/README.md) | Stack | Easy | Solved |
 | 1110 | [Delete Nodes And Return Forest](../Array/1110-delete-nodes-and-return-forest/README.md) | Array | Medium | Solved |
 | 1372 | [Longest ZigZag Path in a Binary Tree](../Dynamic-Programming/1372-longest-zigzag-path-in-a-binary-tree/README.md) | Dynamic Programming | Medium | Solved |

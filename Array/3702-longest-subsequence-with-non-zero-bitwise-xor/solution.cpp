@@ -1,0 +1,21 @@
+class Solution {
+public:
+    int longestSubsequence(vector<int>& nums) {
+        int x = 0;
+        bool non0 = false;
+
+        for (int num : nums) {
+            x ^= num;
+            if (num != 0)
+                non0 = true;
+        }
+
+        if (x != 0)
+            return nums.size();
+
+        if (non0)
+            return nums.size() - 1;
+
+        return 0;
+    }
+};
