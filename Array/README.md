@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 199 | 199 | 0 | 69 | 111 | 19 |
+| 210 | 210 | 0 | 73 | 116 | 21 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13,8 +13,10 @@
 | 11 | [Container With Most Water](../Array/0011-container-with-most-water/README.md) | Medium | Solved | 1 | cpp | 2026-03-10 |
 | 14 | [Longest Common Prefix](../Array/0014-longest-common-prefix/README.md) | Easy | Solved | 1 | cpp | 2026-07-02 |
 | 15 | [3Sum](../Array/0015-3sum/README.md) | Medium | Solved | 1 | cpp | 2026-06-03 |
+| 16 | [3Sum Closest](../Array/0016-3sum-closest/README.md) | Medium | Solved | 1 | cpp | 2026-09-07 |
 | 18 | [4Sum](../Array/0018-4sum/README.md) | Medium | Solved | 1 | cpp | 2026-06-03 |
 | 26 | [Remove Duplicates from Sorted Array](../Array/0026-remove-duplicates-from-sorted-array/README.md) | Easy | Solved | 2 | cpp | 2026-05-23 |
+| 27 | [Remove Element](../Array/0027-remove-element/README.md) | Easy | Solved | 1 | cpp | 2026-09-06 |
 | 31 | [Next Permutation](../Array/0031-next-permutation/README.md) | Medium | Solved | 1 | cpp | 2026-05-31 |
 | 33 | [Search in Rotated Sorted Array](../Array/0033-search-in-rotated-sorted-array/README.md) | Medium | Solved | 2 | cpp | 2026-06-09 |
 | 34 | [Find First and Last Position of Element in Sorted Array](../Array/0034-find-first-and-last-position-of-element-in-sorted-array/README.md) | Medium | Solved | 1 | cpp | 2026-06-09 |
@@ -49,11 +51,15 @@
 | 153 | [Find Minimum in Rotated Sorted Array](../Array/0153-find-minimum-in-rotated-sorted-array/README.md) | Medium | Solved | 1 | cpp | 2026-06-15 |
 | 162 | [Find Peak Element](../Array/0162-find-peak-element/README.md) | Medium | Solved | 1 | cpp | 2026-06-18 |
 | 164 | [Maximum Gap](../Array/0164-maximum-gap/README.md) | Medium | Solved | 1 | cpp | 2025-11-11 |
+| 167 | [Two Sum II - Input Array Is Sorted](../Array/0167-two-sum-ii-input-array-is-sorted/README.md) | Medium | Solved | 1 | cpp | 2026-09-06 |
 | 169 | [Majority Element](../Array/0169-majority-element/README.md) | Easy | Solved | 2 | cpp | 2026-03-31 |
 | 174 | [Dungeon Game](../Array/0174-dungeon-game/README.md) | Hard | Solved | 1 | cpp | 2026-02-03 |
 | 189 | [Rotate Array](../Array/0189-rotate-array/README.md) | Medium | Solved | 1 | cpp | 2026-05-23 |
 | 204 | [Count Primes](../Array/0204-count-primes/README.md) | Medium | Solved | 1 | cpp | 2026-08-14 |
 | 216 | [Combination Sum III](../Array/0216-combination-sum-iii/README.md) | Medium | Solved | 1 | cpp | 2026-07-16 |
+| 217 | [Contains Duplicate](../Array/0217-contains-duplicate/README.md) | Easy | Solved | 1 | cpp | 2026-09-08 |
+| 219 | [Contains Duplicate II](../Array/0219-contains-duplicate-ii/README.md) | Easy | Solved | 1 | cpp | 2026-09-08 |
+| 220 | [Contains Duplicate III](../Array/0220-contains-duplicate-iii/README.md) | Hard | Solved | 1 | cpp | 2026-09-08 |
 | 229 | [Majority Element II](../Array/0229-majority-element-ii/README.md) | Medium | Solved | 2 | cpp | 2026-03-31 |
 | 238 | [Product of Array Except Self](../Array/0238-product-of-array-except-self/README.md) | Medium | Solved | 1 | c | 2025-10-11 |
 | 239 | [Sliding Window Maximum](../Array/0239-sliding-window-maximum/README.md) | Hard | Solved | 1 | cpp | 2026-09-01 |
@@ -70,6 +76,7 @@
 | 540 | [Single Element in a Sorted Array](../Array/0540-single-element-in-a-sorted-array/README.md) | Medium | Solved | 1 | cpp | 2026-06-18 |
 | 560 | [Subarray Sum Equals K](../Array/0560-subarray-sum-equals-k/README.md) | Medium | Solved | 1 | cpp | 2026-06-03 |
 | 605 | [Can Place Flowers](../Array/0605-can-place-flowers/README.md) | Easy | Solved | 1 | c | 2025-08-26 |
+| 611 | [Valid Triangle Number](../Array/0611-valid-triangle-number/README.md) | Medium | Solved | 1 | cpp | 2026-09-07 |
 | 622 | [Design Circular Queue](../Array/0622-design-circular-queue/README.md) | Medium | Solved | 1 | cpp | 2026-08-25 |
 | 628 | [Maximum Product of Three Numbers](../Array/0628-maximum-product-of-three-numbers/README.md) | Easy | Solved | 1 | cpp | 2026-07-27 |
 | 643 | [Maximum Average Subarray I](../Array/0643-maximum-average-subarray-i/README.md) | Easy | Solved | 1 | cpp | 2026-03-12 |
@@ -81,6 +88,7 @@
 | 739 | [Daily Temperatures](../Array/0739-daily-temperatures/README.md) | Medium | Solved | 1 | cpp | 2026-08-26 |
 | 806 | [Number of Lines To Write String](../Array/0806-number-of-lines-to-write-string/README.md) | Easy | Solved | 1 | cpp | 2026-01-24 |
 | 832 | [Flipping an Image](../Array/0832-flipping-an-image/README.md) | Easy | Solved | 1 | cpp | 2026-08-12 |
+| 845 | [Longest Mountain in Array](../Array/0845-longest-mountain-in-array/README.md) | Medium | Solved | 1 | cpp | 2026-09-07 |
 | 862 | [Shortest Subarray with Sum at Least K](../Array/0862-shortest-subarray-with-sum-at-least-k/README.md) | Hard | Solved | 1 | cpp | 2026-09-01 |
 | 875 | [Koko Eating Bananas](../Array/0875-koko-eating-bananas/README.md) | Medium | Solved | 1 | cpp | 2026-06-21 |
 | 877 | [Stone Game](../Array/0877-stone-game/README.md) | Medium | Solved | 2 | cpp | 2026-08-10 |
@@ -107,6 +115,7 @@
 | 1288 | [Remove Covered Intervals](../Array/1288-remove-covered-intervals/README.md) | Medium | Solved | 1 | cpp | 2026-07-07 |
 | 1331 | [Rank Transform of an Array](../Array/1331-rank-transform-of-an-array/README.md) | Easy | Solved | 1 | cpp | 2026-07-12 |
 | 1386 | [Cinema Seat Allocation](../Array/1386-cinema-seat-allocation/README.md) | Medium | Solved | 1 | cpp | 2026-08-19 |
+| 1425 | [Constrained Subsequence Sum](../Array/1425-constrained-subsequence-sum/README.md) | Hard | Solved | 1 | cpp | 2026-09-02 |
 | 1431 | [Kids With the Greatest Number of Candies](../Array/1431-kids-with-the-greatest-number-of-candies/README.md) | Easy | Solved | 1 | c | 2025-08-26 |
 | 1438 | [Longest Continuous Subarray With Absolute Diff Less Than or Equal to Limit](../Array/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit/README.md) | Medium | Solved | 1 | cpp | 2026-09-01 |
 | 1464 | [Maximum Product of Two Elements in an Array](../Array/1464-maximum-product-of-two-elements-in-an-array/README.md) | Easy | Solved | 1 | cpp | 2026-07-27 |
@@ -206,4 +215,6 @@
 | 3897 | [Maximum Value of Concatenated Binary Segments](../Array/3897-maximum-value-of-concatenated-binary-segments/README.md) | Hard | Solved | 1 | cpp | 2026-04-12 |
 | 3898 | [Find the Degree of Each Vertex](../Array/3898-find-the-degree-of-each-vertex/README.md) | Easy | Solved | 1 | cpp | 2026-04-12 |
 | 3899 | [Angles of a Triangle](../Array/3899-angles-of-a-triangle/README.md) | Medium | Solved | 1 | cpp | 2026-04-12 |
+| 3903 | [Smallest Stable Index I](../Array/3903-smallest-stable-index-i/README.md) | Easy | Solved | 1 | cpp | 2026-09-04 |
+| 3904 | [Smallest Stable Index II](../Array/3904-smallest-stable-index-ii/README.md) | Medium | Solved | 1 | cpp | 2026-09-05 |
 | 4020 | [Elevator Requests I](../Array/4020-elevator-requests-i/README.md) | Easy | Solved | 1 | cpp | 2026-08-15 |

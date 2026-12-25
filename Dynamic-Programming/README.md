@@ -33,8 +33,10 @@ Filed under their main topic, but they use this one too.
 | 474 | [Ones and Zeroes](../Array/0474-ones-and-zeroes/README.md) | Array | Medium | Solved |
 | 509 | [Fibonacci Number](../Math/0509-fibonacci-number/README.md) | Math | Easy | Solved |
 | 837 | [New 21 Game](../Math/0837-new-21-game/README.md) | Math | Medium | Solved |
+| 845 | [Longest Mountain in Array](../Array/0845-longest-mountain-in-array/README.md) | Array | Medium | Solved |
 | 877 | [Stone Game](../Array/0877-stone-game/README.md) | Array | Medium | Solved |
 | 907 | [Sum of Subarray Minimums](../Array/0907-sum-of-subarray-minimums/README.md) | Array | Medium | Solved |
+| 1425 | [Constrained Subsequence Sum](../Array/1425-constrained-subsequence-sum/README.md) | Array | Hard | Solved |
 | 1493 | [Longest Subarray of 1's After Deleting One Element](../Array/1493-longest-subarray-of-1s-after-deleting-one-element/README.md) | Array | Medium | Solved |
 | 1526 | [Minimum Number of Increments on Subarrays to Form a Target Array](../Array/1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array/README.md) | Array | Hard | Solved |
 | 1696 | [Jump Game VI](../Array/1696-jump-game-vi/README.md) | Array | Medium | Solved |

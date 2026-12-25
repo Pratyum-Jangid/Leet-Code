@@ -24,6 +24,7 @@ Filed under their main topic, but they use this one too.
 | 78 | [Subsets](../Array/0078-subsets/README.md) | Array | Medium | Solved |
 | 90 | [Subsets II](../Array/0090-subsets-ii/README.md) | Array | Medium | Solved |
 | 136 | [Single Number](../Array/0136-single-number/README.md) | Array | Easy | Solved |
+| 187 | [Repeated DNA Sequences](../Hash-Table/0187-repeated-dna-sequences/README.md) | Hash Table | Medium | Solved |
 | 231 | [Power of Two](../Math/0231-power-of-two/README.md) | Math | Easy | Solved |
 | 405 | [Convert a Number to Hexadecimal](../Math/0405-convert-a-number-to-hexadecimal/README.md) | Math | Easy | Solved |
 | 832 | [Flipping an Image](../Array/0832-flipping-an-image/README.md) | Array | Easy | Solved |

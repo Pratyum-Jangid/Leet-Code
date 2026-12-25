@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 31 | 31 | 0 | 17 | 12 | 2 |
+| 33 | 33 | 0 | 18 | 13 | 2 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -35,6 +35,8 @@
 | 3754 | [Concatenate Non-Zero Digits and Multiply by Sum I](../Math/3754-concatenate-non-zero-digits-and-multiply-by-sum-i/README.md) | Easy | Solved | 1 | cpp | 2026-07-07 |
 | 3756 | [Concatenate Non-Zero Digits and Multiply by Sum II](../Math/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii/README.md) | Medium | Solved | 1 | cpp | 2026-07-08 |
 | 3783 | [Mirror Distance of an Integer](../Math/3783-mirror-distance-of-an-integer/README.md) | Easy | Solved | 1 | cpp | 2026-04-19 |
+| 3870 | [Count Commas in Range](../Math/3870-count-commas-in-range/README.md) | Easy | Solved | 1 | cpp | 2026-09-08 |
+| 3871 | [Count Commas in Range II](../Math/3871-count-commas-in-range-ii/README.md) | Medium | Solved | 1 | cpp | 2026-09-09 |
 | 3881 | [Direction Assignments with Exactly K Visible People](../Math/3881-direction-assignments-with-exactly-k-visible-people/README.md) | Medium | Solved | 1 | cpp | 2026-03-28 |
 | 3894 | [Traffic Signal Color](../Math/3894-traffic-signal-color/README.md) | Easy | Solved | 1 | cpp | 2026-04-11 |
 | 4021 | [Minimum Operations to Make a Rotated Palindrome I](../Math/4021-minimum-operations-to-make-a-rotated-palindrome-i/README.md) | Medium | Solved | 1 | cpp | 2026-08-15 |

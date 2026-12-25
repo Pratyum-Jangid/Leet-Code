@@ -54,6 +54,7 @@ Filed under their main topic, but they use this one too.
 | 79 | [Word Search](../Array/0079-word-search/README.md) | Array | Medium | Solved |
 | 125 | [Valid Palindrome](../Two-Pointers/0125-valid-palindrome/README.md) | Two Pointers | Easy | Solved |
 | 151 | [Reverse Words in a String](../Two-Pointers/0151-reverse-words-in-a-string/README.md) | Two Pointers | Medium | Solved |
+| 187 | [Repeated DNA Sequences](../Hash-Table/0187-repeated-dna-sequences/README.md) | Hash Table | Medium | Solved |
 | 205 | [Isomorphic Strings](../Hash-Table/0205-isomorphic-strings/README.md) | Hash Table | Easy | Solved |
 | 224 | [Basic Calculator](../Math/0224-basic-calculator/README.md) | Math | Hard | Solved |
 | 227 | [Basic Calculator II](../Math/0227-basic-calculator-ii/README.md) | Math | Medium | Solved |

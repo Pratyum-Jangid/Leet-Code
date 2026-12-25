@@ -17,6 +17,7 @@ Filed under their main topic, but they use this one too.
 | # | Problem | Filed under | Difficulty | Status |
 | --- | --- | --- | --- | --- |
 | 204 | [Count Primes](../Array/0204-count-primes/README.md) | Array | Medium | Solved |
+| 845 | [Longest Mountain in Array](../Array/0845-longest-mountain-in-array/README.md) | Array | Medium | Solved |
 | 3010 | [Divide an Array Into Subarrays With Minimum Cost I](../Array/3010-divide-an-array-into-subarrays-with-minimum-cost-i/README.md) | Array | Easy | Solved |
 | 3345 | [Smallest Divisible Digit Product I](../Math/3345-smallest-divisible-digit-product-i/README.md) | Math | Easy | Solved |
 | 3499 | [Maximize Active Section with Trade I](../String/3499-maximize-active-section-with-trade-i/README.md) | String | Medium | Solved |

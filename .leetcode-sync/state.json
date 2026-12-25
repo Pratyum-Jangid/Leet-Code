@@ -6049,6 +6049,278 @@
       "submissions": [
         {"id":2128512754,"status":"Accepted","lang":"cpp","timestamp":1788357918,"runtime":"23 ms","memory":"81.7 MB"}
       ]
+    },
+    "constrained-subsequence-sum": {
+      "id": "1425",
+      "title": "Constrained Subsequence Sum",
+      "slug": "constrained-subsequence-sum",
+      "difficulty": "Hard",
+      "tags": ["Array","Dynamic Programming","Queue","Sliding Window","Heap (Priority Queue)","Monotonic Queue"],
+      "topic": "Array",
+      "dir": "Array/1425-constrained-subsequence-sum",
+      "first_attempt_at": 1788360161,
+      "last_attempt_at": 1788360161,
+      "solved_at": 1788360161,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2128555607,"status":"Accepted","lang":"cpp","timestamp":1788360161,"runtime":"23 ms","memory":"118.7 MB"}
+      },
+      "submissions": [
+        {"id":2128555607,"status":"Accepted","lang":"cpp","timestamp":1788360161,"runtime":"23 ms","memory":"118.7 MB"}
+      ]
+    },
+    "smallest-stable-index-i": {
+      "id": "3903",
+      "title": "Smallest Stable Index I",
+      "slug": "smallest-stable-index-i",
+      "difficulty": "Easy",
+      "tags": ["Array","Prefix Sum"],
+      "topic": "Array",
+      "dir": "Array/3903-smallest-stable-index-i",
+      "first_attempt_at": 1788530769,
+      "last_attempt_at": 1788530769,
+      "solved_at": 1788530769,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2130770753,"status":"Accepted","lang":"cpp","timestamp":1788530769,"runtime":"1 ms","memory":"31.6 MB"}
+      },
+      "submissions": [
+        {"id":2130770753,"status":"Accepted","lang":"cpp","timestamp":1788530769,"runtime":"1 ms","memory":"31.6 MB"}
+      ]
+    },
+    "smallest-stable-index-ii": {
+      "id": "3904",
+      "title": "Smallest Stable Index II",
+      "slug": "smallest-stable-index-ii",
+      "difficulty": "Medium",
+      "tags": ["Array","Prefix Sum"],
+      "topic": "Array",
+      "dir": "Array/3904-smallest-stable-index-ii",
+      "first_attempt_at": 1788614303,
+      "last_attempt_at": 1788614303,
+      "solved_at": 1788614303,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2131740594,"status":"Accepted","lang":"cpp","timestamp":1788614303,"runtime":"7 ms","memory":"210.7 MB"}
+      },
+      "submissions": [
+        {"id":2131740594,"status":"Accepted","lang":"cpp","timestamp":1788614303,"runtime":"7 ms","memory":"210.7 MB"}
+      ]
+    },
+    "two-sum-ii-input-array-is-sorted": {
+      "id": "167",
+      "title": "Two Sum II - Input Array Is Sorted",
+      "slug": "two-sum-ii-input-array-is-sorted",
+      "difficulty": "Medium",
+      "tags": ["Array","Two Pointers","Binary Search"],
+      "topic": "Array",
+      "dir": "Array/0167-two-sum-ii-input-array-is-sorted",
+      "first_attempt_at": 1788675363,
+      "last_attempt_at": 1788675363,
+      "solved_at": 1788675363,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2132518475,"status":"Accepted","lang":"cpp","timestamp":1788675363,"runtime":"0 ms","memory":"19.4 MB"}
+      },
+      "submissions": [
+        {"id":2132518475,"status":"Accepted","lang":"cpp","timestamp":1788675363,"runtime":"0 ms","memory":"19.4 MB"}
+      ]
+    },
+    "remove-element": {
+      "id": "27",
+      "title": "Remove Element",
+      "slug": "remove-element",
+      "difficulty": "Easy",
+      "tags": ["Array","Two Pointers"],
+      "topic": "Array",
+      "dir": "Array/0027-remove-element",
+      "first_attempt_at": 1788677158,
+      "last_attempt_at": 1788677158,
+      "solved_at": 1788677158,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2132547785,"status":"Accepted","lang":"cpp","timestamp":1788677158,"runtime":"0 ms","memory":"11.6 MB"}
+      },
+      "submissions": [
+        {"id":2132547785,"status":"Accepted","lang":"cpp","timestamp":1788677158,"runtime":"0 ms","memory":"11.6 MB"}
+      ]
+    },
+    "3sum-closest": {
+      "id": "16",
+      "title": "3Sum Closest",
+      "slug": "3sum-closest",
+      "difficulty": "Medium",
+      "tags": ["Array","Two Pointers","Sorting"],
+      "topic": "Array",
+      "dir": "Array/0016-3sum-closest",
+      "first_attempt_at": 1788771942,
+      "last_attempt_at": 1788771942,
+      "solved_at": 1788771942,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2133698533,"status":"Accepted","lang":"cpp","timestamp":1788771942,"runtime":"18 ms","memory":"13.9 MB"}
+      },
+      "submissions": [
+        {"id":2133698533,"status":"Accepted","lang":"cpp","timestamp":1788771942,"runtime":"18 ms","memory":"13.9 MB"}
+      ]
+    },
+    "valid-triangle-number": {
+      "id": "611",
+      "title": "Valid Triangle Number",
+      "slug": "valid-triangle-number",
+      "difficulty": "Medium",
+      "tags": ["Array","Two Pointers","Binary Search","Greedy","Sorting"],
+      "topic": "Array",
+      "dir": "Array/0611-valid-triangle-number",
+      "first_attempt_at": 1788786112,
+      "last_attempt_at": 1788786112,
+      "solved_at": 1788786112,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2133896850,"status":"Accepted","lang":"cpp","timestamp":1788786112,"runtime":"23 ms","memory":"16.4 MB"}
+      },
+      "submissions": [
+        {"id":2133896850,"status":"Accepted","lang":"cpp","timestamp":1788786112,"runtime":"23 ms","memory":"16.4 MB"}
+      ]
+    },
+    "longest-mountain-in-array": {
+      "id": "845",
+      "title": "Longest Mountain in Array",
+      "slug": "longest-mountain-in-array",
+      "difficulty": "Medium",
+      "tags": ["Array","Two Pointers","Dynamic Programming","Enumeration"],
+      "topic": "Array",
+      "dir": "Array/0845-longest-mountain-in-array",
+      "first_attempt_at": 1788787629,
+      "last_attempt_at": 1788787629,
+      "solved_at": 1788787629,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2133922076,"status":"Accepted","lang":"cpp","timestamp":1788787629,"runtime":"95 ms","memory":"22.4 MB"}
+      },
+      "submissions": [
+        {"id":2133922076,"status":"Accepted","lang":"cpp","timestamp":1788787629,"runtime":"95 ms","memory":"22.4 MB"}
+      ]
+    },
+    "repeated-dna-sequences": {
+      "id": "187",
+      "title": "Repeated DNA Sequences",
+      "slug": "repeated-dna-sequences",
+      "difficulty": "Medium",
+      "tags": ["Hash Table","String","Bit Manipulation","Sliding Window","Rolling Hash","Hash Function","Z Algorithm","Boyer–Moore String-Search Algorithm"],
+      "topic": "Hash Table",
+      "dir": "Hash-Table/0187-repeated-dna-sequences",
+      "first_attempt_at": 1788789233,
+      "last_attempt_at": 1788791692,
+      "solved_at": 1788789233,
+      "languages": {
+        "python3": {"file":"solution.py","id":2133950103,"status":"Accepted","lang":"python3","timestamp":1788789233,"runtime":"791 ms","memory":"33.8 MB"},
+        "cpp": {"file":"solution.cpp","id":2133996315,"status":"Accepted","lang":"cpp","timestamp":1788791692,"runtime":"820 ms","memory":"283 MB"}
+      },
+      "submissions": [
+        {"id":2133950103,"status":"Accepted","lang":"python3","timestamp":1788789233,"runtime":"791 ms","memory":"33.8 MB"},
+        {"id":2133996315,"status":"Accepted","lang":"cpp","timestamp":1788791692,"runtime":"820 ms","memory":"283 MB"}
+      ]
+    },
+    "contains-duplicate": {
+      "id": "217",
+      "title": "Contains Duplicate",
+      "slug": "contains-duplicate",
+      "difficulty": "Easy",
+      "tags": ["Array","Hash Table","Sorting"],
+      "topic": "Array",
+      "dir": "Array/0217-contains-duplicate",
+      "first_attempt_at": 1788853852,
+      "last_attempt_at": 1788853852,
+      "solved_at": 1788853852,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2134830867,"status":"Accepted","lang":"cpp","timestamp":1788853852,"runtime":"71 ms","memory":"111.4 MB"}
+      },
+      "submissions": [
+        {"id":2134830867,"status":"Accepted","lang":"cpp","timestamp":1788853852,"runtime":"71 ms","memory":"111.4 MB"}
+      ]
+    },
+    "count-commas-in-range": {
+      "id": "3870",
+      "title": "Count Commas in Range",
+      "slug": "count-commas-in-range",
+      "difficulty": "Easy",
+      "tags": ["Math"],
+      "topic": "Math",
+      "dir": "Math/3870-count-commas-in-range",
+      "first_attempt_at": 1788853952,
+      "last_attempt_at": 1788853952,
+      "solved_at": 1788853952,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2134832198,"status":"Accepted","lang":"cpp","timestamp":1788853952,"runtime":"0 ms","memory":"8.5 MB"}
+      },
+      "submissions": [
+        {"id":2134832198,"status":"Accepted","lang":"cpp","timestamp":1788853952,"runtime":"0 ms","memory":"8.5 MB"}
+      ]
+    },
+    "contains-duplicate-ii": {
+      "id": "219",
+      "title": "Contains Duplicate II",
+      "slug": "contains-duplicate-ii",
+      "difficulty": "Easy",
+      "tags": ["Array","Hash Table","Sliding Window"],
+      "topic": "Array",
+      "dir": "Array/0219-contains-duplicate-ii",
+      "first_attempt_at": 1788854947,
+      "last_attempt_at": 1788854947,
+      "solved_at": 1788854947,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2134845158,"status":"Accepted","lang":"cpp","timestamp":1788854947,"runtime":"107 ms","memory":"142.3 MB"}
+      },
+      "submissions": [
+        {"id":2134845158,"status":"Accepted","lang":"cpp","timestamp":1788854947,"runtime":"107 ms","memory":"142.3 MB"}
+      ]
+    },
+    "contains-duplicate-iii": {
+      "id": "220",
+      "title": "Contains Duplicate III",
+      "slug": "contains-duplicate-iii",
+      "difficulty": "Hard",
+      "tags": ["Array","Sliding Window","Sorting","Bucket Sort","Ordered Set"],
+      "topic": "Array",
+      "dir": "Array/0220-contains-duplicate-iii",
+      "first_attempt_at": 1788874908,
+      "last_attempt_at": 1788874908,
+      "solved_at": 1788874908,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2135158442,"status":"Accepted","lang":"cpp","timestamp":1788874908,"runtime":"171 ms","memory":"157 MB"}
+      },
+      "submissions": [
+        {"id":2135158442,"status":"Accepted","lang":"cpp","timestamp":1788874908,"runtime":"171 ms","memory":"157 MB"}
+      ]
+    },
+    "count-commas-in-range-ii": {
+      "id": "3871",
+      "title": "Count Commas in Range II",
+      "slug": "count-commas-in-range-ii",
+      "difficulty": "Medium",
+      "tags": ["Math"],
+      "topic": "Math",
+      "dir": "Math/3871-count-commas-in-range-ii",
+      "first_attempt_at": 1788977618,
+      "last_attempt_at": 1788977618,
+      "solved_at": 1788977618,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2136721985,"status":"Accepted","lang":"cpp","timestamp":1788977618,"runtime":"0 ms","memory":"9.1 MB"}
+      },
+      "submissions": [
+        {"id":2136721985,"status":"Accepted","lang":"cpp","timestamp":1788977618,"runtime":"0 ms","memory":"9.1 MB"}
+      ]
+    },
+    "count-nodes-equal-to-average-of-subtree": {
+      "id": "2265",
+      "title": "Count Nodes Equal to Average of Subtree",
+      "slug": "count-nodes-equal-to-average-of-subtree",
+      "difficulty": "Medium",
+      "tags": ["Tree","Depth-First Search","Binary Tree"],
+      "topic": "Tree",
+      "dir": "Tree/2265-count-nodes-equal-to-average-of-subtree",
+      "first_attempt_at": 1789048629,
+      "last_attempt_at": 1789048629,
+      "solved_at": 1789048629,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2137548422,"status":"Accepted","lang":"cpp","timestamp":1789048629,"runtime":"5 ms","memory":"15.8 MB"}
+      },
+      "submissions": [
+        {"id":2137548422,"status":"Accepted","lang":"cpp","timestamp":1789048629,"runtime":"5 ms","memory":"15.8 MB"}
+      ]
     }
   }
 }
