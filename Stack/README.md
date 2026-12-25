@@ -35,10 +35,12 @@ Filed under their main topic, but they use this one too.
 | 456 | [132 Pattern](../Array/0456-132-pattern/README.md) | Array | Medium | Solved |
 | 496 | [Next Greater Element I](../Array/0496-next-greater-element-i/README.md) | Array | Easy | Solved |
 | 503 | [Next Greater Element II](../Array/0503-next-greater-element-ii/README.md) | Array | Medium | Solved |
+| 678 | [Valid Parenthesis String](../String/0678-valid-parenthesis-string/README.md) | String | Medium | Solved |
 | 682 | [Baseball Game](../Array/0682-baseball-game/README.md) | Array | Easy | Solved |
 | 735 | [Asteroid Collision](../Array/0735-asteroid-collision/README.md) | Array | Medium | Solved |
 | 739 | [Daily Temperatures](../Array/0739-daily-temperatures/README.md) | Array | Medium | Solved |
 | 844 | [Backspace String Compare](../Two-Pointers/0844-backspace-string-compare/README.md) | Two Pointers | Easy | Solved |
+| 856 | [Score of Parentheses](../String/0856-score-of-parentheses/README.md) | String | Medium | Solved |
 | 907 | [Sum of Subarray Minimums](../Array/0907-sum-of-subarray-minimums/README.md) | Array | Medium | Solved |
 | 921 | [Minimum Add to Make Parentheses Valid](../String/0921-minimum-add-to-make-parentheses-valid/README.md) | String | Medium | Solved |
 | 1003 | [Check If Word Is Valid After Substitutions](../String/1003-check-if-word-is-valid-after-substitutions/README.md) | String | Medium | Solved |
@@ -50,6 +52,7 @@ Filed under their main topic, but they use this one too.
 | 1472 | [Design Browser History](../Array/1472-design-browser-history/README.md) | Array | Medium | Solved |
 | 1475 | [Final Prices With a Special Discount in a Shop](../Array/1475-final-prices-with-a-special-discount-in-a-shop/README.md) | Array | Easy | Solved |
 | 1526 | [Minimum Number of Increments on Subarrays to Form a Target Array](../Array/1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array/README.md) | Array | Hard | Solved |
+| 1541 | [Minimum Insertions to Balance a Parentheses String](../String/1541-minimum-insertions-to-balance-a-parentheses-string/README.md) | String | Medium | Solved |
 | 1544 | [Make The String Great](../String/1544-make-the-string-great/README.md) | String | Easy | Solved |
 | 1614 | [Maximum Nesting Depth of the Parentheses](../String/1614-maximum-nesting-depth-of-the-parentheses/README.md) | String | Easy | Solved |
 | 1673 | [Find the Most Competitive Subsequence](../Array/1673-find-the-most-competitive-subsequence/README.md) | Array | Medium | Solved |

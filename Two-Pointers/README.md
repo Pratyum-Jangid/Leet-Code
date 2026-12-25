@@ -43,6 +43,7 @@ Filed under their main topic, but they use this one too.
 | 160 | [Intersection of Two Linked Lists](../Hash-Table/0160-intersection-of-two-linked-lists/README.md) | Hash Table | Easy | Solved |
 | 167 | [Two Sum II - Input Array Is Sorted](../Array/0167-two-sum-ii-input-array-is-sorted/README.md) | Array | Medium | Solved |
 | 189 | [Rotate Array](../Array/0189-rotate-array/README.md) | Array | Medium | Solved |
+| 202 | [Happy Number](../Hash-Table/0202-happy-number/README.md) | Hash Table | Easy | Solved |
 | 234 | [Palindrome Linked List](../Linked-List/0234-palindrome-linked-list/README.md) | Linked List | Easy | Solved |
 | 283 | [Move Zeroes](../Array/0283-move-zeroes/README.md) | Array | Easy | Solved |
 | 567 | [Permutation in String](../Hash-Table/0567-permutation-in-string/README.md) | Hash Table | Medium | Solved |
@@ -53,6 +54,7 @@ Filed under their main topic, but they use this one too.
 | 881 | [Boats to Save People](../Array/0881-boats-to-save-people/README.md) | Array | Medium | Solved |
 | 977 | [Squares of a Sorted Array](../Array/0977-squares-of-a-sorted-array/README.md) | Array | Easy | Solved |
 | 1679 | [Max Number of K-Sum Pairs](../Array/1679-max-number-of-k-sum-pairs/README.md) | Array | Medium | Solved |
+| 1721 | [Swapping Nodes in a Linked List](../Linked-List/1721-swapping-nodes-in-a-linked-list/README.md) | Linked List | Medium | Solved |
 | 1793 | [Maximum Score of a Good Subarray](../Array/1793-maximum-score-of-a-good-subarray/README.md) | Array | Hard | Solved |
 | 1877 | [Minimize Maximum Pair Sum in Array](../Array/1877-minimize-maximum-pair-sum-in-array/README.md) | Array | Medium | Solved |
 | 2095 | [Delete the Middle Node of a Linked List](../Linked-List/2095-delete-the-middle-node-of-a-linked-list/README.md) | Linked List | Medium | Solved |
@@ -61,6 +63,7 @@ Filed under their main topic, but they use this one too.
 | 2149 | [Rearrange Array Elements by Sign](../Array/2149-rearrange-array-elements-by-sign/README.md) | Array | Medium | Solved |
 | 2161 | [Partition Array According to Given Pivot](../Array/2161-partition-array-according-to-given-pivot/README.md) | Array | Medium | Solved |
 | 2396 | [Strictly Palindromic Number](../Math/2396-strictly-palindromic-number/README.md) | Math | Medium | Solved |
+| 2570 | [Merge Two 2D Arrays by Summing Values](../Array/2570-merge-two-2d-arrays-by-summing-values/README.md) | Array | Easy | Solved |
 | 3069 | [Distribute Elements Into Two Arrays I](../Array/3069-distribute-elements-into-two-arrays-i/README.md) | Array | Easy | Solved |
 | 3633 | [Earliest Finish Time for Land and Water Rides I](../Array/3633-earliest-finish-time-for-land-and-water-rides-i/README.md) | Array | Easy | Solved |
 | 3867 | [Sum of GCD of Formed Pairs](../Array/3867-sum-of-gcd-of-formed-pairs/README.md) | Array | Medium | Solved |

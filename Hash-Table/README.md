@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 27 | 27 | 0 | 9 | 17 | 1 |
+| 28 | 28 | 0 | 10 | 17 | 1 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | 142 | [Linked List Cycle II](../Hash-Table/0142-linked-list-cycle-ii/README.md) | Medium | Solved | 1 | cpp | 2026-07-08 |
 | 160 | [Intersection of Two Linked Lists](../Hash-Table/0160-intersection-of-two-linked-lists/README.md) | Easy | Solved | 1 | cpp | 2026-07-10 |
 | 187 | [Repeated DNA Sequences](../Hash-Table/0187-repeated-dna-sequences/README.md) | Medium | Solved | 2 | cpp, python3 | 2026-09-07 |
+| 202 | [Happy Number](../Hash-Table/0202-happy-number/README.md) | Easy | Solved | 1 | cpp | 2026-10-05 |
 | 205 | [Isomorphic Strings](../Hash-Table/0205-isomorphic-strings/README.md) | Easy | Solved | 1 | cpp | 2026-07-02 |
 | 242 | [Valid Anagram](../Hash-Table/0242-valid-anagram/README.md) | Easy | Solved | 1 | cpp | 2026-07-02 |
 | 355 | [Design Twitter](../Hash-Table/0355-design-twitter/README.md) | Medium | Solved | 1 | cpp | 2026-03-31 |
@@ -45,12 +46,14 @@ Filed under their main topic, but they use this one too.
 | 1 | [Two Sum](../Array/0001-two-sum/README.md) | Array | Easy | Solved |
 | 37 | [Sudoku Solver](../Array/0037-sudoku-solver/README.md) | Array | Hard | Solved |
 | 73 | [Set Matrix Zeroes](../Array/0073-set-matrix-zeroes/README.md) | Array | Medium | Solved |
+| 128 | [Longest Consecutive Sequence](../Array/0128-longest-consecutive-sequence/README.md) | Array | Medium | Solved |
 | 169 | [Majority Element](../Array/0169-majority-element/README.md) | Array | Easy | Solved |
 | 217 | [Contains Duplicate](../Array/0217-contains-duplicate/README.md) | Array | Easy | Solved |
 | 219 | [Contains Duplicate II](../Array/0219-contains-duplicate-ii/README.md) | Array | Easy | Solved |
 | 229 | [Majority Element II](../Array/0229-majority-element-ii/README.md) | Array | Medium | Solved |
 | 496 | [Next Greater Element I](../Array/0496-next-greater-element-i/README.md) | Array | Easy | Solved |
 | 560 | [Subarray Sum Equals K](../Array/0560-subarray-sum-equals-k/README.md) | Array | Medium | Solved |
+| 599 | [Minimum Index Sum of Two Lists](../Array/0599-minimum-index-sum-of-two-lists/README.md) | Array | Easy | Solved |
 | 888 | [Fair Candy Swap](../Array/0888-fair-candy-swap/README.md) | Array | Easy | Solved |
 | 904 | [Fruit Into Baskets](../Array/0904-fruit-into-baskets/README.md) | Array | Medium | Solved |
 | 929 | [Unique Email Addresses](../Array/0929-unique-email-addresses/README.md) | Array | Easy | Solved |
@@ -64,6 +67,7 @@ Filed under their main topic, but they use this one too.
 | 1679 | [Max Number of K-Sum Pairs](../Array/1679-max-number-of-k-sum-pairs/README.md) | Array | Medium | Solved |
 | 2215 | [Find the Difference of Two Arrays](../Array/2215-find-the-difference-of-two-arrays/README.md) | Array | Easy | Solved |
 | 2352 | [Equal Row and Column Pairs](../Array/2352-equal-row-and-column-pairs/README.md) | Array | Medium | Solved |
+| 2570 | [Merge Two 2D Arrays by Summing Values](../Array/2570-merge-two-2d-arrays-by-summing-values/README.md) | Array | Easy | Solved |
 | 2598 | [Smallest Missing Non-negative Integer After Operations](../Array/2598-smallest-missing-non-negative-integer-after-operations/README.md) | Array | Medium | Solved |
 | 2615 | [Sum of Distances](../Array/2615-sum-of-distances/README.md) | Array | Medium | Solved |
 | 2958 | [Length of Longest Subarray With at Most K Frequency](../Array/2958-length-of-longest-subarray-with-at-most-k-frequency/README.md) | Array | Medium | Solved |

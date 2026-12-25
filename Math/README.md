@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 37 | 37 | 0 | 20 | 15 | 2 |
+| 38 | 38 | 0 | 21 | 15 | 2 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -19,6 +19,7 @@
 | 326 | [Power of Three](../Math/0326-power-of-three/README.md) | Easy | Solved | 1 | c | 2025-08-13 |
 | 390 | [Elimination Game](../Math/0390-elimination-game/README.md) | Medium | Solved | 1 | cpp | 2026-09-01 |
 | 405 | [Convert a Number to Hexadecimal](../Math/0405-convert-a-number-to-hexadecimal/README.md) | Easy | Solved | 1 | cpp | 2026-08-14 |
+| 507 | [Perfect Number](../Math/0507-perfect-number/README.md) | Easy | Solved | 1 | cpp | 2026-10-03 |
 | 509 | [Fibonacci Number](../Math/0509-fibonacci-number/README.md) | Easy | Solved | 1 | cpp | 2026-08-27 |
 | 836 | [Rectangle Overlap](../Math/0836-rectangle-overlap/README.md) | Easy | Solved | 1 | cpp | 2026-09-14 |
 | 837 | [New 21 Game](../Math/0837-new-21-game/README.md) | Medium | Solved | 1 | c | 2025-08-17 |
@@ -57,6 +58,7 @@ Filed under their main topic, but they use this one too.
 | 48 | [Rotate Image](../Array/0048-rotate-image/README.md) | Array | Medium | Solved |
 | 150 | [Evaluate Reverse Polish Notation](../Array/0150-evaluate-reverse-polish-notation/README.md) | Array | Medium | Solved |
 | 189 | [Rotate Array](../Array/0189-rotate-array/README.md) | Array | Medium | Solved |
+| 202 | [Happy Number](../Hash-Table/0202-happy-number/README.md) | Hash Table | Easy | Solved |
 | 204 | [Count Primes](../Array/0204-count-primes/README.md) | Array | Medium | Solved |
 | 628 | [Maximum Product of Three Numbers](../Array/0628-maximum-product-of-three-numbers/README.md) | Array | Easy | Solved |
 | 877 | [Stone Game](../Array/0877-stone-game/README.md) | Array | Medium | Solved |

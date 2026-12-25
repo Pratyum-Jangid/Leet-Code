@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 219 | 219 | 0 | 77 | 121 | 21 |
+| 223 | 223 | 0 | 80 | 122 | 21 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -43,8 +43,10 @@
 | 88 | [Merge Sorted Array](../Array/0088-merge-sorted-array/README.md) | Easy | Solved | 1 | cpp | 2026-06-06 |
 | 90 | [Subsets II](../Array/0090-subsets-ii/README.md) | Medium | Solved | 1 | cpp | 2026-07-16 |
 | 118 | [Pascal's Triangle](../Array/0118-pascals-triangle/README.md) | Easy | Solved | 4 | c, cpp | 2025-08-01 |
+| 119 | [Pascal's Triangle II](../Array/0119-pascals-triangle-ii/README.md) | Easy | Solved | 1 | cpp | 2026-10-05 |
 | 121 | [Best Time to Buy and Sell Stock](../Array/0121-best-time-to-buy-and-sell-stock/README.md) | Easy | Solved | 2 | cpp | 2026-05-30 |
 | 122 | [Best Time to Buy and Sell Stock II](../Array/0122-best-time-to-buy-and-sell-stock-ii/README.md) | Medium | Solved | 3 | c | 2025-07-26 |
+| 128 | [Longest Consecutive Sequence](../Array/0128-longest-consecutive-sequence/README.md) | Medium | Solved | 1 | cpp | 2026-10-05 |
 | 136 | [Single Number](../Array/0136-single-number/README.md) | Easy | Solved | 3 | cpp | 2026-05-23 |
 | 150 | [Evaluate Reverse Polish Notation](../Array/0150-evaluate-reverse-polish-notation/README.md) | Medium | Solved | 1 | cpp | 2026-08-28 |
 | 152 | [Maximum Product Subarray](../Array/0152-maximum-product-subarray/README.md) | Medium | Solved | 1 | cpp | 2026-06-07 |
@@ -76,6 +78,7 @@
 | 503 | [Next Greater Element II](../Array/0503-next-greater-element-ii/README.md) | Medium | Solved | 1 | cpp | 2026-08-19 |
 | 540 | [Single Element in a Sorted Array](../Array/0540-single-element-in-a-sorted-array/README.md) | Medium | Solved | 1 | cpp | 2026-06-18 |
 | 560 | [Subarray Sum Equals K](../Array/0560-subarray-sum-equals-k/README.md) | Medium | Solved | 1 | cpp | 2026-06-03 |
+| 599 | [Minimum Index Sum of Two Lists](../Array/0599-minimum-index-sum-of-two-lists/README.md) | Easy | Solved | 1 | cpp | 2026-10-05 |
 | 605 | [Can Place Flowers](../Array/0605-can-place-flowers/README.md) | Easy | Solved | 1 | c | 2025-08-26 |
 | 611 | [Valid Triangle Number](../Array/0611-valid-triangle-number/README.md) | Medium | Solved | 1 | cpp | 2026-09-07 |
 | 622 | [Design Circular Queue](../Array/0622-design-circular-queue/README.md) | Medium | Solved | 1 | cpp | 2026-08-25 |
@@ -167,6 +170,7 @@
 | 2438 | [Range Product Queries of Powers](../Array/2438-range-product-queries-of-powers/README.md) | Medium | Solved | 1 | c | 2025-08-11 |
 | 2452 | [Words Within Two Edits of Dictionary](../Array/2452-words-within-two-edits-of-dictionary/README.md) | Medium | Solved | 1 | cpp | 2026-04-22 |
 | 2515 | [Shortest Distance to Target String in a Circular Array](../Array/2515-shortest-distance-to-target-string-in-a-circular-array/README.md) | Easy | Solved | 1 | cpp | 2026-04-16 |
+| 2570 | [Merge Two 2D Arrays by Summing Values](../Array/2570-merge-two-2d-arrays-by-summing-values/README.md) | Easy | Solved | 1 | cpp | 2026-10-09 |
 | 2574 | [Left and Right Sum Differences](../Array/2574-left-and-right-sum-differences/README.md) | Easy | Solved | 1 | cpp | 2026-06-06 |
 | 2598 | [Smallest Missing Non-negative Integer After Operations](../Array/2598-smallest-missing-non-negative-integer-after-operations/README.md) | Medium | Solved | 1 | c | 2025-10-16 |
 | 2615 | [Sum of Distances](../Array/2615-sum-of-distances/README.md) | Medium | Solved | 1 | cpp | 2026-04-24 |

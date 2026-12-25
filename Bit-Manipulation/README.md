@@ -4,11 +4,12 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 5 | 5 | 0 | 5 | 0 | 0 |
+| 6 | 6 | 0 | 6 | 0 | 0 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
 | 190 | [Reverse Bits](../Bit-Manipulation/0190-reverse-bits/README.md) | Easy | Solved | 3 | python, python3 | 2025-08-03 |
+| 461 | [Hamming Distance](../Bit-Manipulation/0461-hamming-distance/README.md) | Easy | Solved | 1 | cpp | 2026-09-14 |
 | 693 | [Binary Number with Alternating Bits](../Bit-Manipulation/0693-binary-number-with-alternating-bits/README.md) | Easy | Solved | 1 | cpp | 2026-08-12 |
 | 2220 | [Minimum Bit Flips to Convert Number](../Bit-Manipulation/2220-minimum-bit-flips-to-convert-number/README.md) | Easy | Solved | 1 | cpp | 2026-08-13 |
 | 2595 | [Number of Even and Odd Bits](../Bit-Manipulation/2595-number-of-even-and-odd-bits/README.md) | Easy | Solved | 1 | cpp | 2026-08-14 |

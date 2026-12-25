@@ -6591,6 +6591,276 @@
       "submissions": [
         {"id":2141879343,"status":"Accepted","lang":"cpp","timestamp":1789409238,"runtime":"23 ms","memory":"85 MB"}
       ]
+    },
+    "hamming-distance": {
+      "id": "461",
+      "title": "Hamming Distance",
+      "slug": "hamming-distance",
+      "difficulty": "Easy",
+      "tags": ["Bit Manipulation"],
+      "topic": "Bit Manipulation",
+      "dir": "Bit-Manipulation/0461-hamming-distance",
+      "first_attempt_at": 1789409704,
+      "last_attempt_at": 1789409704,
+      "solved_at": 1789409704,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2141888279,"status":"Accepted","lang":"cpp","timestamp":1789409704,"runtime":"0 ms","memory":"7.9 MB"}
+      },
+      "submissions": [
+        {"id":2141888279,"status":"Accepted","lang":"cpp","timestamp":1789409704,"runtime":"0 ms","memory":"7.9 MB"}
+      ]
+    },
+    "perfect-number": {
+      "id": "507",
+      "title": "Perfect Number",
+      "slug": "perfect-number",
+      "difficulty": "Easy",
+      "tags": ["Math"],
+      "topic": "Math",
+      "dir": "Math/0507-perfect-number",
+      "first_attempt_at": 1791044591,
+      "last_attempt_at": 1791044591,
+      "solved_at": 1791044591,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2161255358,"status":"Accepted","lang":"cpp","timestamp":1791044591,"runtime":"2122 ms","memory":"7.7 MB"}
+      },
+      "submissions": [
+        {"id":2161255358,"status":"Accepted","lang":"cpp","timestamp":1791044591,"runtime":"2122 ms","memory":"7.7 MB"}
+      ]
+    },
+    "valid-parenthesis-string": {
+      "id": "678",
+      "title": "Valid Parenthesis String",
+      "slug": "valid-parenthesis-string",
+      "difficulty": "Medium",
+      "tags": ["String","Dynamic Programming","Stack","Greedy","Bracket Sequences"],
+      "topic": "String",
+      "dir": "String/0678-valid-parenthesis-string",
+      "first_attempt_at": 1791107250,
+      "last_attempt_at": 1791107250,
+      "solved_at": 1791107250,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2161959246,"status":"Accepted","lang":"cpp","timestamp":1791107250,"runtime":"0 ms","memory":"8 MB"}
+      },
+      "submissions": [
+        {"id":2161959246,"status":"Accepted","lang":"cpp","timestamp":1791107250,"runtime":"0 ms","memory":"8 MB"}
+      ]
+    },
+    "score-of-parentheses": {
+      "id": "856",
+      "title": "Score of Parentheses",
+      "slug": "score-of-parentheses",
+      "difficulty": "Medium",
+      "tags": ["String","Stack","Bracket Sequences"],
+      "topic": "String",
+      "dir": "String/0856-score-of-parentheses",
+      "first_attempt_at": 1791208332,
+      "last_attempt_at": 1791208332,
+      "solved_at": 1791208332,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2163179205,"status":"Accepted","lang":"cpp","timestamp":1791208332,"runtime":"0 ms","memory":"8 MB"}
+      },
+      "submissions": [
+        {"id":2163179205,"status":"Accepted","lang":"cpp","timestamp":1791208332,"runtime":"0 ms","memory":"8 MB"}
+      ]
+    },
+    "pascals-triangle-ii": {
+      "id": "119",
+      "title": "Pascal's Triangle II",
+      "slug": "pascals-triangle-ii",
+      "difficulty": "Easy",
+      "tags": ["Array","Dynamic Programming"],
+      "topic": "Array",
+      "dir": "Array/0119-pascals-triangle-ii",
+      "first_attempt_at": 1791211470,
+      "last_attempt_at": 1791211470,
+      "solved_at": 1791211470,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2163233331,"status":"Accepted","lang":"cpp","timestamp":1791211470,"runtime":"0 ms","memory":"9.1 MB"}
+      },
+      "submissions": [
+        {"id":2163233331,"status":"Accepted","lang":"cpp","timestamp":1791211470,"runtime":"0 ms","memory":"9.1 MB"}
+      ]
+    },
+    "longest-consecutive-sequence": {
+      "id": "128",
+      "title": "Longest Consecutive Sequence",
+      "slug": "longest-consecutive-sequence",
+      "difficulty": "Medium",
+      "tags": ["Array","Hash Table","Union-Find"],
+      "topic": "Array",
+      "dir": "Array/0128-longest-consecutive-sequence",
+      "first_attempt_at": 1791212862,
+      "last_attempt_at": 1791212862,
+      "solved_at": 1791212862,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2163256372,"status":"Accepted","lang":"cpp","timestamp":1791212862,"runtime":"79 ms","memory":"89 MB"}
+      },
+      "submissions": [
+        {"id":2163256372,"status":"Accepted","lang":"cpp","timestamp":1791212862,"runtime":"79 ms","memory":"89 MB"}
+      ]
+    },
+    "minimum-index-sum-of-two-lists": {
+      "id": "599",
+      "title": "Minimum Index Sum of Two Lists",
+      "slug": "minimum-index-sum-of-two-lists",
+      "difficulty": "Easy",
+      "tags": ["Array","Hash Table","String"],
+      "topic": "Array",
+      "dir": "Array/0599-minimum-index-sum-of-two-lists",
+      "first_attempt_at": 1791217829,
+      "last_attempt_at": 1791217829,
+      "solved_at": 1791217829,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2163347642,"status":"Accepted","lang":"cpp","timestamp":1791217829,"runtime":"5 ms","memory":"41.2 MB"}
+      },
+      "submissions": [
+        {"id":2163347642,"status":"Accepted","lang":"cpp","timestamp":1791217829,"runtime":"5 ms","memory":"41.2 MB"}
+      ]
+    },
+    "happy-number": {
+      "id": "202",
+      "title": "Happy Number",
+      "slug": "happy-number",
+      "difficulty": "Easy",
+      "tags": ["Hash Table","Math","Two Pointers","Floyd's Cycle Finding Algorithm"],
+      "topic": "Hash Table",
+      "dir": "Hash-Table/0202-happy-number",
+      "first_attempt_at": 1791218731,
+      "last_attempt_at": 1791218731,
+      "solved_at": 1791218731,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2163367168,"status":"Accepted","lang":"cpp","timestamp":1791218731,"runtime":"0 ms","memory":"7.9 MB"}
+      },
+      "submissions": [
+        {"id":2163367168,"status":"Accepted","lang":"cpp","timestamp":1791218731,"runtime":"0 ms","memory":"7.9 MB"}
+      ]
+    },
+    "swap-nodes-in-pairs": {
+      "id": "24",
+      "title": "Swap Nodes in Pairs",
+      "slug": "swap-nodes-in-pairs",
+      "difficulty": "Medium",
+      "tags": ["Linked List","Recursion"],
+      "topic": "Linked List",
+      "dir": "Linked-List/0024-swap-nodes-in-pairs",
+      "first_attempt_at": 1791294490,
+      "last_attempt_at": 1791294490,
+      "solved_at": 1791294490,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2164284998,"status":"Accepted","lang":"cpp","timestamp":1791294490,"runtime":"0 ms","memory":"11.3 MB"}
+      },
+      "submissions": [
+        {"id":2164284998,"status":"Accepted","lang":"cpp","timestamp":1791294490,"runtime":"0 ms","memory":"11.3 MB"}
+      ]
+    },
+    "swapping-nodes-in-a-linked-list": {
+      "id": "1721",
+      "title": "Swapping Nodes in a Linked List",
+      "slug": "swapping-nodes-in-a-linked-list",
+      "difficulty": "Medium",
+      "tags": ["Linked List","Two Pointers"],
+      "topic": "Linked List",
+      "dir": "Linked-List/1721-swapping-nodes-in-a-linked-list",
+      "first_attempt_at": 1791350591,
+      "last_attempt_at": 1791350591,
+      "solved_at": 1791350591,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2164932966,"status":"Accepted","lang":"cpp","timestamp":1791350591,"runtime":"0 ms","memory":"185.1 MB"}
+      },
+      "submissions": [
+        {"id":2164932966,"status":"Accepted","lang":"cpp","timestamp":1791350591,"runtime":"0 ms","memory":"185.1 MB"}
+      ]
+    },
+    "reverse-nodes-in-even-length-groups": {
+      "id": "2074",
+      "title": "Reverse Nodes in Even Length Groups",
+      "slug": "reverse-nodes-in-even-length-groups",
+      "difficulty": "Medium",
+      "tags": ["Linked List"],
+      "topic": "Linked List",
+      "dir": "Linked-List/2074-reverse-nodes-in-even-length-groups",
+      "first_attempt_at": 1791382634,
+      "last_attempt_at": 1791382634,
+      "solved_at": 1791382634,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2165366938,"status":"Accepted","lang":"cpp","timestamp":1791382634,"runtime":"0 ms","memory":"348.8 MB"}
+      },
+      "submissions": [
+        {"id":2165366938,"status":"Accepted","lang":"cpp","timestamp":1791382634,"runtime":"0 ms","memory":"348.8 MB"}
+      ]
+    },
+    "split-linked-list-in-parts": {
+      "id": "725",
+      "title": "Split Linked List in Parts",
+      "slug": "split-linked-list-in-parts",
+      "difficulty": "Medium",
+      "tags": ["Linked List"],
+      "topic": "Linked List",
+      "dir": "Linked-List/0725-split-linked-list-in-parts",
+      "first_attempt_at": 1791470549,
+      "last_attempt_at": 1791470549,
+      "solved_at": 1791470549,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2166420628,"status":"Accepted","lang":"cpp","timestamp":1791470549,"runtime":"0 ms","memory":"13.8 MB"}
+      },
+      "submissions": [
+        {"id":2166420628,"status":"Accepted","lang":"cpp","timestamp":1791470549,"runtime":"0 ms","memory":"13.8 MB"}
+      ]
+    },
+    "merge-k-sorted-lists": {
+      "id": "23",
+      "title": "Merge k Sorted Lists",
+      "slug": "merge-k-sorted-lists",
+      "difficulty": "Hard",
+      "tags": ["Linked List","Divide and Conquer","Heap (Priority Queue)","Merge Sort","Tournament Sort"],
+      "topic": "Linked List",
+      "dir": "Linked-List/0023-merge-k-sorted-lists",
+      "first_attempt_at": 1791488030,
+      "last_attempt_at": 1791488030,
+      "solved_at": 1791488030,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2166707666,"status":"Accepted","lang":"cpp","timestamp":1791488030,"runtime":"95 ms","memory":"18.9 MB"}
+      },
+      "submissions": [
+        {"id":2166707666,"status":"Accepted","lang":"cpp","timestamp":1791488030,"runtime":"95 ms","memory":"18.9 MB"}
+      ]
+    },
+    "merge-two-2d-arrays-by-summing-values": {
+      "id": "2570",
+      "title": "Merge Two 2D Arrays by Summing Values",
+      "slug": "merge-two-2d-arrays-by-summing-values",
+      "difficulty": "Easy",
+      "tags": ["Array","Hash Table","Two Pointers"],
+      "topic": "Array",
+      "dir": "Array/2570-merge-two-2d-arrays-by-summing-values",
+      "first_attempt_at": 1791489777,
+      "last_attempt_at": 1791489777,
+      "solved_at": 1791489777,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2166724518,"status":"Accepted","lang":"cpp","timestamp":1791489777,"runtime":"0 ms","memory":"14.7 MB"}
+      },
+      "submissions": [
+        {"id":2166724518,"status":"Accepted","lang":"cpp","timestamp":1791489777,"runtime":"0 ms","memory":"14.7 MB"}
+      ]
+    },
+    "minimum-insertions-to-balance-a-parentheses-string": {
+      "id": "1541",
+      "title": "Minimum Insertions to Balance a Parentheses String",
+      "slug": "minimum-insertions-to-balance-a-parentheses-string",
+      "difficulty": "Medium",
+      "tags": ["String","Stack","Greedy","Bracket Sequences"],
+      "topic": "String",
+      "dir": "String/1541-minimum-insertions-to-balance-a-parentheses-string",
+      "first_attempt_at": 1791547464,
+      "last_attempt_at": 1791547464,
+      "solved_at": 1791547464,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2167258473,"status":"Accepted","lang":"cpp","timestamp":1791547464,"runtime":"0 ms","memory":"15.6 MB"}
+      },
+      "submissions": [
+        {"id":2167258473,"status":"Accepted","lang":"cpp","timestamp":1791547464,"runtime":"0 ms","memory":"15.6 MB"}
+      ]
     }
   }
 }

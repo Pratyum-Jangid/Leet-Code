@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 31 | 31 | 0 | 13 | 17 | 1 |
+| 34 | 34 | 0 | 13 | 20 | 1 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -17,7 +17,9 @@
 | 394 | [Decode String](../String/0394-decode-string/README.md) | Medium | Solved | 2 | cpp | 2026-04-06 |
 | 402 | [Remove K Digits](../String/0402-remove-k-digits/README.md) | Medium | Solved | 2 | cpp | 2026-08-22 |
 | 649 | [Dota2 Senate](../String/0649-dota2-senate/README.md) | Medium | Solved | 2 | cpp | 2026-04-12 |
+| 678 | [Valid Parenthesis String](../String/0678-valid-parenthesis-string/README.md) | Medium | Solved | 1 | cpp | 2026-10-04 |
 | 796 | [Rotate String](../String/0796-rotate-string/README.md) | Easy | Solved | 1 | cpp | 2026-07-02 |
+| 856 | [Score of Parentheses](../String/0856-score-of-parentheses/README.md) | Medium | Solved | 1 | cpp | 2026-10-05 |
 | 921 | [Minimum Add to Make Parentheses Valid](../String/0921-minimum-add-to-make-parentheses-valid/README.md) | Medium | Solved | 2 | cpp, python | 2025-08-03 |
 | 1003 | [Check If Word Is Valid After Substitutions](../String/1003-check-if-word-is-valid-after-substitutions/README.md) | Medium | Solved | 1 | cpp | 2026-04-07 |
 | 1021 | [Remove Outermost Parentheses](../String/1021-remove-outermost-parentheses/README.md) | Easy | Solved | 3 | cpp | 2026-07-02 |
@@ -25,6 +27,7 @@
 | 1081 | [Smallest Subsequence of Distinct Characters](../String/1081-smallest-subsequence-of-distinct-characters/README.md) | Medium | Solved | 2 | cpp | 2026-07-19 |
 | 1209 | [Remove All Adjacent Duplicates in String II](../String/1209-remove-all-adjacent-duplicates-in-string-ii/README.md) | Medium | Solved | 1 | cpp | 2026-08-30 |
 | 1456 | [Maximum Number of Vowels in a Substring of Given Length](../String/1456-maximum-number-of-vowels-in-a-substring-of-given-length/README.md) | Medium | Solved | 1 | cpp | 2026-03-14 |
+| 1541 | [Minimum Insertions to Balance a Parentheses String](../String/1541-minimum-insertions-to-balance-a-parentheses-string/README.md) | Medium | Solved | 1 | cpp | 2026-10-09 |
 | 1544 | [Make The String Great](../String/1544-make-the-string-great/README.md) | Easy | Solved | 1 | cpp | 2026-08-18 |
 | 1614 | [Maximum Nesting Depth of the Parentheses](../String/1614-maximum-nesting-depth-of-the-parentheses/README.md) | Easy | Solved | 1 | cpp | 2026-07-05 |
 | 1678 | [Goal Parser Interpretation](../String/1678-goal-parser-interpretation/README.md) | Easy | Solved | 1 | cpp | 2025-12-21 |
@@ -72,6 +75,7 @@ Filed under their main topic, but they use this one too.
 | 451 | [Sort Characters By Frequency](../Hash-Table/0451-sort-characters-by-frequency/README.md) | Hash Table | Medium | Solved |
 | 474 | [Ones and Zeroes](../Array/0474-ones-and-zeroes/README.md) | Array | Medium | Solved |
 | 567 | [Permutation in String](../Hash-Table/0567-permutation-in-string/README.md) | Hash Table | Medium | Solved |
+| 599 | [Minimum Index Sum of Two Lists](../Array/0599-minimum-index-sum-of-two-lists/README.md) | Array | Easy | Solved |
 | 806 | [Number of Lines To Write String](../Array/0806-number-of-lines-to-write-string/README.md) | Array | Easy | Solved |
 | 844 | [Backspace String Compare](../Two-Pointers/0844-backspace-string-compare/README.md) | Two Pointers | Easy | Solved |
 | 929 | [Unique Email Addresses](../Array/0929-unique-email-addresses/README.md) | Array | Easy | Solved |
