@@ -55,6 +55,7 @@ Filed under their main topic, but they use this one too.
 | 217 | [Contains Duplicate](../Array/0217-contains-duplicate/README.md) | Array | Easy | Solved |
 | 219 | [Contains Duplicate II](../Array/0219-contains-duplicate-ii/README.md) | Array | Easy | Solved |
 | 229 | [Majority Element II](../Array/0229-majority-element-ii/README.md) | Array | Medium | Solved |
+| 448 | [Find All Numbers Disappeared in an Array](../Array/0448-find-all-numbers-disappeared-in-an-array/README.md) | Array | Easy | Solved |
 | 496 | [Next Greater Element I](../Array/0496-next-greater-element-i/README.md) | Array | Easy | Solved |
 | 560 | [Subarray Sum Equals K](../Array/0560-subarray-sum-equals-k/README.md) | Array | Medium | Solved |
 | 599 | [Minimum Index Sum of Two Lists](../Array/0599-minimum-index-sum-of-two-lists/README.md) | Array | Easy | Solved |
@@ -63,6 +64,7 @@ Filed under their main topic, but they use this one too.
 | 929 | [Unique Email Addresses](../Array/0929-unique-email-addresses/README.md) | Array | Easy | Solved |
 | 930 | [Binary Subarrays With Sum](../Array/0930-binary-subarrays-with-sum/README.md) | Array | Medium | Solved |
 | 1110 | [Delete Nodes And Return Forest](../Array/1110-delete-nodes-and-return-forest/README.md) | Array | Medium | Solved |
+| 1122 | [Relative Sort Array](../Array/1122-relative-sort-array/README.md) | Array | Easy | Solved |
 | 1207 | [Unique Number of Occurrences](../Array/1207-unique-number-of-occurrences/README.md) | Array | Easy | Solved |
 | 1248 | [Count Number of Nice Subarrays](../Array/1248-count-number-of-nice-subarrays/README.md) | Array | Medium | Solved |
 | 1275 | [Find Winner on a Tic Tac Toe Game](../Array/1275-find-winner-on-a-tic-tac-toe-game/README.md) | Array | Easy | Solved |

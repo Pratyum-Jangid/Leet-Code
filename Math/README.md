@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 45 | 45 | 0 | 25 | 18 | 2 |
+| 46 | 46 | 0 | 25 | 19 | 2 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -20,6 +20,7 @@
 | 231 | [Power of Two](../Math/0231-power-of-two/README.md) | Easy | Solved | 1 | cpp | 2026-08-10 |
 | 263 | [Ugly Number](../Math/0263-ugly-number/README.md) | Easy | Solved | 1 | cpp | 2026-10-10 |
 | 282 | [Expression Add Operators](../Math/0282-expression-add-operators/README.md) | Hard | Solved | 1 | cpp | 2026-08-05 |
+| 319 | [Bulb Switcher](../Math/0319-bulb-switcher/README.md) | Medium | Solved | 1 | cpp | 2026-12-24 |
 | 326 | [Power of Three](../Math/0326-power-of-three/README.md) | Easy | Solved | 1 | c | 2025-08-13 |
 | 390 | [Elimination Game](../Math/0390-elimination-game/README.md) | Medium | Solved | 1 | cpp | 2026-09-01 |
 | 405 | [Convert a Number to Hexadecimal](../Math/0405-convert-a-number-to-hexadecimal/README.md) | Easy | Solved | 1 | cpp | 2026-08-14 |

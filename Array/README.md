@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 249 | 249 | 0 | 89 | 136 | 24 |
+| 254 | 254 | 0 | 92 | 137 | 25 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -60,6 +60,7 @@
 | 167 | [Two Sum II - Input Array Is Sorted](../Array/0167-two-sum-ii-input-array-is-sorted/README.md) | Medium | Solved | 1 | cpp | 2026-09-06 |
 | 169 | [Majority Element](../Array/0169-majority-element/README.md) | Easy | Solved | 2 | cpp | 2026-03-31 |
 | 174 | [Dungeon Game](../Array/0174-dungeon-game/README.md) | Hard | Solved | 1 | cpp | 2026-02-03 |
+| 179 | [Largest Number](../Array/0179-largest-number/README.md) | Medium | Solved | 1 | cpp | 2026-12-23 |
 | 189 | [Rotate Array](../Array/0189-rotate-array/README.md) | Medium | Solved | 1 | cpp | 2026-05-23 |
 | 204 | [Count Primes](../Array/0204-count-primes/README.md) | Medium | Solved | 1 | cpp | 2026-08-14 |
 | 209 | [Minimum Size Subarray Sum](../Array/0209-minimum-size-subarray-sum/README.md) | Medium | Solved | 1 | cpp | 2026-09-10 |
@@ -72,9 +73,12 @@
 | 239 | [Sliding Window Maximum](../Array/0239-sliding-window-maximum/README.md) | Hard | Solved | 1 | cpp | 2026-09-01 |
 | 240 | [Search a 2D Matrix II](../Array/0240-search-a-2d-matrix-ii/README.md) | Medium | Solved | 1 | cpp | 2026-07-01 |
 | 283 | [Move Zeroes](../Array/0283-move-zeroes/README.md) | Easy | Solved | 3 | cpp | 2026-03-09 |
+| 315 | [Count of Smaller Numbers After Self](../Array/0315-count-of-smaller-numbers-after-self/README.md) | Hard | Solved | 1 | cpp | 2026-12-23 |
 | 334 | [Increasing Triplet Subsequence](../Array/0334-increasing-triplet-subsequence/README.md) | Medium | Solved | 1 | c | 2025-10-11 |
 | 410 | [Split Array Largest Sum](../Array/0410-split-array-largest-sum/README.md) | Hard | Solved | 1 | cpp | 2026-06-30 |
+| 414 | [Third Maximum Number](../Array/0414-third-maximum-number/README.md) | Easy | Solved | 1 | cpp | 2026-12-24 |
 | 435 | [Non-overlapping Intervals](../Array/0435-non-overlapping-intervals/README.md) | Medium | Solved | 1 | cpp | 2026-10-15 |
+| 448 | [Find All Numbers Disappeared in an Array](../Array/0448-find-all-numbers-disappeared-in-an-array/README.md) | Easy | Solved | 1 | cpp | 2026-12-23 |
 | 452 | [Minimum Number of Arrows to Burst Balloons](../Array/0452-minimum-number-of-arrows-to-burst-balloons/README.md) | Medium | Solved | 1 | cpp | 2026-10-15 |
 | 455 | [Assign Cookies](../Array/0455-assign-cookies/README.md) | Easy | Solved | 1 | cpp | 2026-10-11 |
 | 456 | [132 Pattern](../Array/0456-132-pattern/README.md) | Medium | Solved | 1 | cpp | 2026-08-30 |
@@ -121,6 +125,7 @@
 | 1018 | [Binary Prefix Divisible By 5](../Array/1018-binary-prefix-divisible-by-5/README.md) | Easy | Solved | 1 | cpp | 2026-08-10 |
 | 1019 | [Next Greater Node In Linked List](../Array/1019-next-greater-node-in-linked-list/README.md) | Medium | Solved | 1 | cpp | 2026-08-27 |
 | 1110 | [Delete Nodes And Return Forest](../Array/1110-delete-nodes-and-return-forest/README.md) | Medium | Solved | 1 | cpp | 2026-02-04 |
+| 1122 | [Relative Sort Array](../Array/1122-relative-sort-array/README.md) | Easy | Solved | 1 | cpp | 2026-12-23 |
 | 1200 | [Minimum Absolute Difference](../Array/1200-minimum-absolute-difference/README.md) | Easy | Solved | 1 | cpp | 2026-01-26 |
 | 1207 | [Unique Number of Occurrences](../Array/1207-unique-number-of-occurrences/README.md) | Easy | Solved | 1 | cpp | 2026-03-27 |
 | 1248 | [Count Number of Nice Subarrays](../Array/1248-count-number-of-nice-subarrays/README.md) | Medium | Solved | 1 | cpp | 2026-04-01 |

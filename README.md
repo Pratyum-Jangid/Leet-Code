@@ -4,14 +4,14 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Problems | Solved | Attempted | Easy solved | Medium solved | Hard solved | Last activity |
 | --- | --- | --- | --- | --- | --- | --- |
-| 435 | 435 | 0 | 171 | 226 | 38 | 2026-12-23 |
+| 441 | 441 | 0 | 174 | 228 | 39 | 2026-12-24 |
 
 ## Topics
 
 | Topic | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Array](Array/README.md) | 249 | 249 | 0 | 89 | 136 | 24 |
-| [Math](Math/README.md) | 45 | 45 | 0 | 25 | 18 | 2 |
+| [Array](Array/README.md) | 254 | 254 | 0 | 92 | 137 | 25 |
+| [Math](Math/README.md) | 46 | 46 | 0 | 25 | 19 | 2 |
 | [String](String/README.md) | 40 | 40 | 0 | 14 | 23 | 3 |
 | [Hash Table](Hash-Table/README.md) | 32 | 32 | 0 | 11 | 18 | 3 |
 | [Linked List](Linked-List/README.md) | 19 | 19 | 0 | 4 | 13 | 2 |
@@ -31,7 +31,13 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Date | Problem | Result | Language |
 | --- | --- | --- | --- |
+| 2026-12-24 | [414. Third Maximum Number](Array/0414-third-maximum-number/README.md) | Accepted | cpp |
+| 2026-12-24 | [319. Bulb Switcher](Math/0319-bulb-switcher/README.md) | Accepted | cpp |
+| 2026-12-23 | [315. Count of Smaller Numbers After Self](Array/0315-count-of-smaller-numbers-after-self/README.md) | Accepted | cpp |
+| 2026-12-23 | [448. Find All Numbers Disappeared in an Array](Array/0448-find-all-numbers-disappeared-in-an-array/README.md) | Accepted | cpp |
+| 2026-12-23 | [179. Largest Number](Array/0179-largest-number/README.md) | Accepted | cpp |
 | 2026-12-23 | [75. Sort Colors](Array/0075-sort-colors/README.md) | Accepted | cpp |
+| 2026-12-23 | [1122. Relative Sort Array](Array/1122-relative-sort-array/README.md) | Accepted | cpp |
 | 2026-12-23 | [905. Sort Array By Parity](Array/0905-sort-array-by-parity/README.md) | Accepted | cpp |
 | 2026-12-23 | [10. Regular Expression Matching](String/0010-regular-expression-matching/README.md) | Accepted | cpp |
 | 2026-12-23 | [12. Integer to Roman](Hash-Table/0012-integer-to-roman/README.md) | Accepted | cpp |
@@ -40,18 +46,12 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 2026-12-22 | [70. Climbing Stairs](Math/0070-climbing-stairs/README.md) | Accepted | cpp |
 | 2026-12-22 | [67. Add Binary](Math/0067-add-binary/README.md) | Accepted | cpp |
 | 2026-12-22 | [3545. Minimum Deletions for At Most K Distinct Characters](Hash-Table/3545-minimum-deletions-for-at-most-k-distinct-characters/README.md) | Accepted | cpp |
-| 2026-12-22 | [2104. Sum of Subarray Ranges](Array/2104-sum-of-subarray-ranges/README.md) | Accepted | cpp |
-| 2026-12-20 | [4144. Sum of Subarray Extremum Ratios I](Other/4144-sum-of-subarray-extremum-ratios-i/README.md) | Accepted | cpp |
-| 2026-12-20 | [4148. Total Character Score](Other/4148-total-character-score/README.md) | Accepted | cpp |
-| 2026-11-05 | [1385. Find the Distance Value Between Two Arrays](Array/1385-find-the-distance-value-between-two-arrays/README.md) | Accepted | cpp |
-| 2026-11-04 | [57. Insert Interval](Array/0057-insert-interval/README.md) | Accepted | cpp |
-| 2026-11-03 | [29. Divide Two Integers](Math/0029-divide-two-integers/README.md) | Accepted | cpp |
 
 ## Progress by month
 
 | Month | Problems solved | Submissions |
 | --- | --- | --- |
-| 2026-12 | 10 | 12 |
+| 2026-12 | 16 | 18 |
 | 2026-11 | 1 | 5 |
 | 2026-10 | 63 | 70 |
 | 2026-09 | 37 | 47 |
@@ -172,6 +172,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 167 | [Two Sum II - Input Array Is Sorted](Array/0167-two-sum-ii-input-array-is-sorted/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-09-06 | 2026-09-06 |
 | 169 | [Majority Element](Array/0169-majority-element/README.md) | [Array](Array/README.md) | Easy | Solved | 2 | 2026-03-31 | 2026-03-31 |
 | 174 | [Dungeon Game](Array/0174-dungeon-game/README.md) | [Array](Array/README.md) | Hard | Solved | 1 | 2026-02-03 | 2026-02-03 |
+| 179 | [Largest Number](Array/0179-largest-number/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-12-23 | 2026-12-23 |
 | 187 | [Repeated DNA Sequences](Hash-Table/0187-repeated-dna-sequences/README.md) | [Hash Table](Hash-Table/README.md) | Medium | Solved | 2 | 2026-09-07 | 2026-09-07 |
 | 189 | [Rotate Array](Array/0189-rotate-array/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-05-23 | 2026-05-23 |
 | 190 | [Reverse Bits](Bit-Manipulation/0190-reverse-bits/README.md) | [Bit Manipulation](Bit-Manipulation/README.md) | Easy | Solved | 3 | 2025-08-03 | 2025-08-03 |
@@ -201,7 +202,9 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 263 | [Ugly Number](Math/0263-ugly-number/README.md) | [Math](Math/README.md) | Easy | Solved | 1 | 2026-10-10 | 2026-10-10 |
 | 282 | [Expression Add Operators](Math/0282-expression-add-operators/README.md) | [Math](Math/README.md) | Hard | Solved | 1 | 2026-08-05 | 2026-08-05 |
 | 283 | [Move Zeroes](Array/0283-move-zeroes/README.md) | [Array](Array/README.md) | Easy | Solved | 3 | 2026-03-09 | 2026-03-09 |
+| 315 | [Count of Smaller Numbers After Self](Array/0315-count-of-smaller-numbers-after-self/README.md) | [Array](Array/README.md) | Hard | Solved | 1 | 2026-12-23 | 2026-12-23 |
 | 316 | [Remove Duplicate Letters](String/0316-remove-duplicate-letters/README.md) | [String](String/README.md) | Medium | Solved | 2 | 2026-07-19 | 2026-07-19 |
+| 319 | [Bulb Switcher](Math/0319-bulb-switcher/README.md) | [Math](Math/README.md) | Medium | Solved | 1 | 2026-12-24 | 2026-12-24 |
 | 326 | [Power of Three](Math/0326-power-of-three/README.md) | [Math](Math/README.md) | Easy | Solved | 1 | 2025-08-13 | 2025-08-13 |
 | 328 | [Odd Even Linked List](Linked-List/0328-odd-even-linked-list/README.md) | [Linked List](Linked-List/README.md) | Medium | Solved | 1 | 2026-04-22 | 2026-04-22 |
 | 334 | [Increasing Triplet Subsequence](Array/0334-increasing-triplet-subsequence/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2025-10-11 | 2025-10-11 |
@@ -215,10 +218,12 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 402 | [Remove K Digits](String/0402-remove-k-digits/README.md) | [String](String/README.md) | Medium | Solved | 2 | 2026-08-22 | 2026-08-22 |
 | 405 | [Convert a Number to Hexadecimal](Math/0405-convert-a-number-to-hexadecimal/README.md) | [Math](Math/README.md) | Easy | Solved | 1 | 2026-08-14 | 2026-08-14 |
 | 410 | [Split Array Largest Sum](Array/0410-split-array-largest-sum/README.md) | [Array](Array/README.md) | Hard | Solved | 1 | 2026-06-30 | 2026-06-30 |
+| 414 | [Third Maximum Number](Array/0414-third-maximum-number/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2026-12-24 | 2026-12-24 |
 | 424 | [Longest Repeating Character Replacement](Hash-Table/0424-longest-repeating-character-replacement/README.md) | [Hash Table](Hash-Table/README.md) | Medium | Solved | 1 | 2026-09-13 | 2026-09-13 |
 | 435 | [Non-overlapping Intervals](Array/0435-non-overlapping-intervals/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-10-15 | 2026-10-15 |
 | 438 | [Find All Anagrams in a String](Hash-Table/0438-find-all-anagrams-in-a-string/README.md) | [Hash Table](Hash-Table/README.md) | Medium | Solved | 1 | 2026-08-25 | 2026-08-25 |
 | 443 | [String Compression](Two-Pointers/0443-string-compression/README.md) | [Two Pointers](Two-Pointers/README.md) | Medium | Solved | 2 | 2025-08-06 | 2025-08-06 |
+| 448 | [Find All Numbers Disappeared in an Array](Array/0448-find-all-numbers-disappeared-in-an-array/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2026-12-23 | 2026-12-23 |
 | 451 | [Sort Characters By Frequency](Hash-Table/0451-sort-characters-by-frequency/README.md) | [Hash Table](Hash-Table/README.md) | Medium | Solved | 2 | 2025-11-11 | 2025-11-11 |
 | 452 | [Minimum Number of Arrows to Burst Balloons](Array/0452-minimum-number-of-arrows-to-burst-balloons/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-10-15 | 2026-10-15 |
 | 455 | [Assign Cookies](Array/0455-assign-cookies/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2026-10-11 | 2026-10-11 |
@@ -294,6 +299,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 1071 | [Greatest Common Divisor of Strings](Math/1071-greatest-common-divisor-of-strings/README.md) | [Math](Math/README.md) | Easy | Solved | 1 | 2025-08-21 | 2025-08-21 |
 | 1081 | [Smallest Subsequence of Distinct Characters](String/1081-smallest-subsequence-of-distinct-characters/README.md) | [String](String/README.md) | Medium | Solved | 2 | 2026-07-19 | 2026-07-19 |
 | 1110 | [Delete Nodes And Return Forest](Array/1110-delete-nodes-and-return-forest/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-02-04 | 2026-02-04 |
+| 1122 | [Relative Sort Array](Array/1122-relative-sort-array/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2026-12-23 | 2026-12-23 |
 | 1189 | [Maximum Number of Balloons](Hash-Table/1189-maximum-number-of-balloons/README.md) | [Hash Table](Hash-Table/README.md) | Easy | Solved | 1 | 2026-06-22 | 2026-06-22 |
 | 1200 | [Minimum Absolute Difference](Array/1200-minimum-absolute-difference/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2026-01-26 | 2026-01-26 |
 | 1207 | [Unique Number of Occurrences](Array/1207-unique-number-of-occurrences/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2026-03-27 | 2026-03-27 |
