@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 9 | 9 | 0 | 6 | 3 | 0 |
+| 10 | 10 | 0 | 7 | 3 | 0 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -15,6 +15,7 @@
 | 1071 | [Greatest Common Divisor of Strings](../Math/1071-greatest-common-divisor-of-strings/README.md) | Easy | Solved | 1 | c | 2025-08-21 |
 | 3370 | [Smallest Number With All Set Bits](../Math/3370-smallest-number-with-all-set-bits/README.md) | Easy | Solved | 2 | c | 2025-10-29 |
 | 3622 | [Check Divisibility by Digit Sum and Product](../Math/3622-check-divisibility-by-digit-sum-and-product/README.md) | Easy | Solved | 2 | c | 2025-07-20 |
+| 3783 | [Mirror Distance of an Integer](../Math/3783-mirror-distance-of-an-integer/README.md) | Easy | Solved | 1 | cpp | 2026-04-19 |
 | 3881 | [Direction Assignments with Exactly K Visible People](../Math/3881-direction-assignments-with-exactly-k-visible-people/README.md) | Medium | Solved | 1 | cpp | 2026-03-28 |
 | 3894 | [Traffic Signal Color](../Math/3894-traffic-signal-color/README.md) | Easy | Solved | 1 | cpp | 2026-04-11 |
 
@@ -26,6 +27,7 @@ Filed under their main topic, but they use this one too.
 | --- | --- | --- | --- | --- |
 | 2 | [Add Two Numbers](../Linked-List/0002-add-two-numbers/README.md) | Linked List | Medium | Solved |
 | 13 | [Roman to Integer](../Hash-Table/0013-roman-to-integer/README.md) | Hash Table | Easy | Solved |
+| 189 | [Rotate Array](../Array/0189-rotate-array/README.md) | Array | Medium | Solved |
 | 1248 | [Count Number of Nice Subarrays](../Array/1248-count-number-of-nice-subarrays/README.md) | Array | Medium | Solved |
 | 2110 | [Number of Smooth Descent Periods of a Stock](../Array/2110-number-of-smooth-descent-periods-of-a-stock/README.md) | Array | Medium | Solved |
 | 2348 | [Number of Zero-Filled Subarrays](../Array/2348-number-of-zero-filled-subarrays/README.md) | Array | Medium | Solved |

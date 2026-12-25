@@ -4,10 +4,11 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 1 | 0 | 1 | 0 | 0 |
+| 2 | 2 | 0 | 2 | 0 | 0 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
+| 104 | [Maximum Depth of Binary Tree](../Tree/0104-maximum-depth-of-binary-tree/README.md) | Easy | Solved | 1 | cpp | 2026-04-26 |
 | 110 | [Balanced Binary Tree](../Tree/0110-balanced-binary-tree/README.md) | Easy | Solved | 1 | cpp | 2026-02-08 |
 
 ## Also tagged Tree

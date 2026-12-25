@@ -2499,6 +2499,281 @@
       "submissions": [
         {"id":1980140804,"status":"Accepted","lang":"cpp","timestamp":1776350826,"runtime":"242 ms","memory":"212.2 MB"}
       ]
+    },
+    "mirror-distance-of-an-integer": {
+      "id": "3783",
+      "title": "Mirror Distance of an Integer",
+      "slug": "mirror-distance-of-an-integer",
+      "difficulty": "Easy",
+      "tags": ["Math"],
+      "topic": "Math",
+      "dir": "Math/3783-mirror-distance-of-an-integer",
+      "first_attempt_at": 1776544618,
+      "last_attempt_at": 1776544618,
+      "solved_at": 1776544618,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":1982067992,"status":"Accepted","lang":"cpp","timestamp":1776544618,"runtime":"0 ms","memory":"8.4 MB"}
+      },
+      "submissions": [
+        {"id":1982067992,"status":"Accepted","lang":"cpp","timestamp":1776544618,"runtime":"0 ms","memory":"8.4 MB"}
+      ]
+    },
+    "minimize-hamming-distance-after-swap-operations": {
+      "id": "1722",
+      "title": "Minimize Hamming Distance After Swap Operations",
+      "slug": "minimize-hamming-distance-after-swap-operations",
+      "difficulty": "Medium",
+      "tags": ["Array","Depth-First Search","Union-Find"],
+      "topic": "Array",
+      "dir": "Array/1722-minimize-hamming-distance-after-swap-operations",
+      "first_attempt_at": 1776803611,
+      "last_attempt_at": 1776803611,
+      "solved_at": 1776803611,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":1984818985,"status":"Accepted","lang":"cpp","timestamp":1776803611,"runtime":"167 ms","memory":"153.9 MB"}
+      },
+      "submissions": [
+        {"id":1984818985,"status":"Accepted","lang":"cpp","timestamp":1776803611,"runtime":"167 ms","memory":"153.9 MB"}
+      ]
+    },
+    "words-within-two-edits-of-dictionary": {
+      "id": "2452",
+      "title": "Words Within Two Edits of Dictionary",
+      "slug": "words-within-two-edits-of-dictionary",
+      "difficulty": "Medium",
+      "tags": ["Array","String","Trie"],
+      "topic": "Array",
+      "dir": "Array/2452-words-within-two-edits-of-dictionary",
+      "first_attempt_at": 1776852117,
+      "last_attempt_at": 1776852117,
+      "solved_at": 1776852117,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":1985217770,"status":"Accepted","lang":"cpp","timestamp":1776852117,"runtime":"4 ms","memory":"12.4 MB"}
+      },
+      "submissions": [
+        {"id":1985217770,"status":"Accepted","lang":"cpp","timestamp":1776852117,"runtime":"4 ms","memory":"12.4 MB"}
+      ]
+    },
+    "delete-the-middle-node-of-a-linked-list": {
+      "id": "2095",
+      "title": "Delete the Middle Node of a Linked List",
+      "slug": "delete-the-middle-node-of-a-linked-list",
+      "difficulty": "Medium",
+      "tags": ["Linked List","Two Pointers"],
+      "topic": "Linked List",
+      "dir": "Linked-List/2095-delete-the-middle-node-of-a-linked-list",
+      "first_attempt_at": 1776852599,
+      "last_attempt_at": 1781527640,
+      "solved_at": 1776852599,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2033943054,"status":"Accepted","lang":"cpp","timestamp":1781527640,"runtime":"2 ms","memory":"312 MB"}
+      },
+      "submissions": [
+        {"id":1985222867,"status":"Accepted","lang":"cpp","timestamp":1776852599,"runtime":null,"memory":null},
+        {"id":2033943054,"status":"Accepted","lang":"cpp","timestamp":1781527640,"runtime":"2 ms","memory":"312 MB"}
+      ]
+    },
+    "odd-even-linked-list": {
+      "id": "328",
+      "title": "Odd Even Linked List",
+      "slug": "odd-even-linked-list",
+      "difficulty": "Medium",
+      "tags": ["Linked List"],
+      "topic": "Linked List",
+      "dir": "Linked-List/0328-odd-even-linked-list",
+      "first_attempt_at": 1776853103,
+      "last_attempt_at": 1776853103,
+      "solved_at": 1776853103,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":1985228239,"status":"Accepted","lang":"cpp","timestamp":1776853103,"runtime":"0 ms","memory":"15.5 MB"}
+      },
+      "submissions": [
+        {"id":1985228239,"status":"Accepted","lang":"cpp","timestamp":1776853103,"runtime":"0 ms","memory":"15.5 MB"}
+      ]
+    },
+    "sum-of-distances": {
+      "id": "2615",
+      "title": "Sum of Distances",
+      "slug": "sum-of-distances",
+      "difficulty": "Medium",
+      "tags": ["Array","Hash Table","Prefix Sum"],
+      "topic": "Array",
+      "dir": "Array/2615-sum-of-distances",
+      "first_attempt_at": 1776978530,
+      "last_attempt_at": 1776978530,
+      "solved_at": 1776978530,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":1986520527,"status":"Accepted","lang":"cpp","timestamp":1776978530,"runtime":"43 ms","memory":"109.7 MB"}
+      },
+      "submissions": [
+        {"id":1986520527,"status":"Accepted","lang":"cpp","timestamp":1776978530,"runtime":"43 ms","memory":"109.7 MB"}
+      ]
+    },
+    "reverse-linked-list": {
+      "id": "206",
+      "title": "Reverse Linked List",
+      "slug": "reverse-linked-list",
+      "difficulty": "Easy",
+      "tags": ["Linked List","Recursion"],
+      "topic": "Linked List",
+      "dir": "Linked-List/0206-reverse-linked-list",
+      "first_attempt_at": 1777015002,
+      "last_attempt_at": 1783441655,
+      "solved_at": 1777015002,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2059538686,"status":"Accepted","lang":"cpp","timestamp":1783441655,"runtime":"0 ms","memory":"13.6 MB"}
+      },
+      "submissions": [
+        {"id":1986793426,"status":"Accepted","lang":"cpp","timestamp":1777015002,"runtime":null,"memory":null},
+        {"id":2059538686,"status":"Accepted","lang":"cpp","timestamp":1783441655,"runtime":"0 ms","memory":"13.6 MB"}
+      ]
+    },
+    "maximum-twin-sum-of-a-linked-list": {
+      "id": "2130",
+      "title": "Maximum Twin Sum of a Linked List",
+      "slug": "maximum-twin-sum-of-a-linked-list",
+      "difficulty": "Medium",
+      "tags": ["Linked List","Two Pointers","Stack"],
+      "topic": "Linked List",
+      "dir": "Linked-List/2130-maximum-twin-sum-of-a-linked-list",
+      "first_attempt_at": 1777016604,
+      "last_attempt_at": 1781453862,
+      "solved_at": 1777016604,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2033004748,"status":"Accepted","lang":"cpp","timestamp":1781453862,"runtime":"7 ms","memory":"138.3 MB"}
+      },
+      "submissions": [
+        {"id":1986810055,"status":"Accepted","lang":"cpp","timestamp":1777016604,"runtime":null,"memory":null},
+        {"id":2033004748,"status":"Accepted","lang":"cpp","timestamp":1781453862,"runtime":"7 ms","memory":"138.3 MB"}
+      ]
+    },
+    "furthest-point-from-origin": {
+      "id": "2833",
+      "title": "Furthest Point From Origin",
+      "slug": "furthest-point-from-origin",
+      "difficulty": "Easy",
+      "tags": ["String","Counting"],
+      "topic": "String",
+      "dir": "String/2833-furthest-point-from-origin",
+      "first_attempt_at": 1777016998,
+      "last_attempt_at": 1777016998,
+      "solved_at": 1777016998,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":1986813730,"status":"Accepted","lang":"cpp","timestamp":1777016998,"runtime":"1 ms","memory":"9.1 MB"}
+      },
+      "submissions": [
+        {"id":1986813730,"status":"Accepted","lang":"cpp","timestamp":1777016998,"runtime":"1 ms","memory":"9.1 MB"}
+      ]
+    },
+    "maximum-depth-of-binary-tree": {
+      "id": "104",
+      "title": "Maximum Depth of Binary Tree",
+      "slug": "maximum-depth-of-binary-tree",
+      "difficulty": "Easy",
+      "tags": ["Tree","Depth-First Search","Breadth-First Search","Binary Tree"],
+      "topic": "Tree",
+      "dir": "Tree/0104-maximum-depth-of-binary-tree",
+      "first_attempt_at": 1777191897,
+      "last_attempt_at": 1777191897,
+      "solved_at": 1777191897,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":1988472162,"status":"Accepted","lang":"cpp","timestamp":1777191897,"runtime":"0 ms","memory":"19 MB"}
+      },
+      "submissions": [
+        {"id":1988472162,"status":"Accepted","lang":"cpp","timestamp":1777191897,"runtime":"0 ms","memory":"19 MB"}
+      ]
+    },
+    "check-if-array-is-sorted-and-rotated": {
+      "id": "1752",
+      "title": "Check if Array Is Sorted and Rotated",
+      "slug": "check-if-array-is-sorted-and-rotated",
+      "difficulty": "Easy",
+      "tags": ["Array"],
+      "topic": "Array",
+      "dir": "Array/1752-check-if-array-is-sorted-and-rotated",
+      "first_attempt_at": 1779093693,
+      "last_attempt_at": 1779527797,
+      "solved_at": 1779093693,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2010598841,"status":"Accepted","lang":"cpp","timestamp":1779527797,"runtime":"0 ms","memory":"11.3 MB"}
+      },
+      "submissions": [
+        {"id":2006218159,"status":"Accepted","lang":"cpp","timestamp":1779093693,"runtime":null,"memory":null},
+        {"id":2010598841,"status":"Accepted","lang":"cpp","timestamp":1779527797,"runtime":"0 ms","memory":"11.3 MB"}
+      ]
+    },
+    "find-the-length-of-the-longest-common-prefix": {
+      "id": "3043",
+      "title": "Find the Length of the Longest Common Prefix",
+      "slug": "find-the-length-of-the-longest-common-prefix",
+      "difficulty": "Medium",
+      "tags": ["Array","Hash Table","String","Trie"],
+      "topic": "Array",
+      "dir": "Array/3043-find-the-length-of-the-longest-common-prefix",
+      "first_attempt_at": 1779372044,
+      "last_attempt_at": 1779372044,
+      "solved_at": 1779372044,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2009086670,"status":"Accepted","lang":"cpp","timestamp":1779372044,"runtime":"337 ms","memory":"152.9 MB"}
+      },
+      "submissions": [
+        {"id":2009086670,"status":"Accepted","lang":"cpp","timestamp":1779372044,"runtime":"337 ms","memory":"152.9 MB"}
+      ]
+    },
+    "remove-duplicates-from-sorted-array": {
+      "id": "26",
+      "title": "Remove Duplicates from Sorted Array",
+      "slug": "remove-duplicates-from-sorted-array",
+      "difficulty": "Easy",
+      "tags": ["Array","Two Pointers"],
+      "topic": "Array",
+      "dir": "Array/0026-remove-duplicates-from-sorted-array",
+      "first_attempt_at": 1779529842,
+      "last_attempt_at": 1788676221,
+      "solved_at": 1779529842,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2132532480,"status":"Accepted","lang":"cpp","timestamp":1788676221,"runtime":"0 ms","memory":"22.7 MB"}
+      },
+      "submissions": [
+        {"id":2010623811,"status":"Accepted","lang":"cpp","timestamp":1779529842,"runtime":null,"memory":null},
+        {"id":2132532480,"status":"Accepted","lang":"cpp","timestamp":1788676221,"runtime":"0 ms","memory":"22.7 MB"}
+      ]
+    },
+    "rotate-array": {
+      "id": "189",
+      "title": "Rotate Array",
+      "slug": "rotate-array",
+      "difficulty": "Medium",
+      "tags": ["Array","Math","Two Pointers"],
+      "topic": "Array",
+      "dir": "Array/0189-rotate-array",
+      "first_attempt_at": 1779530024,
+      "last_attempt_at": 1779530024,
+      "solved_at": 1779530024,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2010626014,"status":"Accepted","lang":"cpp","timestamp":1779530024,"runtime":"0 ms","memory":"30.6 MB"}
+      },
+      "submissions": [
+        {"id":2010626014,"status":"Accepted","lang":"cpp","timestamp":1779530024,"runtime":"0 ms","memory":"30.6 MB"}
+      ]
+    },
+    "max-consecutive-ones": {
+      "id": "485",
+      "title": "Max Consecutive Ones",
+      "slug": "max-consecutive-ones",
+      "difficulty": "Easy",
+      "tags": ["Array"],
+      "topic": "Array",
+      "dir": "Array/0485-max-consecutive-ones",
+      "first_attempt_at": 1779530545,
+      "last_attempt_at": 1779530545,
+      "solved_at": 1779530545,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2010632680,"status":"Accepted","lang":"cpp","timestamp":1779530545,"runtime":"0 ms","memory":"50.3 MB"}
+      },
+      "submissions": [
+        {"id":2010632680,"status":"Accepted","lang":"cpp","timestamp":1779530545,"runtime":"0 ms","memory":"50.3 MB"}
+      ]
     }
   }
 }

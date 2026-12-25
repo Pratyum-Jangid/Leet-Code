@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 14 | 14 | 0 | 6 | 7 | 1 |
+| 15 | 15 | 0 | 7 | 7 | 1 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -19,6 +19,7 @@
 | 2264 | [Largest 3-Same-Digit Number in String](../String/2264-largest-3-same-digit-number-in-string/README.md) | Easy | Solved | 1 | cpp | 2026-03-28 |
 | 2390 | [Removing Stars From a String](../String/2390-removing-stars-from-a-string/README.md) | Medium | Solved | 1 | cpp | 2026-04-06 |
 | 2609 | [Find the Longest Balanced Substring of a Binary String](../String/2609-find-the-longest-balanced-substring-of-a-binary-string/README.md) | Easy | Solved | 1 | c | 2025-08-02 |
+| 2833 | [Furthest Point From Origin](../String/2833-furthest-point-from-origin/README.md) | Easy | Solved | 1 | cpp | 2026-04-24 |
 | 2839 | [Check if Strings Can be Made Equal With Operations I](../String/2839-check-if-strings-can-be-made-equal-with-operations-i/README.md) | Easy | Solved | 1 | cpp | 2026-03-29 |
 | 3582 | [Generate Tag for Video Caption](../String/3582-generate-tag-for-video-caption/README.md) | Easy | Solved | 1 | c | 2025-08-09 |
 | 3707 | [Equal Score Substrings](../String/3707-equal-score-substrings/README.md) | Easy | Solved | 1 | c | 2025-10-11 |
@@ -45,7 +46,9 @@ Filed under their main topic, but they use this one too.
 | 1657 | [Determine if Two Strings Are Close](../Hash-Table/1657-determine-if-two-strings-are-close/README.md) | Hash Table | Medium | Solved |
 | 1768 | [Merge Strings Alternately](../Two-Pointers/1768-merge-strings-alternately/README.md) | Two Pointers | Easy | Solved |
 | 2343 | [Query Kth Smallest Trimmed Number](../Array/2343-query-kth-smallest-trimmed-number/README.md) | Array | Medium | Solved |
+| 2452 | [Words Within Two Edits of Dictionary](../Array/2452-words-within-two-edits-of-dictionary/README.md) | Array | Medium | Solved |
 | 2515 | [Shortest Distance to Target String in a Circular Array](../Array/2515-shortest-distance-to-target-string-in-a-circular-array/README.md) | Array | Easy | Solved |
+| 3043 | [Find the Length of the Longest Common Prefix](../Array/3043-find-the-length-of-the-longest-common-prefix/README.md) | Array | Medium | Solved |
 | 3137 | [Minimum Number of Operations to Make Word K-Periodic](../Hash-Table/3137-minimum-number-of-operations-to-make-word-k-periodic/README.md) | Hash Table | Medium | Solved |
 | 3889 | [Mirror Frequency Distance](../Hash-Table/3889-mirror-frequency-distance/README.md) | Hash Table | Medium | Solved |
 | 3894 | [Traffic Signal Color](../Math/3894-traffic-signal-color/README.md) | Math | Easy | Solved |
