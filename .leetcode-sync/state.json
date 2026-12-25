@@ -1133,6 +1133,283 @@
         {"id":1897477841,"status":"Accepted","lang":"cpp","timestamp":1769424089,"runtime":null,"memory":null},
         {"id":1945396169,"status":"Accepted","lang":"cpp","timestamp":1773257635,"runtime":"0 ms","memory":"9.2 MB"}
       ]
+    },
+    "minimum-absolute-difference": {
+      "id": "1200",
+      "title": "Minimum Absolute Difference",
+      "slug": "minimum-absolute-difference",
+      "difficulty": "Easy",
+      "tags": ["Array","Sorting"],
+      "topic": "Array",
+      "dir": "Array/1200-minimum-absolute-difference",
+      "first_attempt_at": 1769425373,
+      "last_attempt_at": 1769425373,
+      "solved_at": 1769425373,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":1897497098,"status":"Accepted","lang":"cpp","timestamp":1769425373,"runtime":"19 ms","memory":"36.5 MB"}
+      },
+      "submissions": [
+        {"id":1897497098,"status":"Accepted","lang":"cpp","timestamp":1769425373,"runtime":"19 ms","memory":"36.5 MB"}
+      ]
+    },
+    "permutations": {
+      "id": "46",
+      "title": "Permutations",
+      "slug": "permutations",
+      "difficulty": "Medium",
+      "tags": ["Array","Backtracking"],
+      "topic": "Array",
+      "dir": "Array/0046-permutations",
+      "first_attempt_at": 1769486419,
+      "last_attempt_at": 1769486419,
+      "solved_at": 1769486419,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":1898265286,"status":"Accepted","lang":"cpp","timestamp":1769486419,"runtime":"0 ms","memory":"10.9 MB"}
+      },
+      "submissions": [
+        {"id":1898265286,"status":"Accepted","lang":"cpp","timestamp":1769486419,"runtime":"0 ms","memory":"10.9 MB"}
+      ]
+    },
+    "permutations-ii": {
+      "id": "47",
+      "title": "Permutations II",
+      "slug": "permutations-ii",
+      "difficulty": "Medium",
+      "tags": ["Array","Backtracking","Sorting"],
+      "topic": "Array",
+      "dir": "Array/0047-permutations-ii",
+      "first_attempt_at": 1769496553,
+      "last_attempt_at": 1786298090,
+      "solved_at": 1769496553,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2100691928,"status":"Accepted","lang":"cpp","timestamp":1786298090,"runtime":"7 ms","memory":"15.7 MB"}
+      },
+      "submissions": [
+        {"id":1898298573,"status":"Accepted","lang":"cpp","timestamp":1769496553,"runtime":null,"memory":null},
+        {"id":1901227929,"status":"Accepted","lang":"cpp","timestamp":1769708625,"runtime":null,"memory":null},
+        {"id":2100691928,"status":"Accepted","lang":"cpp","timestamp":1786298090,"runtime":"7 ms","memory":"15.7 MB"}
+      ]
+    },
+    "minimum-cost-path-with-edge-reversals": {
+      "id": "3650",
+      "title": "Minimum Cost Path with Edge Reversals",
+      "slug": "minimum-cost-path-with-edge-reversals",
+      "difficulty": "Medium",
+      "tags": ["Graph Theory","Heap (Priority Queue)","Shortest Path"],
+      "topic": "Graph Theory",
+      "dir": "Graph-Theory/3650-minimum-cost-path-with-edge-reversals",
+      "first_attempt_at": 1769521099,
+      "last_attempt_at": 1769521099,
+      "solved_at": 1769521099,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":1898621023,"status":"Accepted","lang":"cpp","timestamp":1769521099,"runtime":"290 ms","memory":"317 MB"}
+      },
+      "submissions": [
+        {"id":1898621023,"status":"Accepted","lang":"cpp","timestamp":1769521099,"runtime":"290 ms","memory":"317 MB"}
+      ]
+    },
+    "divide-an-array-into-subarrays-with-minimum-cost-i": {
+      "id": "3010",
+      "title": "Divide an Array Into Subarrays With Minimum Cost I",
+      "slug": "divide-an-array-into-subarrays-with-minimum-cost-i",
+      "difficulty": "Easy",
+      "tags": ["Array","Sorting","Enumeration"],
+      "topic": "Array",
+      "dir": "Array/3010-divide-an-array-into-subarrays-with-minimum-cost-i",
+      "first_attempt_at": 1769957866,
+      "last_attempt_at": 1769957866,
+      "solved_at": 1769957866,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":1904463424,"status":"Accepted","lang":"cpp","timestamp":1769957866,"runtime":"0 ms","memory":"30.5 MB"}
+      },
+      "submissions": [
+        {"id":1904463424,"status":"Accepted","lang":"cpp","timestamp":1769957866,"runtime":"0 ms","memory":"30.5 MB"}
+      ]
+    },
+    "divide-an-array-into-subarrays-with-minimum-cost-ii": {
+      "id": "3013",
+      "title": "Divide an Array Into Subarrays With Minimum Cost II",
+      "slug": "divide-an-array-into-subarrays-with-minimum-cost-ii",
+      "difficulty": "Hard",
+      "tags": ["Array","Hash Table","Sliding Window","Heap (Priority Queue)"],
+      "topic": "Array",
+      "dir": "Array/3013-divide-an-array-into-subarrays-with-minimum-cost-ii",
+      "first_attempt_at": 1770045719,
+      "last_attempt_at": 1770045751,
+      "solved_at": 1770045719,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":1905593959,"status":"Accepted","lang":"cpp","timestamp":1770045751,"runtime":"491 ms","memory":"180.8 MB"}
+      },
+      "submissions": [
+        {"id":1905593390,"status":"Accepted","lang":"cpp","timestamp":1770045719,"runtime":null,"memory":null},
+        {"id":1905593959,"status":"Accepted","lang":"cpp","timestamp":1770045751,"runtime":"491 ms","memory":"180.8 MB"}
+      ]
+    },
+    "trionic-array-i": {
+      "id": "3637",
+      "title": "Trionic Array I",
+      "slug": "trionic-array-i",
+      "difficulty": "Easy",
+      "tags": ["Array"],
+      "topic": "Array",
+      "dir": "Array/3637-trionic-array-i",
+      "first_attempt_at": 1770127569,
+      "last_attempt_at": 1770127569,
+      "solved_at": 1770127569,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":1906772458,"status":"Accepted","lang":"cpp","timestamp":1770127569,"runtime":"0 ms","memory":"27.7 MB"}
+      },
+      "submissions": [
+        {"id":1906772458,"status":"Accepted","lang":"cpp","timestamp":1770127569,"runtime":"0 ms","memory":"27.7 MB"}
+      ]
+    },
+    "dungeon-game": {
+      "id": "174",
+      "title": "Dungeon Game",
+      "slug": "dungeon-game",
+      "difficulty": "Hard",
+      "tags": ["Array","Dynamic Programming","Matrix"],
+      "topic": "Array",
+      "dir": "Array/0174-dungeon-game",
+      "first_attempt_at": 1770131018,
+      "last_attempt_at": 1770131018,
+      "solved_at": 1770131018,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":1906839972,"status":"Accepted","lang":"cpp","timestamp":1770131018,"runtime":"0 ms","memory":"13.1 MB"}
+      },
+      "submissions": [
+        {"id":1906839972,"status":"Accepted","lang":"cpp","timestamp":1770131018,"runtime":"0 ms","memory":"13.1 MB"}
+      ]
+    },
+    "delete-nodes-and-return-forest": {
+      "id": "1110",
+      "title": "Delete Nodes And Return Forest",
+      "slug": "delete-nodes-and-return-forest",
+      "difficulty": "Medium",
+      "tags": ["Array","Hash Table","Tree","Depth-First Search","Binary Tree"],
+      "topic": "Array",
+      "dir": "Array/1110-delete-nodes-and-return-forest",
+      "first_attempt_at": 1770214417,
+      "last_attempt_at": 1770214417,
+      "solved_at": 1770214417,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":1908002542,"status":"Accepted","lang":"cpp","timestamp":1770214417,"runtime":"7 ms","memory":"26.5 MB"}
+      },
+      "submissions": [
+        {"id":1908002542,"status":"Accepted","lang":"cpp","timestamp":1770214417,"runtime":"7 ms","memory":"26.5 MB"}
+      ]
+    },
+    "transformed-array": {
+      "id": "3379",
+      "title": "Transformed Array",
+      "slug": "transformed-array",
+      "difficulty": "Easy",
+      "tags": ["Array","Simulation"],
+      "topic": "Array",
+      "dir": "Array/3379-transformed-array",
+      "first_attempt_at": 1770316237,
+      "last_attempt_at": 1770316250,
+      "solved_at": 1770316237,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":1909487529,"status":"Accepted","lang":"cpp","timestamp":1770316250,"runtime":"4 ms","memory":"25.8 MB"}
+      },
+      "submissions": [
+        {"id":1909487267,"status":"Accepted","lang":"cpp","timestamp":1770316237,"runtime":null,"memory":null},
+        {"id":1909487365,"status":"Accepted","lang":"cpp","timestamp":1770316242,"runtime":null,"memory":null},
+        {"id":1909487529,"status":"Accepted","lang":"cpp","timestamp":1770316250,"runtime":"4 ms","memory":"25.8 MB"}
+      ]
+    },
+    "minimum-removals-to-balance-array": {
+      "id": "3634",
+      "title": "Minimum Removals to Balance Array",
+      "slug": "minimum-removals-to-balance-array",
+      "difficulty": "Medium",
+      "tags": ["Array","Binary Search","Sliding Window","Sorting"],
+      "topic": "Array",
+      "dir": "Array/3634-minimum-removals-to-balance-array",
+      "first_attempt_at": 1770356810,
+      "last_attempt_at": 1770356810,
+      "solved_at": 1770356810,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":1909883152,"status":"Accepted","lang":"cpp","timestamp":1770356810,"runtime":"31 ms","memory":"105.2 MB"}
+      },
+      "submissions": [
+        {"id":1909883152,"status":"Accepted","lang":"cpp","timestamp":1770356810,"runtime":"31 ms","memory":"105.2 MB"}
+      ]
+    },
+    "balanced-binary-tree": {
+      "id": "110",
+      "title": "Balanced Binary Tree",
+      "slug": "balanced-binary-tree",
+      "difficulty": "Easy",
+      "tags": ["Tree","Depth-First Search","Binary Tree"],
+      "topic": "Tree",
+      "dir": "Tree/0110-balanced-binary-tree",
+      "first_attempt_at": 1770527930,
+      "last_attempt_at": 1770527930,
+      "solved_at": 1770527930,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":1912065220,"status":"Accepted","lang":"cpp","timestamp":1770527930,"runtime":"0 ms","memory":"23.1 MB"}
+      },
+      "submissions": [
+        {"id":1912065220,"status":"Accepted","lang":"cpp","timestamp":1770527930,"runtime":"0 ms","memory":"23.1 MB"}
+      ]
+    },
+    "count-dominant-indices": {
+      "id": "3833",
+      "title": "Count Dominant Indices",
+      "slug": "count-dominant-indices",
+      "difficulty": "Easy",
+      "tags": ["Array","Enumeration"],
+      "topic": "Array",
+      "dir": "Array/3833-count-dominant-indices",
+      "first_attempt_at": 1770528696,
+      "last_attempt_at": 1770528696,
+      "solved_at": 1770528696,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":1912076214,"status":"Accepted","lang":"cpp","timestamp":1770528696,"runtime":"1 ms","memory":"32.2 MB"}
+      },
+      "submissions": [
+        {"id":1912076214,"status":"Accepted","lang":"cpp","timestamp":1770528696,"runtime":"1 ms","memory":"32.2 MB"}
+      ]
+    },
+    "merge-adjacent-equal-elements": {
+      "id": "3834",
+      "title": "Merge Adjacent Equal Elements",
+      "slug": "merge-adjacent-equal-elements",
+      "difficulty": "Medium",
+      "tags": ["Array","Stack","Simulation"],
+      "topic": "Array",
+      "dir": "Array/3834-merge-adjacent-equal-elements",
+      "first_attempt_at": 1770530974,
+      "last_attempt_at": 1770530974,
+      "solved_at": 1770530974,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":1912110734,"status":"Accepted","lang":"cpp","timestamp":1770530974,"runtime":"24 ms","memory":"199.2 MB"}
+      },
+      "submissions": [
+        {"id":1912110734,"status":"Accepted","lang":"cpp","timestamp":1770530974,"runtime":"24 ms","memory":"199.2 MB"}
+      ]
+    },
+    "move-zeroes": {
+      "id": "283",
+      "title": "Move Zeroes",
+      "slug": "move-zeroes",
+      "difficulty": "Easy",
+      "tags": ["Array","Two Pointers"],
+      "topic": "Array",
+      "dir": "Array/0283-move-zeroes",
+      "first_attempt_at": 1773068749,
+      "last_attempt_at": 1788675790,
+      "solved_at": 1773068749,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2132525382,"status":"Accepted","lang":"cpp","timestamp":1788675790,"runtime":"0 ms","memory":"23.8 MB"}
+      },
+      "submissions": [
+        {"id":1942974279,"status":"Accepted","lang":"cpp","timestamp":1773068749,"runtime":null,"memory":null},
+        {"id":2010627524,"status":"Accepted","lang":"cpp","timestamp":1779530139,"runtime":null,"memory":null},
+        {"id":2132525382,"status":"Accepted","lang":"cpp","timestamp":1788675790,"runtime":"0 ms","memory":"23.8 MB"}
+      ]
     }
   }
 }
