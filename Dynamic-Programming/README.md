@@ -19,7 +19,9 @@ Filed under their main topic, but they use this one too.
 | --- | --- | --- | --- | --- |
 | 5 | [Longest Palindromic Substring](../Two-Pointers/0005-longest-palindromic-substring/README.md) | Two Pointers | Medium | Solved |
 | 22 | [Generate Parentheses](../String/0022-generate-parentheses/README.md) | String | Medium | Solved |
+| 42 | [Trapping Rain Water](../Array/0042-trapping-rain-water/README.md) | Array | Hard | Solved |
 | 53 | [Maximum Subarray](../Array/0053-maximum-subarray/README.md) | Array | Medium | Solved |
+| 85 | [Maximal Rectangle](../Array/0085-maximal-rectangle/README.md) | Array | Hard | Solved |
 | 97 | [Interleaving String](../String/0097-interleaving-string/README.md) | String | Medium | Solved |
 | 118 | [Pascal's Triangle](../Array/0118-pascals-triangle/README.md) | Array | Easy | Solved |
 | 121 | [Best Time to Buy and Sell Stock](../Array/0121-best-time-to-buy-and-sell-stock/README.md) | Array | Easy | Solved |
@@ -34,6 +36,7 @@ Filed under their main topic, but they use this one too.
 | 907 | [Sum of Subarray Minimums](../Array/0907-sum-of-subarray-minimums/README.md) | Array | Medium | Solved |
 | 1493 | [Longest Subarray of 1's After Deleting One Element](../Array/1493-longest-subarray-of-1s-after-deleting-one-element/README.md) | Array | Medium | Solved |
 | 1526 | [Minimum Number of Increments on Subarrays to Form a Target Array](../Array/1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array/README.md) | Array | Hard | Solved |
+| 1872 | [Stone Game VIII](../Array/1872-stone-game-viii/README.md) | Array | Hard | Solved |
 | 2110 | [Number of Smooth Descent Periods of a Stock](../Array/2110-number-of-smooth-descent-periods-of-a-stock/README.md) | Array | Medium | Solved |
 | 3302 | [Find the Lexicographically Smallest Valid Sequence](../Two-Pointers/3302-find-the-lexicographically-smallest-valid-sequence/README.md) | Two Pointers | Medium | Solved |
 | 3751 | [Total Waviness of Numbers in Range I](../Math/3751-total-waviness-of-numbers-in-range-i/README.md) | Math | Medium | Solved |

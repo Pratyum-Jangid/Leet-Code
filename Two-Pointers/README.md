@@ -30,6 +30,7 @@ Filed under their main topic, but they use this one too.
 | 19 | [Remove Nth Node From End of List](../Linked-List/0019-remove-nth-node-from-end-of-list/README.md) | Linked List | Medium | Solved |
 | 26 | [Remove Duplicates from Sorted Array](../Array/0026-remove-duplicates-from-sorted-array/README.md) | Array | Easy | Solved |
 | 31 | [Next Permutation](../Array/0031-next-permutation/README.md) | Array | Medium | Solved |
+| 42 | [Trapping Rain Water](../Array/0042-trapping-rain-water/README.md) | Array | Hard | Solved |
 | 61 | [Rotate List](../Linked-List/0061-rotate-list/README.md) | Linked List | Medium | Solved |
 | 75 | [Sort Colors](../Array/0075-sort-colors/README.md) | Array | Medium | Solved |
 | 88 | [Merge Sorted Array](../Array/0088-merge-sorted-array/README.md) | Array | Easy | Solved |
@@ -49,6 +50,7 @@ Filed under their main topic, but they use this one too.
 | 2130 | [Maximum Twin Sum of a Linked List](../Linked-List/2130-maximum-twin-sum-of-a-linked-list/README.md) | Linked List | Medium | Solved |
 | 2149 | [Rearrange Array Elements by Sign](../Array/2149-rearrange-array-elements-by-sign/README.md) | Array | Medium | Solved |
 | 2161 | [Partition Array According to Given Pivot](../Array/2161-partition-array-according-to-given-pivot/README.md) | Array | Medium | Solved |
+| 3069 | [Distribute Elements Into Two Arrays I](../Array/3069-distribute-elements-into-two-arrays-i/README.md) | Array | Easy | Solved |
 | 3633 | [Earliest Finish Time for Land and Water Rides I](../Array/3633-earliest-finish-time-for-land-and-water-rides-i/README.md) | Array | Easy | Solved |
 | 3867 | [Sum of GCD of Formed Pairs](../Array/3867-sum-of-gcd-of-formed-pairs/README.md) | Array | Medium | Solved |
 | 3896 | [Minimum Operations to Transform Array into Alternating Prime](../Array/3896-minimum-operations-to-transform-array-into-alternating-prime/README.md) | Array | Medium | Solved |

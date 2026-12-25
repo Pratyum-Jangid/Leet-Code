@@ -20,5 +20,6 @@ Filed under their main topic, but they use this one too.
 | 225 | [Implement Stack using Queues](../Stack/0225-implement-stack-using-queues/README.md) | Stack | Easy | Solved |
 | 232 | [Implement Queue using Stacks](../Stack/0232-implement-queue-using-stacks/README.md) | Stack | Easy | Solved |
 | 355 | [Design Twitter](../Hash-Table/0355-design-twitter/README.md) | Hash Table | Medium | Solved |
+| 622 | [Design Circular Queue](../Array/0622-design-circular-queue/README.md) | Array | Medium | Solved |
 | 1472 | [Design Browser History](../Array/1472-design-browser-history/README.md) | Array | Medium | Solved |
 | 3709 | [Design Exam Scores Tracker](../Array/3709-design-exam-scores-tracker/README.md) | Array | Medium | Solved |

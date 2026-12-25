@@ -51,6 +51,7 @@ Filed under their main topic, but they use this one too.
 | 877 | [Stone Game](../Array/0877-stone-game/README.md) | Array | Medium | Solved |
 | 908 | [Smallest Range I](../Array/0908-smallest-range-i/README.md) | Array | Easy | Solved |
 | 1248 | [Count Number of Nice Subarrays](../Array/1248-count-number-of-nice-subarrays/README.md) | Array | Medium | Solved |
+| 1872 | [Stone Game VIII](../Array/1872-stone-game-viii/README.md) | Array | Hard | Solved |
 | 1979 | [Find Greatest Common Divisor of Array](../Array/1979-find-greatest-common-divisor-of-array/README.md) | Array | Easy | Solved |
 | 2110 | [Number of Smooth Descent Periods of a Stock](../Array/2110-number-of-smooth-descent-periods-of-a-stock/README.md) | Array | Medium | Solved |
 | 2348 | [Number of Zero-Filled Subarrays](../Array/2348-number-of-zero-filled-subarrays/README.md) | Array | Medium | Solved |

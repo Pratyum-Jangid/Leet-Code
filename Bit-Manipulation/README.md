@@ -29,6 +29,7 @@ Filed under their main topic, but they use this one too.
 | 832 | [Flipping an Image](../Array/0832-flipping-an-image/README.md) | Array | Easy | Solved |
 | 1018 | [Binary Prefix Divisible By 5](../Array/1018-binary-prefix-divisible-by-5/README.md) | Array | Easy | Solved |
 | 1342 | [Number of Steps to Reduce a Number to Zero](../Math/1342-number-of-steps-to-reduce-a-number-to-zero/README.md) | Math | Easy | Solved |
+| 1386 | [Cinema Seat Allocation](../Array/1386-cinema-seat-allocation/README.md) | Array | Medium | Solved |
 | 1720 | [Decode XORed Array](../Array/1720-decode-xored-array/README.md) | Array | Easy | Solved |
 | 2351 | [First Letter to Appear Twice](../Hash-Table/2351-first-letter-to-appear-twice/README.md) | Hash Table | Easy | Solved |
 | 2438 | [Range Product Queries of Powers](../Array/2438-range-product-queries-of-powers/README.md) | Array | Medium | Solved |

@@ -5229,6 +5229,282 @@
       "submissions": [
         {"id":2111552932,"status":"Accepted","lang":"cpp","timestamp":1787064167,"runtime":"0 ms","memory":"28.9 MB"}
       ]
+    },
+    "make-the-string-great": {
+      "id": "1544",
+      "title": "Make The String Great",
+      "slug": "make-the-string-great",
+      "difficulty": "Easy",
+      "tags": ["String","Stack"],
+      "topic": "String",
+      "dir": "String/1544-make-the-string-great",
+      "first_attempt_at": 1787065481,
+      "last_attempt_at": 1787065481,
+      "solved_at": 1787065481,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2111579567,"status":"Accepted","lang":"cpp","timestamp":1787065481,"runtime":"0 ms","memory":"9.7 MB"}
+      },
+      "submissions": [
+        {"id":2111579567,"status":"Accepted","lang":"cpp","timestamp":1787065481,"runtime":"0 ms","memory":"9.7 MB"}
+      ]
+    },
+    "remove-all-adjacent-duplicates-in-string": {
+      "id": "1047",
+      "title": "Remove All Adjacent Duplicates In String",
+      "slug": "remove-all-adjacent-duplicates-in-string",
+      "difficulty": "Easy",
+      "tags": ["String","Stack"],
+      "topic": "String",
+      "dir": "String/1047-remove-all-adjacent-duplicates-in-string",
+      "first_attempt_at": 1787066047,
+      "last_attempt_at": 1787066047,
+      "solved_at": 1787066047,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2111590982,"status":"Accepted","lang":"cpp","timestamp":1787066047,"runtime":"7 ms","memory":"14.2 MB"}
+      },
+      "submissions": [
+        {"id":2111590982,"status":"Accepted","lang":"cpp","timestamp":1787066047,"runtime":"7 ms","memory":"14.2 MB"}
+      ]
+    },
+    "simplify-path": {
+      "id": "71",
+      "title": "Simplify Path",
+      "slug": "simplify-path",
+      "difficulty": "Medium",
+      "tags": ["String","Stack"],
+      "topic": "String",
+      "dir": "String/0071-simplify-path",
+      "first_attempt_at": 1787066893,
+      "last_attempt_at": 1787921806,
+      "solved_at": 1787066893,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2122883935,"status":"Accepted","lang":"cpp","timestamp":1787921806,"runtime":"5 ms","memory":"15.1 MB"}
+      },
+      "submissions": [
+        {"id":2111608888,"status":"Accepted","lang":"cpp","timestamp":1787066893,"runtime":null,"memory":null},
+        {"id":2122883935,"status":"Accepted","lang":"cpp","timestamp":1787921806,"runtime":"5 ms","memory":"15.1 MB"}
+      ]
+    },
+    "cinema-seat-allocation": {
+      "id": "1386",
+      "title": "Cinema Seat Allocation",
+      "slug": "cinema-seat-allocation",
+      "difficulty": "Medium",
+      "tags": ["Array","Hash Table","Greedy","Bit Manipulation"],
+      "topic": "Array",
+      "dir": "Array/1386-cinema-seat-allocation",
+      "first_attempt_at": 1787125776,
+      "last_attempt_at": 1787125776,
+      "solved_at": 1787125776,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2112407564,"status":"Accepted","lang":"cpp","timestamp":1787125776,"runtime":"16 ms","memory":"59.2 MB"}
+      },
+      "submissions": [
+        {"id":2112407564,"status":"Accepted","lang":"cpp","timestamp":1787125776,"runtime":"16 ms","memory":"59.2 MB"}
+      ]
+    },
+    "next-greater-element-i": {
+      "id": "496",
+      "title": "Next Greater Element I",
+      "slug": "next-greater-element-i",
+      "difficulty": "Easy",
+      "tags": ["Array","Hash Table","Stack","Monotonic Stack"],
+      "topic": "Array",
+      "dir": "Array/0496-next-greater-element-i",
+      "first_attempt_at": 1787146447,
+      "last_attempt_at": 1787146447,
+      "solved_at": 1787146447,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2112735577,"status":"Accepted","lang":"cpp","timestamp":1787146447,"runtime":"2 ms","memory":"12.9 MB"}
+      },
+      "submissions": [
+        {"id":2112735577,"status":"Accepted","lang":"cpp","timestamp":1787146447,"runtime":"2 ms","memory":"12.9 MB"}
+      ]
+    },
+    "next-greater-element-ii": {
+      "id": "503",
+      "title": "Next Greater Element II",
+      "slug": "next-greater-element-ii",
+      "difficulty": "Medium",
+      "tags": ["Array","Stack","Monotonic Stack"],
+      "topic": "Array",
+      "dir": "Array/0503-next-greater-element-ii",
+      "first_attempt_at": 1787147328,
+      "last_attempt_at": 1787147328,
+      "solved_at": 1787147328,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2112752307,"status":"Accepted","lang":"cpp","timestamp":1787147328,"runtime":"3 ms","memory":"28.4 MB"}
+      },
+      "submissions": [
+        {"id":2112752307,"status":"Accepted","lang":"cpp","timestamp":1787147328,"runtime":"3 ms","memory":"28.4 MB"}
+      ]
+    },
+    "trapping-rain-water": {
+      "id": "42",
+      "title": "Trapping Rain Water",
+      "slug": "trapping-rain-water",
+      "difficulty": "Hard",
+      "tags": ["Array","Two Pointers","Dynamic Programming","Stack","Monotonic Stack"],
+      "topic": "Array",
+      "dir": "Array/0042-trapping-rain-water",
+      "first_attempt_at": 1787151265,
+      "last_attempt_at": 1787151265,
+      "solved_at": 1787151265,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2112829148,"status":"Accepted","lang":"cpp","timestamp":1787151265,"runtime":"0 ms","memory":"26 MB"}
+      },
+      "submissions": [
+        {"id":2112829148,"status":"Accepted","lang":"cpp","timestamp":1787151265,"runtime":"0 ms","memory":"26 MB"}
+      ]
+    },
+    "distribute-elements-into-two-arrays-i": {
+      "id": "3069",
+      "title": "Distribute Elements Into Two Arrays I",
+      "slug": "distribute-elements-into-two-arrays-i",
+      "difficulty": "Easy",
+      "tags": ["Array","Two Pointers","Simulation"],
+      "topic": "Array",
+      "dir": "Array/3069-distribute-elements-into-two-arrays-i",
+      "first_attempt_at": 1787237891,
+      "last_attempt_at": 1787237891,
+      "solved_at": 1787237891,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2114066621,"status":"Accepted","lang":"cpp","timestamp":1787237891,"runtime":"0 ms","memory":"23.8 MB"}
+      },
+      "submissions": [
+        {"id":2114066621,"status":"Accepted","lang":"cpp","timestamp":1787237891,"runtime":"0 ms","memory":"23.8 MB"}
+      ]
+    },
+    "sum-of-subarray-ranges": {
+      "id": "2104",
+      "title": "Sum of Subarray Ranges",
+      "slug": "sum-of-subarray-ranges",
+      "difficulty": "Medium",
+      "tags": ["Array","Stack","Monotonic Stack"],
+      "topic": "Array",
+      "dir": "Array/2104-sum-of-subarray-ranges",
+      "first_attempt_at": 1787385207,
+      "last_attempt_at": 1797919788,
+      "solved_at": 1787385207,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2222339658,"status":"Accepted","lang":"cpp","timestamp":1797919788,"runtime":"6 ms","memory":"15.9 MB"}
+      },
+      "submissions": [
+        {"id":2115876676,"status":"Accepted","lang":"cpp","timestamp":1787385207,"runtime":null,"memory":null},
+        {"id":2123590686,"status":"Accepted","lang":"cpp","timestamp":1787989065,"runtime":null,"memory":null},
+        {"id":2222339658,"status":"Accepted","lang":"cpp","timestamp":1797919788,"runtime":"6 ms","memory":"15.9 MB"}
+      ]
+    },
+    "remove-k-digits": {
+      "id": "402",
+      "title": "Remove K Digits",
+      "slug": "remove-k-digits",
+      "difficulty": "Medium",
+      "tags": ["String","Stack","Greedy","Monotonic Stack"],
+      "topic": "String",
+      "dir": "String/0402-remove-k-digits",
+      "first_attempt_at": 1787389889,
+      "last_attempt_at": 1787987107,
+      "solved_at": 1787389889,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2123564435,"status":"Accepted","lang":"cpp","timestamp":1787987107,"runtime":"4 ms","memory":"11.6 MB"}
+      },
+      "submissions": [
+        {"id":2115942663,"status":"Accepted","lang":"cpp","timestamp":1787389889,"runtime":null,"memory":null},
+        {"id":2123564435,"status":"Accepted","lang":"cpp","timestamp":1787987107,"runtime":"4 ms","memory":"11.6 MB"}
+      ]
+    },
+    "largest-rectangle-in-histogram": {
+      "id": "84",
+      "title": "Largest Rectangle in Histogram",
+      "slug": "largest-rectangle-in-histogram",
+      "difficulty": "Hard",
+      "tags": ["Array","Stack","Monotonic Stack","Range Minimum/Maximum Query"],
+      "topic": "Array",
+      "dir": "Array/0084-largest-rectangle-in-histogram",
+      "first_attempt_at": 1787551150,
+      "last_attempt_at": 1787988748,
+      "solved_at": 1787551150,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2123586707,"status":"Accepted","lang":"cpp","timestamp":1787988748,"runtime":"19 ms","memory":"85.5 MB"}
+      },
+      "submissions": [
+        {"id":2118070253,"status":"Accepted","lang":"cpp","timestamp":1787551150,"runtime":null,"memory":null},
+        {"id":2123586707,"status":"Accepted","lang":"cpp","timestamp":1787988748,"runtime":"19 ms","memory":"85.5 MB"}
+      ]
+    },
+    "maximal-rectangle": {
+      "id": "85",
+      "title": "Maximal Rectangle",
+      "slug": "maximal-rectangle",
+      "difficulty": "Hard",
+      "tags": ["Array","Dynamic Programming","Stack","Matrix","Monotonic Stack"],
+      "topic": "Array",
+      "dir": "Array/0085-maximal-rectangle",
+      "first_attempt_at": 1787554019,
+      "last_attempt_at": 1787988763,
+      "solved_at": 1787554019,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2123586893,"status":"Accepted","lang":"cpp","timestamp":1787988763,"runtime":"7 ms","memory":"19.6 MB"}
+      },
+      "submissions": [
+        {"id":2118118505,"status":"Accepted","lang":"cpp","timestamp":1787554019,"runtime":null,"memory":null},
+        {"id":2123586893,"status":"Accepted","lang":"cpp","timestamp":1787988763,"runtime":"7 ms","memory":"19.6 MB"}
+      ]
+    },
+    "stone-game-viii": {
+      "id": "1872",
+      "title": "Stone Game VIII",
+      "slug": "stone-game-viii",
+      "difficulty": "Hard",
+      "tags": ["Array","Math","Dynamic Programming","Minimax","Prefix Sum","Game Theory","Zero-Sum Game"],
+      "topic": "Array",
+      "dir": "Array/1872-stone-game-viii",
+      "first_attempt_at": 1787593629,
+      "last_attempt_at": 1787593629,
+      "solved_at": 1787593629,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2118791691,"status":"Accepted","lang":"cpp","timestamp":1787593629,"runtime":"104 ms","memory":"91.7 MB"}
+      },
+      "submissions": [
+        {"id":2118791691,"status":"Accepted","lang":"cpp","timestamp":1787593629,"runtime":"104 ms","memory":"91.7 MB"}
+      ]
+    },
+    "design-circular-queue": {
+      "id": "622",
+      "title": "Design Circular Queue",
+      "slug": "design-circular-queue",
+      "difficulty": "Medium",
+      "tags": ["Array","Linked List","Design","Queue"],
+      "topic": "Array",
+      "dir": "Array/0622-design-circular-queue",
+      "first_attempt_at": 1787600251,
+      "last_attempt_at": 1787600251,
+      "solved_at": 1787600251,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2118911336,"status":"Accepted","lang":"cpp","timestamp":1787600251,"runtime":"0 ms","memory":"23.6 MB"}
+      },
+      "submissions": [
+        {"id":2118911336,"status":"Accepted","lang":"cpp","timestamp":1787600251,"runtime":"0 ms","memory":"23.6 MB"}
+      ]
+    },
+    "smallest-missing-multiple-of-k": {
+      "id": "3718",
+      "title": "Smallest Missing Multiple of K",
+      "slug": "smallest-missing-multiple-of-k",
+      "difficulty": "Easy",
+      "tags": ["Array","Hash Table"],
+      "topic": "Array",
+      "dir": "Array/3718-smallest-missing-multiple-of-k",
+      "first_attempt_at": 1787638028,
+      "last_attempt_at": 1787638028,
+      "solved_at": 1787638028,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2119269827,"status":"Accepted","lang":"cpp","timestamp":1787638028,"runtime":"1 ms","memory":"25 MB"}
+      },
+      "submissions": [
+        {"id":2119269827,"status":"Accepted","lang":"cpp","timestamp":1787638028,"runtime":"1 ms","memory":"25 MB"}
+      ]
     }
   }
 }

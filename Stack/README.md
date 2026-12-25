@@ -20,9 +20,16 @@ Filed under their main topic, but they use this one too.
 | # | Problem | Filed under | Difficulty | Status |
 | --- | --- | --- | --- | --- |
 | 20 | [Valid Parentheses](../String/0020-valid-parentheses/README.md) | String | Easy | Solved |
+| 42 | [Trapping Rain Water](../Array/0042-trapping-rain-water/README.md) | Array | Hard | Solved |
+| 71 | [Simplify Path](../String/0071-simplify-path/README.md) | String | Medium | Solved |
+| 84 | [Largest Rectangle in Histogram](../Array/0084-largest-rectangle-in-histogram/README.md) | Array | Hard | Solved |
+| 85 | [Maximal Rectangle](../Array/0085-maximal-rectangle/README.md) | Array | Hard | Solved |
 | 234 | [Palindrome Linked List](../Linked-List/0234-palindrome-linked-list/README.md) | Linked List | Easy | Solved |
 | 316 | [Remove Duplicate Letters](../String/0316-remove-duplicate-letters/README.md) | String | Medium | Solved |
 | 394 | [Decode String](../String/0394-decode-string/README.md) | String | Medium | Solved |
+| 402 | [Remove K Digits](../String/0402-remove-k-digits/README.md) | String | Medium | Solved |
+| 496 | [Next Greater Element I](../Array/0496-next-greater-element-i/README.md) | Array | Easy | Solved |
+| 503 | [Next Greater Element II](../Array/0503-next-greater-element-ii/README.md) | Array | Medium | Solved |
 | 682 | [Baseball Game](../Array/0682-baseball-game/README.md) | Array | Easy | Solved |
 | 735 | [Asteroid Collision](../Array/0735-asteroid-collision/README.md) | Array | Medium | Solved |
 | 844 | [Backspace String Compare](../Two-Pointers/0844-backspace-string-compare/README.md) | Two Pointers | Easy | Solved |
@@ -30,12 +37,15 @@ Filed under their main topic, but they use this one too.
 | 921 | [Minimum Add to Make Parentheses Valid](../String/0921-minimum-add-to-make-parentheses-valid/README.md) | String | Medium | Solved |
 | 1003 | [Check If Word Is Valid After Substitutions](../String/1003-check-if-word-is-valid-after-substitutions/README.md) | String | Medium | Solved |
 | 1021 | [Remove Outermost Parentheses](../String/1021-remove-outermost-parentheses/README.md) | String | Easy | Solved |
+| 1047 | [Remove All Adjacent Duplicates In String](../String/1047-remove-all-adjacent-duplicates-in-string/README.md) | String | Easy | Solved |
 | 1081 | [Smallest Subsequence of Distinct Characters](../String/1081-smallest-subsequence-of-distinct-characters/README.md) | String | Medium | Solved |
 | 1472 | [Design Browser History](../Array/1472-design-browser-history/README.md) | Array | Medium | Solved |
 | 1526 | [Minimum Number of Increments on Subarrays to Form a Target Array](../Array/1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array/README.md) | Array | Hard | Solved |
+| 1544 | [Make The String Great](../String/1544-make-the-string-great/README.md) | String | Easy | Solved |
 | 1614 | [Maximum Nesting Depth of the Parentheses](../String/1614-maximum-nesting-depth-of-the-parentheses/README.md) | String | Easy | Solved |
 | 1673 | [Find the Most Competitive Subsequence](../Array/1673-find-the-most-competitive-subsequence/README.md) | Array | Medium | Solved |
 | 2030 | [Smallest K-Length Subsequence With Occurrences of a Letter](../String/2030-smallest-k-length-subsequence-with-occurrences-of-a-letter/README.md) | String | Hard | Solved |
+| 2104 | [Sum of Subarray Ranges](../Array/2104-sum-of-subarray-ranges/README.md) | Array | Medium | Solved |
 | 2130 | [Maximum Twin Sum of a Linked List](../Linked-List/2130-maximum-twin-sum-of-a-linked-list/README.md) | Linked List | Medium | Solved |
 | 2390 | [Removing Stars From a String](../String/2390-removing-stars-from-a-string/README.md) | String | Medium | Solved |
 | 2865 | [Beautiful Towers I](../Array/2865-beautiful-towers-i/README.md) | Array | Medium | Solved |

@@ -4,23 +4,27 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 25 | 25 | 0 | 11 | 13 | 1 |
+| 29 | 29 | 0 | 13 | 15 | 1 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
 | 8 | [String to Integer (atoi)](../String/0008-string-to-integer-atoi/README.md) | Medium | Solved | 2 | cpp | 2026-07-05 |
 | 20 | [Valid Parentheses](../String/0020-valid-parentheses/README.md) | Easy | Solved | 1 | cpp | 2026-08-17 |
 | 22 | [Generate Parentheses](../String/0022-generate-parentheses/README.md) | Medium | Solved | 1 | cpp | 2026-07-15 |
+| 71 | [Simplify Path](../String/0071-simplify-path/README.md) | Medium | Solved | 2 | cpp | 2026-08-18 |
 | 97 | [Interleaving String](../String/0097-interleaving-string/README.md) | Medium | Solved | 2 | cpp | 2026-01-26 |
 | 316 | [Remove Duplicate Letters](../String/0316-remove-duplicate-letters/README.md) | Medium | Solved | 2 | cpp | 2026-07-19 |
 | 394 | [Decode String](../String/0394-decode-string/README.md) | Medium | Solved | 2 | cpp | 2026-04-06 |
+| 402 | [Remove K Digits](../String/0402-remove-k-digits/README.md) | Medium | Solved | 2 | cpp | 2026-08-22 |
 | 649 | [Dota2 Senate](../String/0649-dota2-senate/README.md) | Medium | Solved | 2 | cpp | 2026-04-12 |
 | 796 | [Rotate String](../String/0796-rotate-string/README.md) | Easy | Solved | 1 | cpp | 2026-07-02 |
 | 921 | [Minimum Add to Make Parentheses Valid](../String/0921-minimum-add-to-make-parentheses-valid/README.md) | Medium | Solved | 2 | cpp, python | 2025-08-03 |
 | 1003 | [Check If Word Is Valid After Substitutions](../String/1003-check-if-word-is-valid-after-substitutions/README.md) | Medium | Solved | 1 | cpp | 2026-04-07 |
 | 1021 | [Remove Outermost Parentheses](../String/1021-remove-outermost-parentheses/README.md) | Easy | Solved | 3 | cpp | 2026-07-02 |
+| 1047 | [Remove All Adjacent Duplicates In String](../String/1047-remove-all-adjacent-duplicates-in-string/README.md) | Easy | Solved | 1 | cpp | 2026-08-18 |
 | 1081 | [Smallest Subsequence of Distinct Characters](../String/1081-smallest-subsequence-of-distinct-characters/README.md) | Medium | Solved | 2 | cpp | 2026-07-19 |
 | 1456 | [Maximum Number of Vowels in a Substring of Given Length](../String/1456-maximum-number-of-vowels-in-a-substring-of-given-length/README.md) | Medium | Solved | 1 | cpp | 2026-03-14 |
+| 1544 | [Make The String Great](../String/1544-make-the-string-great/README.md) | Easy | Solved | 1 | cpp | 2026-08-18 |
 | 1614 | [Maximum Nesting Depth of the Parentheses](../String/1614-maximum-nesting-depth-of-the-parentheses/README.md) | Easy | Solved | 1 | cpp | 2026-07-05 |
 | 1678 | [Goal Parser Interpretation](../String/1678-goal-parser-interpretation/README.md) | Easy | Solved | 1 | cpp | 2025-12-21 |
 | 2030 | [Smallest K-Length Subsequence With Occurrences of a Letter](../String/2030-smallest-k-length-subsequence-with-occurrences-of-a-letter/README.md) | Hard | Solved | 1 | cpp | 2026-04-10 |
