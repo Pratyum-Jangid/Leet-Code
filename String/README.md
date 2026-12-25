@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 23 | 23 | 0 | 10 | 12 | 1 |
+| 24 | 24 | 0 | 10 | 13 | 1 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -29,6 +29,7 @@
 | 2833 | [Furthest Point From Origin](../String/2833-furthest-point-from-origin/README.md) | Easy | Solved | 1 | cpp | 2026-04-24 |
 | 2839 | [Check if Strings Can be Made Equal With Operations I](../String/2839-check-if-strings-can-be-made-equal-with-operations-i/README.md) | Easy | Solved | 1 | cpp | 2026-03-29 |
 | 3499 | [Maximize Active Section with Trade I](../String/3499-maximize-active-section-with-trade-i/README.md) | Medium | Solved | 1 | cpp | 2026-07-21 |
+| 3517 | [Smallest Palindromic Rearrangement I](../String/3517-smallest-palindromic-rearrangement-i/README.md) | Medium | Solved | 2 | cpp | 2026-07-29 |
 | 3582 | [Generate Tag for Video Caption](../String/3582-generate-tag-for-video-caption/README.md) | Easy | Solved | 1 | c | 2025-08-09 |
 | 3707 | [Equal Score Substrings](../String/3707-equal-score-substrings/README.md) | Easy | Solved | 1 | c | 2025-10-11 |
 
@@ -48,6 +49,7 @@ Filed under their main topic, but they use this one too.
 | 151 | [Reverse Words in a String](../Two-Pointers/0151-reverse-words-in-a-string/README.md) | Two Pointers | Medium | Solved |
 | 205 | [Isomorphic Strings](../Hash-Table/0205-isomorphic-strings/README.md) | Hash Table | Easy | Solved |
 | 242 | [Valid Anagram](../Hash-Table/0242-valid-anagram/README.md) | Hash Table | Easy | Solved |
+| 282 | [Expression Add Operators](../Math/0282-expression-add-operators/README.md) | Math | Hard | Solved |
 | 345 | [Reverse Vowels of a String](../Two-Pointers/0345-reverse-vowels-of-a-string/README.md) | Two Pointers | Easy | Solved |
 | 392 | [Is Subsequence](../Two-Pointers/0392-is-subsequence/README.md) | Two Pointers | Easy | Solved |
 | 443 | [String Compression](../Two-Pointers/0443-string-compression/README.md) | Two Pointers | Medium | Solved |
@@ -66,8 +68,11 @@ Filed under their main topic, but they use this one too.
 | 2343 | [Query Kth Smallest Trimmed Number](../Array/2343-query-kth-smallest-trimmed-number/README.md) | Array | Medium | Solved |
 | 2452 | [Words Within Two Edits of Dictionary](../Array/2452-words-within-two-edits-of-dictionary/README.md) | Array | Medium | Solved |
 | 2515 | [Shortest Distance to Target String in a Circular Array](../Array/2515-shortest-distance-to-target-string-in-a-circular-array/README.md) | Array | Easy | Solved |
+| 3014 | [Minimum Number of Pushes to Type Word I](../Math/3014-minimum-number-of-pushes-to-type-word-i/README.md) | Math | Easy | Solved |
+| 3016 | [Minimum Number of Pushes to Type Word II](../Hash-Table/3016-minimum-number-of-pushes-to-type-word-ii/README.md) | Hash Table | Medium | Solved |
 | 3043 | [Find the Length of the Longest Common Prefix](../Array/3043-find-the-length-of-the-longest-common-prefix/README.md) | Array | Medium | Solved |
 | 3137 | [Minimum Number of Operations to Make Word K-Periodic](../Hash-Table/3137-minimum-number-of-operations-to-make-word-k-periodic/README.md) | Hash Table | Medium | Solved |
+| 3302 | [Find the Lexicographically Smallest Valid Sequence](../Two-Pointers/3302-find-the-lexicographically-smallest-valid-sequence/README.md) | Two Pointers | Medium | Solved |
 | 3756 | [Concatenate Non-Zero Digits and Multiply by Sum II](../Math/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii/README.md) | Math | Medium | Solved |
 | 3838 | [Weighted Word Mapping](../Array/3838-weighted-word-mapping/README.md) | Array | Easy | Solved |
 | 3889 | [Mirror Frequency Distance](../Hash-Table/3889-mirror-frequency-distance/README.md) | Hash Table | Medium | Solved |

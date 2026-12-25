@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 7 | 7 | 0 | 4 | 3 | 0 |
+| 8 | 8 | 0 | 4 | 4 | 0 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -15,6 +15,7 @@
 | 392 | [Is Subsequence](../Two-Pointers/0392-is-subsequence/README.md) | Easy | Solved | 3 | cpp, python | 2025-08-04 |
 | 443 | [String Compression](../Two-Pointers/0443-string-compression/README.md) | Medium | Solved | 2 | cpp, python | 2025-08-06 |
 | 1768 | [Merge Strings Alternately](../Two-Pointers/1768-merge-strings-alternately/README.md) | Easy | Solved | 1 | c | 2025-08-19 |
+| 3302 | [Find the Lexicographically Smallest Valid Sequence](../Two-Pointers/3302-find-the-lexicographically-smallest-valid-sequence/README.md) | Medium | Solved | 2 | cpp | 2026-08-07 |
 
 ## Also tagged Two Pointers
 

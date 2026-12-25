@@ -4412,6 +4412,281 @@
       "submissions": [
         {"id":2083069707,"status":"Accepted","lang":"cpp","timestamp":1785140995,"runtime":"3 ms","memory":"13.4 MB"}
       ]
+    },
+    "smallest-palindromic-rearrangement-i": {
+      "id": "3517",
+      "title": "Smallest Palindromic Rearrangement I",
+      "slug": "smallest-palindromic-rearrangement-i",
+      "difficulty": "Medium",
+      "tags": ["String","Sorting","Counting Sort"],
+      "topic": "String",
+      "dir": "String/3517-smallest-palindromic-rearrangement-i",
+      "first_attempt_at": 1785264728,
+      "last_attempt_at": 1785264973,
+      "solved_at": 1785264728,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2085263496,"status":"Accepted","lang":"cpp","timestamp":1785264973,"runtime":"180 ms","memory":"54 MB"}
+      },
+      "submissions": [
+        {"id":2085259480,"status":"Accepted","lang":"cpp","timestamp":1785264728,"runtime":null,"memory":null},
+        {"id":2085263496,"status":"Accepted","lang":"cpp","timestamp":1785264973,"runtime":"180 ms","memory":"54 MB"}
+      ]
+    },
+    "smallest-range-i": {
+      "id": "908",
+      "title": "Smallest Range I",
+      "slug": "smallest-range-i",
+      "difficulty": "Easy",
+      "tags": ["Array","Math"],
+      "topic": "Array",
+      "dir": "Array/0908-smallest-range-i",
+      "first_attempt_at": 1785353539,
+      "last_attempt_at": 1785353539,
+      "solved_at": 1785353539,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2086650446,"status":"Accepted","lang":"cpp","timestamp":1785353539,"runtime":"4 ms","memory":"19.3 MB"}
+      },
+      "submissions": [
+        {"id":2086650446,"status":"Accepted","lang":"cpp","timestamp":1785353539,"runtime":"4 ms","memory":"19.3 MB"}
+      ]
+    },
+    "minimum-number-of-pushes-to-type-word-i": {
+      "id": "3014",
+      "title": "Minimum Number of Pushes to Type Word I",
+      "slug": "minimum-number-of-pushes-to-type-word-i",
+      "difficulty": "Easy",
+      "tags": ["Math","String","Greedy"],
+      "topic": "Math",
+      "dir": "Math/3014-minimum-number-of-pushes-to-type-word-i",
+      "first_attempt_at": 1785441635,
+      "last_attempt_at": 1785441635,
+      "solved_at": 1785441635,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2088021782,"status":"Accepted","lang":"cpp","timestamp":1785441635,"runtime":"0 ms","memory":"8.3 MB"}
+      },
+      "submissions": [
+        {"id":2088021782,"status":"Accepted","lang":"cpp","timestamp":1785441635,"runtime":"0 ms","memory":"8.3 MB"}
+      ]
+    },
+    "minimum-number-of-pushes-to-type-word-ii": {
+      "id": "3016",
+      "title": "Minimum Number of Pushes to Type Word II",
+      "slug": "minimum-number-of-pushes-to-type-word-ii",
+      "difficulty": "Medium",
+      "tags": ["Hash Table","String","Greedy","Sorting","Counting"],
+      "topic": "Hash Table",
+      "dir": "Hash-Table/3016-minimum-number-of-pushes-to-type-word-ii",
+      "first_attempt_at": 1785506869,
+      "last_attempt_at": 1785598823,
+      "solved_at": 1785506869,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2090224705,"status":"Accepted","lang":"cpp","timestamp":1785598823,"runtime":"11 ms","memory":"25.5 MB"}
+      },
+      "submissions": [
+        {"id":2088883039,"status":"Accepted","lang":"cpp","timestamp":1785506869,"runtime":null,"memory":null},
+        {"id":2090224705,"status":"Accepted","lang":"cpp","timestamp":1785598823,"runtime":"11 ms","memory":"25.5 MB"}
+      ]
+    },
+    "k-th-largest-perfect-subtree-size-in-binary-tree": {
+      "id": "3319",
+      "title": "K-th Largest Perfect Subtree Size in Binary Tree",
+      "slug": "k-th-largest-perfect-subtree-size-in-binary-tree",
+      "difficulty": "Medium",
+      "tags": ["Tree","Depth-First Search","Sorting","Binary Tree"],
+      "topic": "Tree",
+      "dir": "Tree/3319-k-th-largest-perfect-subtree-size-in-binary-tree",
+      "first_attempt_at": 1785694954,
+      "last_attempt_at": 1785694954,
+      "solved_at": 1785694954,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2091766699,"status":"Accepted","lang":"cpp","timestamp":1785694954,"runtime":"3 ms","memory":"66.2 MB"}
+      },
+      "submissions": [
+        {"id":2091766699,"status":"Accepted","lang":"cpp","timestamp":1785694954,"runtime":"3 ms","memory":"66.2 MB"}
+      ]
+    },
+    "n-queens": {
+      "id": "51",
+      "title": "N-Queens",
+      "slug": "n-queens",
+      "difficulty": "Hard",
+      "tags": ["Array","Backtracking","Algorithm X"],
+      "topic": "Array",
+      "dir": "Array/0051-n-queens",
+      "first_attempt_at": 1785781976,
+      "last_attempt_at": 1793566353,
+      "solved_at": 1785781976,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2187301451,"status":"Accepted","lang":"cpp","timestamp":1793566353,"runtime":"7 ms","memory":"12.5 MB"}
+      },
+      "submissions": [
+        {"id":2093097431,"status":"Accepted","lang":"cpp","timestamp":1785781976,"runtime":null,"memory":null},
+        {"id":2187301451,"status":"Accepted","lang":"cpp","timestamp":1793566353,"runtime":"7 ms","memory":"12.5 MB"}
+      ]
+    },
+    "n-queens-ii": {
+      "id": "52",
+      "title": "N-Queens II",
+      "slug": "n-queens-ii",
+      "difficulty": "Hard",
+      "tags": ["Backtracking","Algorithm X"],
+      "topic": "Backtracking",
+      "dir": "Backtracking/0052-n-queens-ii",
+      "first_attempt_at": 1785782508,
+      "last_attempt_at": 1785782508,
+      "solved_at": 1785782508,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2093107765,"status":"Accepted","lang":"cpp","timestamp":1785782508,"runtime":"3 ms","memory":"8.4 MB"}
+      },
+      "submissions": [
+        {"id":2093107765,"status":"Accepted","lang":"cpp","timestamp":1785782508,"runtime":"3 ms","memory":"8.4 MB"}
+      ]
+    },
+    "sudoku-solver": {
+      "id": "37",
+      "title": "Sudoku Solver",
+      "slug": "sudoku-solver",
+      "difficulty": "Hard",
+      "tags": ["Array","Hash Table","Backtracking","Matrix","Algorithm X","Dancing Links"],
+      "topic": "Array",
+      "dir": "Array/0037-sudoku-solver",
+      "first_attempt_at": 1785871242,
+      "last_attempt_at": 1785871242,
+      "solved_at": 1785871242,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2094529385,"status":"Accepted","lang":"cpp","timestamp":1785871242,"runtime":"342 ms","memory":"8.8 MB"}
+      },
+      "submissions": [
+        {"id":2094529385,"status":"Accepted","lang":"cpp","timestamp":1785871242,"runtime":"342 ms","memory":"8.8 MB"}
+      ]
+    },
+    "expression-add-operators": {
+      "id": "282",
+      "title": "Expression Add Operators",
+      "slug": "expression-add-operators",
+      "difficulty": "Hard",
+      "tags": ["Math","String","Backtracking"],
+      "topic": "Math",
+      "dir": "Math/0282-expression-add-operators",
+      "first_attempt_at": 1785874301,
+      "last_attempt_at": 1785874301,
+      "solved_at": 1785874301,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2094566974,"status":"Accepted","lang":"cpp","timestamp":1785874301,"runtime":"375 ms","memory":"93 MB"}
+      },
+      "submissions": [
+        {"id":2094566974,"status":"Accepted","lang":"cpp","timestamp":1785874301,"runtime":"375 ms","memory":"93 MB"}
+      ]
+    },
+    "remove-methods-from-project": {
+      "id": "3310",
+      "title": "Remove Methods From Project",
+      "slug": "remove-methods-from-project",
+      "difficulty": "Medium",
+      "tags": ["Depth-First Search","Breadth-First Search","Graph Theory"],
+      "topic": "Depth-First Search",
+      "dir": "Depth-First-Search/3310-remove-methods-from-project",
+      "first_attempt_at": 1785908639,
+      "last_attempt_at": 1785908639,
+      "solved_at": 1785908639,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2094876476,"status":"Accepted","lang":"cpp","timestamp":1785908639,"runtime":"155 ms","memory":"305.8 MB"}
+      },
+      "submissions": [
+        {"id":2094876476,"status":"Accepted","lang":"cpp","timestamp":1785908639,"runtime":"155 ms","memory":"305.8 MB"}
+      ]
+    },
+    "subarray-product-less-than-k": {
+      "id": "713",
+      "title": "Subarray Product Less Than K",
+      "slug": "subarray-product-less-than-k",
+      "difficulty": "Medium",
+      "tags": ["Array","Binary Search","Sliding Window","Prefix Sum"],
+      "topic": "Array",
+      "dir": "Array/0713-subarray-product-less-than-k",
+      "first_attempt_at": 1785908718,
+      "last_attempt_at": 1785908718,
+      "solved_at": 1785908718,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2094878033,"status":"Accepted","lang":"cpp","timestamp":1785908718,"runtime":"3 ms","memory":"44.8 MB"}
+      },
+      "submissions": [
+        {"id":2094878033,"status":"Accepted","lang":"cpp","timestamp":1785908718,"runtime":"3 ms","memory":"44.8 MB"}
+      ]
+    },
+    "smallest-divisible-digit-product-i": {
+      "id": "3345",
+      "title": "Smallest Divisible Digit Product I",
+      "slug": "smallest-divisible-digit-product-i",
+      "difficulty": "Easy",
+      "tags": ["Math","Enumeration"],
+      "topic": "Math",
+      "dir": "Math/3345-smallest-divisible-digit-product-i",
+      "first_attempt_at": 1785997425,
+      "last_attempt_at": 1785997425,
+      "solved_at": 1785997425,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2096245340,"status":"Accepted","lang":"cpp","timestamp":1785997425,"runtime":"0 ms","memory":"8.5 MB"}
+      },
+      "submissions": [
+        {"id":2096245340,"status":"Accepted","lang":"cpp","timestamp":1785997425,"runtime":"0 ms","memory":"8.5 MB"}
+      ]
+    },
+    "find-the-lexicographically-smallest-valid-sequence": {
+      "id": "3302",
+      "title": "Find the Lexicographically Smallest Valid Sequence",
+      "slug": "find-the-lexicographically-smallest-valid-sequence",
+      "difficulty": "Medium",
+      "tags": ["Two Pointers","String","Dynamic Programming","Greedy"],
+      "topic": "Two Pointers",
+      "dir": "Two-Pointers/3302-find-the-lexicographically-smallest-valid-sequence",
+      "first_attempt_at": 1786126567,
+      "last_attempt_at": 1786211769,
+      "solved_at": 1786126567,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2099449685,"status":"Accepted","lang":"cpp","timestamp":1786211769,"runtime":"44 ms","memory":"121.1 MB"}
+      },
+      "submissions": [
+        {"id":2098336232,"status":"Accepted","lang":"cpp","timestamp":1786126567,"runtime":null,"memory":null},
+        {"id":2099449685,"status":"Accepted","lang":"cpp","timestamp":1786211769,"runtime":"44 ms","memory":"121.1 MB"}
+      ]
+    },
+    "power-of-two": {
+      "id": "231",
+      "title": "Power of Two",
+      "slug": "power-of-two",
+      "difficulty": "Easy",
+      "tags": ["Math","Bit Manipulation","Recursion"],
+      "topic": "Math",
+      "dir": "Math/0231-power-of-two",
+      "first_attempt_at": 1786363748,
+      "last_attempt_at": 1786363748,
+      "solved_at": 1786363748,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2101499569,"status":"Accepted","lang":"cpp","timestamp":1786363748,"runtime":"0 ms","memory":"7.7 MB"}
+      },
+      "submissions": [
+        {"id":2101499569,"status":"Accepted","lang":"cpp","timestamp":1786363748,"runtime":"0 ms","memory":"7.7 MB"}
+      ]
+    },
+    "divide-two-integers": {
+      "id": "29",
+      "title": "Divide Two Integers",
+      "slug": "divide-two-integers",
+      "difficulty": "Medium",
+      "tags": ["Math","Bit Manipulation"],
+      "topic": "Math",
+      "dir": "Math/0029-divide-two-integers",
+      "first_attempt_at": 1786371085,
+      "last_attempt_at": 1793648526,
+      "solved_at": 1786371085,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2188072616,"status":"Accepted","lang":"cpp","timestamp":1793648526,"runtime":"0 ms","memory":"8.6 MB"}
+      },
+      "submissions": [
+        {"id":2101634851,"status":"Accepted","lang":"cpp","timestamp":1786371085,"runtime":null,"memory":null},
+        {"id":2188072616,"status":"Accepted","lang":"cpp","timestamp":1793648526,"runtime":"0 ms","memory":"8.6 MB"}
+      ]
     }
   }
 }

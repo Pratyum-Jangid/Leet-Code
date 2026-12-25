@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 153 | 153 | 0 | 54 | 91 | 8 |
+| 157 | 157 | 0 | 55 | 92 | 10 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -19,11 +19,13 @@
 | 33 | [Search in Rotated Sorted Array](../Array/0033-search-in-rotated-sorted-array/README.md) | Medium | Solved | 2 | cpp | 2026-06-09 |
 | 34 | [Find First and Last Position of Element in Sorted Array](../Array/0034-find-first-and-last-position-of-element-in-sorted-array/README.md) | Medium | Solved | 1 | cpp | 2026-06-09 |
 | 35 | [Search Insert Position](../Array/0035-search-insert-position/README.md) | Easy | Solved | 2 | cpp | 2026-06-09 |
+| 37 | [Sudoku Solver](../Array/0037-sudoku-solver/README.md) | Hard | Solved | 1 | cpp | 2026-08-05 |
 | 39 | [Combination Sum](../Array/0039-combination-sum/README.md) | Medium | Solved | 1 | cpp | 2026-07-15 |
 | 40 | [Combination Sum II](../Array/0040-combination-sum-ii/README.md) | Medium | Solved | 1 | cpp | 2026-07-15 |
 | 46 | [Permutations](../Array/0046-permutations/README.md) | Medium | Solved | 1 | cpp | 2026-01-27 |
 | 47 | [Permutations II](../Array/0047-permutations-ii/README.md) | Medium | Solved | 3 | cpp | 2026-01-27 |
 | 48 | [Rotate Image](../Array/0048-rotate-image/README.md) | Medium | Solved | 1 | cpp | 2026-06-02 |
+| 51 | [N-Queens](../Array/0051-n-queens/README.md) | Hard | Solved | 2 | cpp | 2026-08-04 |
 | 53 | [Maximum Subarray](../Array/0053-maximum-subarray/README.md) | Medium | Solved | 1 | cpp | 2026-05-30 |
 | 54 | [Spiral Matrix](../Array/0054-spiral-matrix/README.md) | Medium | Solved | 1 | cpp | 2026-06-03 |
 | 56 | [Merge Intervals](../Array/0056-merge-intervals/README.md) | Medium | Solved | 3 | cpp | 2026-06-05 |
@@ -61,12 +63,14 @@
 | 628 | [Maximum Product of Three Numbers](../Array/0628-maximum-product-of-three-numbers/README.md) | Easy | Solved | 1 | cpp | 2026-07-27 |
 | 643 | [Maximum Average Subarray I](../Array/0643-maximum-average-subarray-i/README.md) | Easy | Solved | 1 | cpp | 2026-03-12 |
 | 704 | [Binary Search](../Array/0704-binary-search/README.md) | Easy | Solved | 1 | cpp | 2026-06-09 |
+| 713 | [Subarray Product Less Than K](../Array/0713-subarray-product-less-than-k/README.md) | Medium | Solved | 1 | cpp | 2026-08-05 |
 | 724 | [Find Pivot Index](../Array/0724-find-pivot-index/README.md) | Easy | Solved | 1 | cpp | 2026-03-17 |
 | 735 | [Asteroid Collision](../Array/0735-asteroid-collision/README.md) | Medium | Solved | 2 | cpp | 2026-04-06 |
 | 806 | [Number of Lines To Write String](../Array/0806-number-of-lines-to-write-string/README.md) | Easy | Solved | 1 | cpp | 2026-01-24 |
 | 875 | [Koko Eating Bananas](../Array/0875-koko-eating-bananas/README.md) | Medium | Solved | 1 | cpp | 2026-06-21 |
 | 888 | [Fair Candy Swap](../Array/0888-fair-candy-swap/README.md) | Easy | Solved | 1 | cpp | 2026-03-31 |
 | 907 | [Sum of Subarray Minimums](../Array/0907-sum-of-subarray-minimums/README.md) | Medium | Solved | 2 | cpp | 2026-04-07 |
+| 908 | [Smallest Range I](../Array/0908-smallest-range-i/README.md) | Easy | Solved | 1 | cpp | 2026-07-30 |
 | 912 | [Sort an Array](../Array/0912-sort-an-array/README.md) | Medium | Solved | 1 | cpp | 2025-11-11 |
 | 929 | [Unique Email Addresses](../Array/0929-unique-email-addresses/README.md) | Easy | Solved | 1 | cpp | 2025-10-29 |
 | 930 | [Binary Subarrays With Sum](../Array/0930-binary-subarrays-with-sum/README.md) | Medium | Solved | 1 | cpp | 2026-04-01 |

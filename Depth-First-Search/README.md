@@ -4,11 +4,12 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 1 | 0 | 0 | 1 | 0 |
+| 2 | 2 | 0 | 0 | 2 | 0 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
 | 2492 | [Minimum Score of a Path Between Two Cities](../Depth-First-Search/2492-minimum-score-of-a-path-between-two-cities/README.md) | Medium | Solved | 1 | cpp | 2026-07-04 |
+| 3310 | [Remove Methods From Project](../Depth-First-Search/3310-remove-methods-from-project/README.md) | Medium | Solved | 1 | cpp | 2026-08-05 |
 
 ## Also tagged Depth-First Search
 
@@ -22,3 +23,4 @@ Filed under their main topic, but they use this one too.
 | 1110 | [Delete Nodes And Return Forest](../Array/1110-delete-nodes-and-return-forest/README.md) | Array | Medium | Solved |
 | 1372 | [Longest ZigZag Path in a Binary Tree](../Dynamic-Programming/1372-longest-zigzag-path-in-a-binary-tree/README.md) | Dynamic Programming | Medium | Solved |
 | 1722 | [Minimize Hamming Distance After Swap Operations](../Array/1722-minimize-hamming-distance-after-swap-operations/README.md) | Array | Medium | Solved |
+| 3319 | [K-th Largest Perfect Subtree Size in Binary Tree](../Tree/3319-k-th-largest-perfect-subtree-size-in-binary-tree/README.md) | Tree | Medium | Solved |
