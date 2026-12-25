@@ -3323,6 +3323,277 @@
       "submissions": [
         {"id":2041097255,"status":"Accepted","lang":"cpp","timestamp":1782053388,"runtime":"31 ms","memory":"80.4 MB"}
       ]
+    },
+    "koko-eating-bananas": {
+      "id": "875",
+      "title": "Koko Eating Bananas",
+      "slug": "koko-eating-bananas",
+      "difficulty": "Medium",
+      "tags": ["Array","Binary Search"],
+      "topic": "Array",
+      "dir": "Array/0875-koko-eating-bananas",
+      "first_attempt_at": 1782056248,
+      "last_attempt_at": 1782056248,
+      "solved_at": 1782056248,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2041141234,"status":"Accepted","lang":"cpp","timestamp":1782056248,"runtime":"12 ms","memory":"23 MB"}
+      },
+      "submissions": [
+        {"id":2041141234,"status":"Accepted","lang":"cpp","timestamp":1782056248,"runtime":"12 ms","memory":"23 MB"}
+      ]
+    },
+    "maximum-number-of-balloons": {
+      "id": "1189",
+      "title": "Maximum Number of Balloons",
+      "slug": "maximum-number-of-balloons",
+      "difficulty": "Easy",
+      "tags": ["Hash Table","String","Counting"],
+      "topic": "Hash Table",
+      "dir": "Hash-Table/1189-maximum-number-of-balloons",
+      "first_attempt_at": 1782152614,
+      "last_attempt_at": 1782152614,
+      "solved_at": 1782152614,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2042553605,"status":"Accepted","lang":"cpp","timestamp":1782152614,"runtime":"0 ms","memory":"8.7 MB"}
+      },
+      "submissions": [
+        {"id":2042553605,"status":"Accepted","lang":"cpp","timestamp":1782152614,"runtime":"0 ms","memory":"8.7 MB"}
+      ]
+    },
+    "minimum-number-of-days-to-make-m-bouquets": {
+      "id": "1482",
+      "title": "Minimum Number of Days to Make m Bouquets",
+      "slug": "minimum-number-of-days-to-make-m-bouquets",
+      "difficulty": "Medium",
+      "tags": ["Array","Binary Search"],
+      "topic": "Array",
+      "dir": "Array/1482-minimum-number-of-days-to-make-m-bouquets",
+      "first_attempt_at": 1782202844,
+      "last_attempt_at": 1782202844,
+      "solved_at": 1782202844,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2043117194,"status":"Accepted","lang":"cpp","timestamp":1782202844,"runtime":"21 ms","memory":"70.4 MB"}
+      },
+      "submissions": [
+        {"id":2043117194,"status":"Accepted","lang":"cpp","timestamp":1782202844,"runtime":"21 ms","memory":"70.4 MB"}
+      ]
+    },
+    "count-subarrays-with-majority-element-i": {
+      "id": "3737",
+      "title": "Count Subarrays With Majority Element I",
+      "slug": "count-subarrays-with-majority-element-i",
+      "difficulty": "Medium",
+      "tags": ["Array","Hash Table","Divide and Conquer","Segment Tree","Merge Sort","Counting","Prefix Sum"],
+      "topic": "Array",
+      "dir": "Array/3737-count-subarrays-with-majority-element-i",
+      "first_attempt_at": 1782419714,
+      "last_attempt_at": 1782501571,
+      "solved_at": 1782419714,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2047187333,"status":"Accepted","lang":"cpp","timestamp":1782501571,"runtime":"38 ms","memory":"39.7 MB"}
+      },
+      "submissions": [
+        {"id":2046208201,"status":"Accepted","lang":"cpp","timestamp":1782419714,"runtime":null,"memory":null},
+        {"id":2047187333,"status":"Accepted","lang":"cpp","timestamp":1782501571,"runtime":"38 ms","memory":"39.7 MB"}
+      ]
+    },
+    "find-the-smallest-divisor-given-a-threshold": {
+      "id": "1283",
+      "title": "Find the Smallest Divisor Given a Threshold",
+      "slug": "find-the-smallest-divisor-given-a-threshold",
+      "difficulty": "Medium",
+      "tags": ["Array","Binary Search"],
+      "topic": "Array",
+      "dir": "Array/1283-find-the-smallest-divisor-given-a-threshold",
+      "first_attempt_at": 1782423704,
+      "last_attempt_at": 1782423704,
+      "solved_at": 1782423704,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2046234265,"status":"Accepted","lang":"cpp","timestamp":1782423704,"runtime":"3 ms","memory":"26.1 MB"}
+      },
+      "submissions": [
+        {"id":2046234265,"status":"Accepted","lang":"cpp","timestamp":1782423704,"runtime":"3 ms","memory":"26.1 MB"}
+      ]
+    },
+    "capacity-to-ship-packages-within-d-days": {
+      "id": "1011",
+      "title": "Capacity To Ship Packages Within D Days",
+      "slug": "capacity-to-ship-packages-within-d-days",
+      "difficulty": "Medium",
+      "tags": ["Array","Binary Search"],
+      "topic": "Array",
+      "dir": "Array/1011-capacity-to-ship-packages-within-d-days",
+      "first_attempt_at": 1782578739,
+      "last_attempt_at": 1782578739,
+      "solved_at": 1782578739,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2048053984,"status":"Accepted","lang":"cpp","timestamp":1782578739,"runtime":"7 ms","memory":"35.1 MB"}
+      },
+      "submissions": [
+        {"id":2048053984,"status":"Accepted","lang":"cpp","timestamp":1782578739,"runtime":"7 ms","memory":"35.1 MB"}
+      ]
+    },
+    "maximum-element-after-decreasing-and-rearranging": {
+      "id": "1846",
+      "title": "Maximum Element After Decreasing and Rearranging",
+      "slug": "maximum-element-after-decreasing-and-rearranging",
+      "difficulty": "Medium",
+      "tags": ["Array","Greedy","Sorting"],
+      "topic": "Array",
+      "dir": "Array/1846-maximum-element-after-decreasing-and-rearranging",
+      "first_attempt_at": 1782675548,
+      "last_attempt_at": 1782675548,
+      "solved_at": 1782675548,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2049315172,"status":"Accepted","lang":"cpp","timestamp":1782675548,"runtime":"7 ms","memory":"55.3 MB"}
+      },
+      "submissions": [
+        {"id":2049315172,"status":"Accepted","lang":"cpp","timestamp":1782675548,"runtime":"7 ms","memory":"55.3 MB"}
+      ]
+    },
+    "number-of-strings-that-appear-as-substrings-in-word": {
+      "id": "1967",
+      "title": "Number of Strings That Appear as Substrings in Word",
+      "slug": "number-of-strings-that-appear-as-substrings-in-word",
+      "difficulty": "Easy",
+      "tags": ["Array","String"],
+      "topic": "Array",
+      "dir": "Array/1967-number-of-strings-that-appear-as-substrings-in-word",
+      "first_attempt_at": 1782761591,
+      "last_attempt_at": 1782761591,
+      "solved_at": 1782761591,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2050476209,"status":"Accepted","lang":"cpp","timestamp":1782761591,"runtime":"0 ms","memory":"11.6 MB"}
+      },
+      "submissions": [
+        {"id":2050476209,"status":"Accepted","lang":"cpp","timestamp":1782761591,"runtime":"0 ms","memory":"11.6 MB"}
+      ]
+    },
+    "kth-missing-positive-number": {
+      "id": "1539",
+      "title": "Kth Missing Positive Number",
+      "slug": "kth-missing-positive-number",
+      "difficulty": "Easy",
+      "tags": ["Array","Binary Search"],
+      "topic": "Array",
+      "dir": "Array/1539-kth-missing-positive-number",
+      "first_attempt_at": 1782764779,
+      "last_attempt_at": 1782764779,
+      "solved_at": 1782764779,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2050506094,"status":"Accepted","lang":"cpp","timestamp":1782764779,"runtime":"0 ms","memory":"13.2 MB"}
+      },
+      "submissions": [
+        {"id":2050506094,"status":"Accepted","lang":"cpp","timestamp":1782764779,"runtime":"0 ms","memory":"13.2 MB"}
+      ]
+    },
+    "split-array-largest-sum": {
+      "id": "410",
+      "title": "Split Array Largest Sum",
+      "slug": "split-array-largest-sum",
+      "difficulty": "Hard",
+      "tags": ["Array","Binary Search","Dynamic Programming","Greedy","Prefix Sum"],
+      "topic": "Array",
+      "dir": "Array/0410-split-array-largest-sum",
+      "first_attempt_at": 1782767112,
+      "last_attempt_at": 1782767112,
+      "solved_at": 1782767112,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2050523414,"status":"Accepted","lang":"cpp","timestamp":1782767112,"runtime":"0 ms","memory":"11.1 MB"}
+      },
+      "submissions": [
+        {"id":2050523414,"status":"Accepted","lang":"cpp","timestamp":1782767112,"runtime":"0 ms","memory":"11.1 MB"}
+      ]
+    },
+    "reverse-pairs": {
+      "id": "493",
+      "title": "Reverse Pairs",
+      "slug": "reverse-pairs",
+      "difficulty": "Hard",
+      "tags": ["Array","Binary Search","Divide and Conquer","Binary Indexed Tree","Segment Tree","Merge Sort","Ordered Set","Treap"],
+      "topic": "Array",
+      "dir": "Array/0493-reverse-pairs",
+      "first_attempt_at": 1782770840,
+      "last_attempt_at": 1782770840,
+      "solved_at": 1782770840,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2050544529,"status":"Accepted","lang":"cpp","timestamp":1782770840,"runtime":"483 ms","memory":"243.3 MB"}
+      },
+      "submissions": [
+        {"id":2050544529,"status":"Accepted","lang":"cpp","timestamp":1782770840,"runtime":"483 ms","memory":"243.3 MB"}
+      ]
+    },
+    "number-of-substrings-containing-all-three-characters": {
+      "id": "1358",
+      "title": "Number of Substrings Containing All Three Characters",
+      "slug": "number-of-substrings-containing-all-three-characters",
+      "difficulty": "Medium",
+      "tags": ["Hash Table","String","Sliding Window"],
+      "topic": "Hash Table",
+      "dir": "Hash-Table/1358-number-of-substrings-containing-all-three-characters",
+      "first_attempt_at": 1782838805,
+      "last_attempt_at": 1782838805,
+      "solved_at": 1782838805,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2051474027,"status":"Accepted","lang":"cpp","timestamp":1782838805,"runtime":"7 ms","memory":"11 MB"}
+      },
+      "submissions": [
+        {"id":2051474027,"status":"Accepted","lang":"cpp","timestamp":1782838805,"runtime":"7 ms","memory":"11 MB"}
+      ]
+    },
+    "search-a-2d-matrix": {
+      "id": "74",
+      "title": "Search a 2D Matrix",
+      "slug": "search-a-2d-matrix",
+      "difficulty": "Medium",
+      "tags": ["Array","Binary Search","Matrix"],
+      "topic": "Array",
+      "dir": "Array/0074-search-a-2d-matrix",
+      "first_attempt_at": 1782909115,
+      "last_attempt_at": 1782909115,
+      "solved_at": 1782909115,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2052342572,"status":"Accepted","lang":"cpp","timestamp":1782909115,"runtime":"0 ms","memory":"13.5 MB"}
+      },
+      "submissions": [
+        {"id":2052342572,"status":"Accepted","lang":"cpp","timestamp":1782909115,"runtime":"0 ms","memory":"13.5 MB"}
+      ]
+    },
+    "search-a-2d-matrix-ii": {
+      "id": "240",
+      "title": "Search a 2D Matrix II",
+      "slug": "search-a-2d-matrix-ii",
+      "difficulty": "Medium",
+      "tags": ["Array","Binary Search","Divide and Conquer","Matrix"],
+      "topic": "Array",
+      "dir": "Array/0240-search-a-2d-matrix-ii",
+      "first_attempt_at": 1782911389,
+      "last_attempt_at": 1782911389,
+      "solved_at": 1782911389,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2052376355,"status":"Accepted","lang":"cpp","timestamp":1782911389,"runtime":"56 ms","memory":"18.8 MB"}
+      },
+      "submissions": [
+        {"id":2052376355,"status":"Accepted","lang":"cpp","timestamp":1782911389,"runtime":"56 ms","memory":"18.8 MB"}
+      ]
+    },
+    "find-a-peak-element-ii": {
+      "id": "1901",
+      "title": "Find a Peak Element II",
+      "slug": "find-a-peak-element-ii",
+      "difficulty": "Medium",
+      "tags": ["Array","Binary Search","Matrix"],
+      "topic": "Array",
+      "dir": "Array/1901-find-a-peak-element-ii",
+      "first_attempt_at": 1782915073,
+      "last_attempt_at": 1782915073,
+      "solved_at": 1782915073,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2052434723,"status":"Accepted","lang":"cpp","timestamp":1782915073,"runtime":"0 ms","memory":"50.1 MB"}
+      },
+      "submissions": [
+        {"id":2052434723,"status":"Accepted","lang":"cpp","timestamp":1782915073,"runtime":"0 ms","memory":"50.1 MB"}
+      ]
     }
   }
 }

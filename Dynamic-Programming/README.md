@@ -25,6 +25,7 @@ Filed under their main topic, but they use this one too.
 | 152 | [Maximum Product Subarray](../Array/0152-maximum-product-subarray/README.md) | Array | Medium | Solved |
 | 174 | [Dungeon Game](../Array/0174-dungeon-game/README.md) | Array | Hard | Solved |
 | 392 | [Is Subsequence](../Two-Pointers/0392-is-subsequence/README.md) | Two Pointers | Easy | Solved |
+| 410 | [Split Array Largest Sum](../Array/0410-split-array-largest-sum/README.md) | Array | Hard | Solved |
 | 474 | [Ones and Zeroes](../Array/0474-ones-and-zeroes/README.md) | Array | Medium | Solved |
 | 837 | [New 21 Game](../Math/0837-new-21-game/README.md) | Math | Medium | Solved |
 | 907 | [Sum of Subarray Minimums](../Array/0907-sum-of-subarray-minimums/README.md) | Array | Medium | Solved |

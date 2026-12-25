@@ -43,8 +43,11 @@ Filed under their main topic, but they use this one too.
 | 806 | [Number of Lines To Write String](../Array/0806-number-of-lines-to-write-string/README.md) | Array | Easy | Solved |
 | 929 | [Unique Email Addresses](../Array/0929-unique-email-addresses/README.md) | Array | Easy | Solved |
 | 1071 | [Greatest Common Divisor of Strings](../Math/1071-greatest-common-divisor-of-strings/README.md) | Math | Easy | Solved |
+| 1189 | [Maximum Number of Balloons](../Hash-Table/1189-maximum-number-of-balloons/README.md) | Hash Table | Easy | Solved |
+| 1358 | [Number of Substrings Containing All Three Characters](../Hash-Table/1358-number-of-substrings-containing-all-three-characters/README.md) | Hash Table | Medium | Solved |
 | 1657 | [Determine if Two Strings Are Close](../Hash-Table/1657-determine-if-two-strings-are-close/README.md) | Hash Table | Medium | Solved |
 | 1768 | [Merge Strings Alternately](../Two-Pointers/1768-merge-strings-alternately/README.md) | Two Pointers | Easy | Solved |
+| 1967 | [Number of Strings That Appear as Substrings in Word](../Array/1967-number-of-strings-that-appear-as-substrings-in-word/README.md) | Array | Easy | Solved |
 | 2343 | [Query Kth Smallest Trimmed Number](../Array/2343-query-kth-smallest-trimmed-number/README.md) | Array | Medium | Solved |
 | 2452 | [Words Within Two Edits of Dictionary](../Array/2452-words-within-two-edits-of-dictionary/README.md) | Array | Medium | Solved |
 | 2515 | [Shortest Distance to Target String in a Circular Array](../Array/2515-shortest-distance-to-target-string-in-a-circular-array/README.md) | Array | Easy | Solved |
