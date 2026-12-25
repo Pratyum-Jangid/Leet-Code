@@ -1,0 +1,309 @@
+{
+  "version": 1,
+  "synced_through": 0,
+  "problems": {
+    "two-sum": {
+      "id": "1",
+      "title": "Two Sum",
+      "slug": "two-sum",
+      "difficulty": "Easy",
+      "tags": ["Array","Hash Table"],
+      "topic": "Array",
+      "dir": "Array/0001-two-sum",
+      "first_attempt_at": 1750010535,
+      "last_attempt_at": 1780159115,
+      "solved_at": 1750010535,
+      "languages": {
+        "c": {"file":"solution.c","id":1717262079,"status":"Accepted","lang":"c","timestamp":1753889078,"runtime":"99 ms","memory":"8.8 MB"},
+        "cpp": {"file":"solution.cpp","id":2017409211,"status":"Accepted","lang":"cpp","timestamp":1780159115,"runtime":"47 ms","memory":"14.2 MB"}
+      },
+      "submissions": [
+        {"id":1665223876,"status":"Accepted","lang":"c","timestamp":1750010535,"runtime":null,"memory":null},
+        {"id":1710114766,"status":"Accepted","lang":"c","timestamp":1753382140,"runtime":null,"memory":null},
+        {"id":1717260379,"status":"Accepted","lang":"c","timestamp":1753888995,"runtime":null,"memory":null},
+        {"id":1717260994,"status":"Accepted","lang":"c","timestamp":1753889026,"runtime":null,"memory":null},
+        {"id":1717261244,"status":"Accepted","lang":"c","timestamp":1753889038,"runtime":null,"memory":null},
+        {"id":1717261730,"status":"Accepted","lang":"c","timestamp":1753889061,"runtime":null,"memory":null},
+        {"id":1717262079,"status":"Accepted","lang":"c","timestamp":1753889078,"runtime":"99 ms","memory":"8.8 MB"},
+        {"id":2017409211,"status":"Accepted","lang":"cpp","timestamp":1780159115,"runtime":"47 ms","memory":"14.2 MB"}
+      ]
+    },
+    "add-two-numbers": {
+      "id": "2",
+      "title": "Add Two Numbers",
+      "slug": "add-two-numbers",
+      "difficulty": "Medium",
+      "tags": ["Linked List","Math","Recursion"],
+      "topic": "Linked List",
+      "dir": "Linked-List/0002-add-two-numbers",
+      "first_attempt_at": 1750095826,
+      "last_attempt_at": 1783708201,
+      "solved_at": 1750095826,
+      "languages": {
+        "c": {"file":"solution.c","id":1714691904,"status":"Accepted","lang":"c","timestamp":1753715986,"runtime":"4 ms","memory":"12.6 MB"},
+        "cpp": {"file":"solution.cpp","id":2063213255,"status":"Accepted","lang":"cpp","timestamp":1783708201,"runtime":"0 ms","memory":"77.1 MB"}
+      },
+      "submissions": [
+        {"id":1666329486,"status":"Accepted","lang":"c","timestamp":1750095826,"runtime":null,"memory":null},
+        {"id":1714691904,"status":"Accepted","lang":"c","timestamp":1753715986,"runtime":"4 ms","memory":"12.6 MB"},
+        {"id":2063213255,"status":"Accepted","lang":"cpp","timestamp":1783708201,"runtime":"0 ms","memory":"77.1 MB"}
+      ]
+    },
+    "longest-substring-without-repeating-characters": {
+      "id": "3",
+      "title": "Longest Substring Without Repeating Characters",
+      "slug": "longest-substring-without-repeating-characters",
+      "difficulty": "Medium",
+      "tags": ["Hash Table","String","Sliding Window"],
+      "topic": "Hash Table",
+      "dir": "Hash-Table/0003-longest-substring-without-repeating-characters",
+      "first_attempt_at": 1752687653,
+      "last_attempt_at": 1789108005,
+      "solved_at": 1752687653,
+      "languages": {
+        "c": {"file":"solution.c","id":1700400429,"status":"Accepted","lang":"c","timestamp":1752687653,"runtime":"3 ms","memory":"9 MB"},
+        "cpp": {"file":"solution.cpp","id":2138250569,"status":"Accepted","lang":"cpp","timestamp":1789108005,"runtime":"16 ms","memory":"18.6 MB"}
+      },
+      "submissions": [
+        {"id":1700400429,"status":"Accepted","lang":"c","timestamp":1752687653,"runtime":"3 ms","memory":"9 MB"},
+        {"id":2138250569,"status":"Accepted","lang":"cpp","timestamp":1789108005,"runtime":"16 ms","memory":"18.6 MB"}
+      ]
+    },
+    "median-of-two-sorted-arrays": {
+      "id": "4",
+      "title": "Median of Two Sorted Arrays",
+      "slug": "median-of-two-sorted-arrays",
+      "difficulty": "Hard",
+      "tags": ["Array","Binary Search","Divide and Conquer"],
+      "topic": "Array",
+      "dir": "Array/0004-median-of-two-sorted-arrays",
+      "first_attempt_at": 1752777593,
+      "last_attempt_at": 1754315297,
+      "solved_at": 1752777593,
+      "languages": {
+        "c": {"file":"solution.c","id":1723110523,"status":"Accepted","lang":"c","timestamp":1754315297,"runtime":"3 ms","memory":"11.5 MB"}
+      },
+      "submissions": [
+        {"id":1701672864,"status":"Accepted","lang":"c","timestamp":1752777593,"runtime":null,"memory":null},
+        {"id":1718688183,"status":"Accepted","lang":"c","timestamp":1753984869,"runtime":null,"memory":null},
+        {"id":1723110523,"status":"Accepted","lang":"c","timestamp":1754315297,"runtime":"3 ms","memory":"11.5 MB"}
+      ]
+    },
+    "longest-palindromic-substring": {
+      "id": "5",
+      "title": "Longest Palindromic Substring",
+      "slug": "longest-palindromic-substring",
+      "difficulty": "Medium",
+      "tags": ["Two Pointers","String","Dynamic Programming","Manacher"],
+      "topic": "Two Pointers",
+      "dir": "Two-Pointers/0005-longest-palindromic-substring",
+      "first_attempt_at": 1752871708,
+      "last_attempt_at": 1789680522,
+      "solved_at": 1752871708,
+      "languages": {
+        "c": {"file":"solution.c","id":1728129819,"status":"Accepted","lang":"c","timestamp":1754669752,"runtime":"11 ms","memory":"8.3 MB"},
+        "cpp": {"file":"solution.cpp","id":2145179221,"status":"Accepted","lang":"cpp","timestamp":1789680522,"runtime":"111 ms","memory":"26.1 MB"}
+      },
+      "submissions": [
+        {"id":1702861069,"status":"Accepted","lang":"c","timestamp":1752871708,"runtime":null,"memory":null},
+        {"id":1728129819,"status":"Accepted","lang":"c","timestamp":1754669752,"runtime":"11 ms","memory":"8.3 MB"},
+        {"id":2056889450,"status":"Accepted","lang":"cpp","timestamp":1783254126,"runtime":null,"memory":null},
+        {"id":2145179221,"status":"Accepted","lang":"cpp","timestamp":1789680522,"runtime":"111 ms","memory":"26.1 MB"}
+      ]
+    },
+    "reverse-integer": {
+      "id": "7",
+      "title": "Reverse Integer",
+      "slug": "reverse-integer",
+      "difficulty": "Medium",
+      "tags": ["Math"],
+      "topic": "Math",
+      "dir": "Math/0007-reverse-integer",
+      "first_attempt_at": 1752954621,
+      "last_attempt_at": 1754838637,
+      "solved_at": 1752954621,
+      "languages": {
+        "c": {"file":"solution.c","id":1730246752,"status":"Accepted","lang":"c","timestamp":1754838637,"runtime":"0 ms","memory":"8.6 MB"}
+      },
+      "submissions": [
+        {"id":1704002889,"status":"Accepted","lang":"c","timestamp":1752954621,"runtime":null,"memory":null},
+        {"id":1706363629,"status":"Accepted","lang":"c","timestamp":1753122892,"runtime":null,"memory":null},
+        {"id":1730246752,"status":"Accepted","lang":"c","timestamp":1754838637,"runtime":"0 ms","memory":"8.6 MB"}
+      ]
+    },
+    "check-divisibility-by-digit-sum-and-product": {
+      "id": "3622",
+      "title": "Check Divisibility by Digit Sum and Product",
+      "slug": "check-divisibility-by-digit-sum-and-product",
+      "difficulty": "Easy",
+      "tags": ["Math"],
+      "topic": "Math",
+      "dir": "Math/3622-check-divisibility-by-digit-sum-and-product",
+      "first_attempt_at": 1753019856,
+      "last_attempt_at": 1753019863,
+      "solved_at": 1753019856,
+      "languages": {
+        "c": {"file":"solution.c","id":1704819022,"status":"Accepted","lang":"c","timestamp":1753019863,"runtime":"0 ms","memory":"7.7 MB"}
+      },
+      "submissions": [
+        {"id":1704818902,"status":"Accepted","lang":"c","timestamp":1753019856,"runtime":null,"memory":null},
+        {"id":1704819022,"status":"Accepted","lang":"c","timestamp":1753019863,"runtime":"0 ms","memory":"7.7 MB"}
+      ]
+    },
+    "palindrome-number": {
+      "id": "9",
+      "title": "Palindrome Number",
+      "slug": "palindrome-number",
+      "difficulty": "Easy",
+      "tags": ["Math"],
+      "topic": "Math",
+      "dir": "Math/0009-palindrome-number",
+      "first_attempt_at": 1753204066,
+      "last_attempt_at": 1754412990,
+      "solved_at": 1753204066,
+      "languages": {
+        "c": {"file":"solution.c","id":1724666678,"status":"Accepted","lang":"c","timestamp":1754412990,"runtime":"0 ms","memory":"8.2 MB"}
+      },
+      "submissions": [
+        {"id":1707531856,"status":"Accepted","lang":"c","timestamp":1753204066,"runtime":null,"memory":null},
+        {"id":1715501967,"status":"Accepted","lang":"c","timestamp":1753775009,"runtime":null,"memory":null},
+        {"id":1724666678,"status":"Accepted","lang":"c","timestamp":1754412990,"runtime":"0 ms","memory":"8.2 MB"}
+      ]
+    },
+    "valid-palindrome": {
+      "id": "125",
+      "title": "Valid Palindrome",
+      "slug": "valid-palindrome",
+      "difficulty": "Easy",
+      "tags": ["Two Pointers","String"],
+      "topic": "Two Pointers",
+      "dir": "Two-Pointers/0125-valid-palindrome",
+      "first_attempt_at": 1753288676,
+      "last_attempt_at": 1788674909,
+      "solved_at": 1753288676,
+      "languages": {
+        "c": {"file":"solution.c","id":2132510959,"status":"Accepted","lang":"c","timestamp":1788674909,"runtime":"0 ms","memory":"9.2 MB"}
+      },
+      "submissions": [
+        {"id":1708740139,"status":"Accepted","lang":"c","timestamp":1753288676,"runtime":null,"memory":null},
+        {"id":2132510959,"status":"Accepted","lang":"c","timestamp":1788674909,"runtime":"0 ms","memory":"9.2 MB"}
+      ]
+    },
+    "maximum-unique-subarray-sum-after-deletion": {
+      "id": "3487",
+      "title": "Maximum Unique Subarray Sum After Deletion",
+      "slug": "maximum-unique-subarray-sum-after-deletion",
+      "difficulty": "Easy",
+      "tags": ["Array","Hash Table","Greedy"],
+      "topic": "Array",
+      "dir": "Array/3487-maximum-unique-subarray-sum-after-deletion",
+      "first_attempt_at": 1753470808,
+      "last_attempt_at": 1753470808,
+      "solved_at": 1753470808,
+      "languages": {
+        "c": {"file":"solution.c","id":1711427918,"status":"Accepted","lang":"c","timestamp":1753470808,"runtime":"0 ms","memory":"8.9 MB"}
+      },
+      "submissions": [
+        {"id":1711427918,"status":"Accepted","lang":"c","timestamp":1753470808,"runtime":"0 ms","memory":"8.9 MB"}
+      ]
+    },
+    "best-time-to-buy-and-sell-stock-ii": {
+      "id": "122",
+      "title": "Best Time to Buy and Sell Stock II",
+      "slug": "best-time-to-buy-and-sell-stock-ii",
+      "difficulty": "Medium",
+      "tags": ["Array","Dynamic Programming","Greedy"],
+      "topic": "Array",
+      "dir": "Array/0122-best-time-to-buy-and-sell-stock-ii",
+      "first_attempt_at": 1753530317,
+      "last_attempt_at": 1776461349,
+      "solved_at": 1753530317,
+      "languages": {
+        "c": {"file":"solution.c","id":1981292549,"status":"Accepted","lang":"c","timestamp":1776461349,"runtime":"0 ms","memory":"10.2 MB"}
+      },
+      "submissions": [
+        {"id":1712071602,"status":"Accepted","lang":"c","timestamp":1753530317,"runtime":null,"memory":null},
+        {"id":1775345432,"status":"Accepted","lang":"c","timestamp":1758220678,"runtime":null,"memory":null},
+        {"id":1981292549,"status":"Accepted","lang":"c","timestamp":1776461349,"runtime":"0 ms","memory":"10.2 MB"}
+      ]
+    },
+    "count-hills-and-valleys-in-an-array": {
+      "id": "2210",
+      "title": "Count Hills and Valleys in an Array",
+      "slug": "count-hills-and-valleys-in-an-array",
+      "difficulty": "Easy",
+      "tags": ["Array"],
+      "topic": "Array",
+      "dir": "Array/2210-count-hills-and-valleys-in-an-array",
+      "first_attempt_at": 1753627138,
+      "last_attempt_at": 1753627138,
+      "solved_at": 1753627138,
+      "languages": {
+        "c": {"file":"solution.c","id":1713481349,"status":"Accepted","lang":"c","timestamp":1753627138,"runtime":"0 ms","memory":"8.1 MB"}
+      },
+      "submissions": [
+        {"id":1713481349,"status":"Accepted","lang":"c","timestamp":1753627138,"runtime":"0 ms","memory":"8.1 MB"}
+      ]
+    },
+    "pascals-triangle": {
+      "id": "118",
+      "title": "Pascal's Triangle",
+      "slug": "pascals-triangle",
+      "difficulty": "Easy",
+      "tags": ["Array","Dynamic Programming"],
+      "topic": "Array",
+      "dir": "Array/0118-pascals-triangle",
+      "first_attempt_at": 1754059202,
+      "last_attempt_at": 1780493951,
+      "solved_at": 1754059202,
+      "languages": {
+        "c": {"file":"solution.c","id":1983966113,"status":"Accepted","lang":"c","timestamp":1776719828,"runtime":"0 ms","memory":"11.6 MB"},
+        "cpp": {"file":"solution.cpp","id":2021288602,"status":"Accepted","lang":"cpp","timestamp":1780493951,"runtime":"0 ms","memory":"9.6 MB"}
+      },
+      "submissions": [
+        {"id":1719614554,"status":"Accepted","lang":"c","timestamp":1754059202,"runtime":null,"memory":null},
+        {"id":1983032744,"status":"Accepted","lang":"c","timestamp":1776633403,"runtime":null,"memory":null},
+        {"id":1983966113,"status":"Accepted","lang":"c","timestamp":1776719828,"runtime":"0 ms","memory":"11.6 MB"},
+        {"id":2021288602,"status":"Accepted","lang":"cpp","timestamp":1780493951,"runtime":"0 ms","memory":"9.6 MB"}
+      ]
+    },
+    "find-the-longest-balanced-substring-of-a-binary-string": {
+      "id": "2609",
+      "title": "Find the Longest Balanced Substring of a Binary String",
+      "slug": "find-the-longest-balanced-substring-of-a-binary-string",
+      "difficulty": "Easy",
+      "tags": ["String"],
+      "topic": "String",
+      "dir": "String/2609-find-the-longest-balanced-substring-of-a-binary-string",
+      "first_attempt_at": 1754151064,
+      "last_attempt_at": 1754151064,
+      "solved_at": 1754151064,
+      "languages": {
+        "c": {"file":"solution.c","id":1720914521,"status":"Accepted","lang":"c","timestamp":1754151064,"runtime":"4 ms","memory":"8.9 MB"}
+      },
+      "submissions": [
+        {"id":1720914521,"status":"Accepted","lang":"c","timestamp":1754151064,"runtime":"4 ms","memory":"8.9 MB"}
+      ]
+    },
+    "minimum-add-to-make-parentheses-valid": {
+      "id": "921",
+      "title": "Minimum Add to Make Parentheses Valid",
+      "slug": "minimum-add-to-make-parentheses-valid",
+      "difficulty": "Medium",
+      "tags": ["String","Stack","Greedy","Bracket Sequences"],
+      "topic": "String",
+      "dir": "String/0921-minimum-add-to-make-parentheses-valid",
+      "first_attempt_at": 1754231375,
+      "last_attempt_at": 1791291444,
+      "solved_at": 1754231375,
+      "languages": {
+        "python": {"file":"solution_python2.py","id":1721979682,"status":"Accepted","lang":"python","timestamp":1754231375,"runtime":"4 ms","memory":"12.4 MB"},
+        "cpp": {"file":"solution.cpp","id":2164236122,"status":"Accepted","lang":"cpp","timestamp":1791291444,"runtime":"1 ms","memory":"9.8 MB"}
+      },
+      "submissions": [
+        {"id":1721979682,"status":"Accepted","lang":"python","timestamp":1754231375,"runtime":"4 ms","memory":"12.4 MB"},
+        {"id":2164236122,"status":"Accepted","lang":"cpp","timestamp":1791291444,"runtime":"1 ms","memory":"9.8 MB"}
+      ]
+    }
+  }
+}
