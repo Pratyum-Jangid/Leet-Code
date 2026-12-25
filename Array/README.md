@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 254 | 254 | 0 | 92 | 137 | 25 |
+| 255 | 255 | 0 | 92 | 138 | 25 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -73,6 +73,7 @@
 | 239 | [Sliding Window Maximum](../Array/0239-sliding-window-maximum/README.md) | Hard | Solved | 1 | cpp | 2026-09-01 |
 | 240 | [Search a 2D Matrix II](../Array/0240-search-a-2d-matrix-ii/README.md) | Medium | Solved | 1 | cpp | 2026-07-01 |
 | 283 | [Move Zeroes](../Array/0283-move-zeroes/README.md) | Easy | Solved | 3 | cpp | 2026-03-09 |
+| 287 | [Find the Duplicate Number](../Array/0287-find-the-duplicate-number/README.md) | Medium | Solved | 1 | cpp | 2026-12-25 |
 | 315 | [Count of Smaller Numbers After Self](../Array/0315-count-of-smaller-numbers-after-self/README.md) | Hard | Solved | 1 | cpp | 2026-12-23 |
 | 334 | [Increasing Triplet Subsequence](../Array/0334-increasing-triplet-subsequence/README.md) | Medium | Solved | 1 | c | 2025-10-11 |
 | 410 | [Split Array Largest Sum](../Array/0410-split-array-largest-sum/README.md) | Hard | Solved | 1 | cpp | 2026-06-30 |

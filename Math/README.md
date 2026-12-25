@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 46 | 46 | 0 | 25 | 19 | 2 |
+| 47 | 47 | 0 | 25 | 20 | 2 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -26,6 +26,7 @@
 | 405 | [Convert a Number to Hexadecimal](../Math/0405-convert-a-number-to-hexadecimal/README.md) | Easy | Solved | 1 | cpp | 2026-08-14 |
 | 507 | [Perfect Number](../Math/0507-perfect-number/README.md) | Easy | Solved | 1 | cpp | 2026-10-03 |
 | 509 | [Fibonacci Number](../Math/0509-fibonacci-number/README.md) | Easy | Solved | 1 | cpp | 2026-08-27 |
+| 672 | [Bulb Switcher II](../Math/0672-bulb-switcher-ii/README.md) | Medium | Solved | 1 | cpp | 2026-12-25 |
 | 836 | [Rectangle Overlap](../Math/0836-rectangle-overlap/README.md) | Easy | Solved | 1 | cpp | 2026-09-14 |
 | 837 | [New 21 Game](../Math/0837-new-21-game/README.md) | Medium | Solved | 1 | c | 2025-08-17 |
 | 1071 | [Greatest Common Divisor of Strings](../Math/1071-greatest-common-divisor-of-strings/README.md) | Easy | Solved | 1 | c | 2025-08-21 |

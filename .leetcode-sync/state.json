@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_through": 2224160776,
+  "synced_through": 2224431363,
   "problems": {
     "two-sum": {
       "id": "1",
@@ -8053,6 +8053,42 @@
       },
       "submissions": [
         {"id":2224160776,"status":"Accepted","lang":"cpp","timestamp":1798134303,"runtime":"0 ms","memory":"13 MB"}
+      ]
+    },
+    "bulb-switcher-ii": {
+      "id": "672",
+      "title": "Bulb Switcher II",
+      "slug": "bulb-switcher-ii",
+      "difficulty": "Medium",
+      "tags": ["Math","Bit Manipulation","Depth-First Search","Breadth-First Search"],
+      "topic": "Math",
+      "dir": "Math/0672-bulb-switcher-ii",
+      "first_attempt_at": 1798184683,
+      "last_attempt_at": 1798184683,
+      "solved_at": 1798184683,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2224421943,"status":"Accepted","lang":"cpp","timestamp":1798184683,"runtime":"0 ms","memory":"7.8 MB"}
+      },
+      "submissions": [
+        {"id":2224421943,"status":"Accepted","lang":"cpp","timestamp":1798184683,"runtime":"0 ms","memory":"7.8 MB"}
+      ]
+    },
+    "find-the-duplicate-number": {
+      "id": "287",
+      "title": "Find the Duplicate Number",
+      "slug": "find-the-duplicate-number",
+      "difficulty": "Medium",
+      "tags": ["Array","Two Pointers","Binary Search","Bit Manipulation","Pigeonhole Principle","Floyd's Cycle Finding Algorithm"],
+      "topic": "Array",
+      "dir": "Array/0287-find-the-duplicate-number",
+      "first_attempt_at": 1798185902,
+      "last_attempt_at": 1798185902,
+      "solved_at": 1798185902,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2224431363,"status":"Accepted","lang":"cpp","timestamp":1798185902,"runtime":"4 ms","memory":"64.9 MB"}
+      },
+      "submissions": [
+        {"id":2224431363,"status":"Accepted","lang":"cpp","timestamp":1798185902,"runtime":"4 ms","memory":"64.9 MB"}
       ]
     }
   }

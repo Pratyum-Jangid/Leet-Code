@@ -46,6 +46,7 @@ Filed under their main topic, but they use this one too.
 | 202 | [Happy Number](../Hash-Table/0202-happy-number/README.md) | Hash Table | Easy | Solved |
 | 234 | [Palindrome Linked List](../Linked-List/0234-palindrome-linked-list/README.md) | Linked List | Easy | Solved |
 | 283 | [Move Zeroes](../Array/0283-move-zeroes/README.md) | Array | Easy | Solved |
+| 287 | [Find the Duplicate Number](../Array/0287-find-the-duplicate-number/README.md) | Array | Medium | Solved |
 | 455 | [Assign Cookies](../Array/0455-assign-cookies/README.md) | Array | Easy | Solved |
 | 567 | [Permutation in String](../Hash-Table/0567-permutation-in-string/README.md) | Hash Table | Medium | Solved |
 | 611 | [Valid Triangle Number](../Array/0611-valid-triangle-number/README.md) | Array | Medium | Solved |

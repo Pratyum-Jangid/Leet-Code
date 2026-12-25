@@ -4,14 +4,14 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Problems | Solved | Attempted | Easy solved | Medium solved | Hard solved | Last activity |
 | --- | --- | --- | --- | --- | --- | --- |
-| 441 | 441 | 0 | 174 | 228 | 39 | 2026-12-24 |
+| 443 | 443 | 0 | 174 | 230 | 39 | 2026-12-25 |
 
 ## Topics
 
 | Topic | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Array](Array/README.md) | 254 | 254 | 0 | 92 | 137 | 25 |
-| [Math](Math/README.md) | 46 | 46 | 0 | 25 | 19 | 2 |
+| [Array](Array/README.md) | 255 | 255 | 0 | 92 | 138 | 25 |
+| [Math](Math/README.md) | 47 | 47 | 0 | 25 | 20 | 2 |
 | [String](String/README.md) | 40 | 40 | 0 | 14 | 23 | 3 |
 | [Hash Table](Hash-Table/README.md) | 32 | 32 | 0 | 11 | 18 | 3 |
 | [Linked List](Linked-List/README.md) | 19 | 19 | 0 | 4 | 13 | 2 |
@@ -31,6 +31,8 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Date | Problem | Result | Language |
 | --- | --- | --- | --- |
+| 2026-12-25 | [287. Find the Duplicate Number](Array/0287-find-the-duplicate-number/README.md) | Accepted | cpp |
+| 2026-12-25 | [672. Bulb Switcher II](Math/0672-bulb-switcher-ii/README.md) | Accepted | cpp |
 | 2026-12-24 | [414. Third Maximum Number](Array/0414-third-maximum-number/README.md) | Accepted | cpp |
 | 2026-12-24 | [319. Bulb Switcher](Math/0319-bulb-switcher/README.md) | Accepted | cpp |
 | 2026-12-23 | [315. Count of Smaller Numbers After Self](Array/0315-count-of-smaller-numbers-after-self/README.md) | Accepted | cpp |
@@ -44,14 +46,12 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 2026-12-23 | [43. Multiply Strings](Math/0043-multiply-strings/README.md) | Accepted | cpp |
 | 2026-12-23 | [2262. Total Appeal of A String](Hash-Table/2262-total-appeal-of-a-string/README.md) | Accepted | cpp |
 | 2026-12-22 | [70. Climbing Stairs](Math/0070-climbing-stairs/README.md) | Accepted | cpp |
-| 2026-12-22 | [67. Add Binary](Math/0067-add-binary/README.md) | Accepted | cpp |
-| 2026-12-22 | [3545. Minimum Deletions for At Most K Distinct Characters](Hash-Table/3545-minimum-deletions-for-at-most-k-distinct-characters/README.md) | Accepted | cpp |
 
 ## Progress by month
 
 | Month | Problems solved | Submissions |
 | --- | --- | --- |
-| 2026-12 | 16 | 18 |
+| 2026-12 | 18 | 20 |
 | 2026-11 | 1 | 5 |
 | 2026-10 | 63 | 70 |
 | 2026-09 | 37 | 47 |
@@ -202,6 +202,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 263 | [Ugly Number](Math/0263-ugly-number/README.md) | [Math](Math/README.md) | Easy | Solved | 1 | 2026-10-10 | 2026-10-10 |
 | 282 | [Expression Add Operators](Math/0282-expression-add-operators/README.md) | [Math](Math/README.md) | Hard | Solved | 1 | 2026-08-05 | 2026-08-05 |
 | 283 | [Move Zeroes](Array/0283-move-zeroes/README.md) | [Array](Array/README.md) | Easy | Solved | 3 | 2026-03-09 | 2026-03-09 |
+| 287 | [Find the Duplicate Number](Array/0287-find-the-duplicate-number/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-12-25 | 2026-12-25 |
 | 315 | [Count of Smaller Numbers After Self](Array/0315-count-of-smaller-numbers-after-self/README.md) | [Array](Array/README.md) | Hard | Solved | 1 | 2026-12-23 | 2026-12-23 |
 | 316 | [Remove Duplicate Letters](String/0316-remove-duplicate-letters/README.md) | [String](String/README.md) | Medium | Solved | 2 | 2026-07-19 | 2026-07-19 |
 | 319 | [Bulb Switcher](Math/0319-bulb-switcher/README.md) | [Math](Math/README.md) | Medium | Solved | 1 | 2026-12-24 | 2026-12-24 |
@@ -248,6 +249,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 643 | [Maximum Average Subarray I](Array/0643-maximum-average-subarray-i/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2026-03-12 | 2026-03-12 |
 | 649 | [Dota2 Senate](String/0649-dota2-senate/README.md) | [String](String/README.md) | Medium | Solved | 2 | 2026-04-12 | 2026-04-12 |
 | 662 | [Maximum Width of Binary Tree](Tree/0662-maximum-width-of-binary-tree/README.md) | [Tree](Tree/README.md) | Medium | Solved | 1 | 2026-10-27 | 2026-10-27 |
+| 672 | [Bulb Switcher II](Math/0672-bulb-switcher-ii/README.md) | [Math](Math/README.md) | Medium | Solved | 1 | 2026-12-25 | 2026-12-25 |
 | 678 | [Valid Parenthesis String](String/0678-valid-parenthesis-string/README.md) | [String](String/README.md) | Medium | Solved | 1 | 2026-10-04 | 2026-10-04 |
 | 682 | [Baseball Game](Array/0682-baseball-game/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2026-08-17 | 2026-08-17 |
 | 693 | [Binary Number with Alternating Bits](Bit-Manipulation/0693-binary-number-with-alternating-bits/README.md) | [Bit Manipulation](Bit-Manipulation/README.md) | Easy | Solved | 1 | 2026-08-12 | 2026-08-12 |

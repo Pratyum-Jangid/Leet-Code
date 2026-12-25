@@ -30,6 +30,7 @@ Filed under their main topic, but they use this one too.
 | 236 | [Lowest Common Ancestor of a Binary Tree](../Tree/0236-lowest-common-ancestor-of-a-binary-tree/README.md) | Tree | Medium | Solved |
 | 543 | [Diameter of Binary Tree](../Tree/0543-diameter-of-binary-tree/README.md) | Tree | Easy | Solved |
 | 662 | [Maximum Width of Binary Tree](../Tree/0662-maximum-width-of-binary-tree/README.md) | Tree | Medium | Solved |
+| 672 | [Bulb Switcher II](../Math/0672-bulb-switcher-ii/README.md) | Math | Medium | Solved |
 | 897 | [Increasing Order Search Tree](../Stack/0897-increasing-order-search-tree/README.md) | Stack | Easy | Solved |
 | 987 | [Vertical Order Traversal of a Binary Tree](../Hash-Table/0987-vertical-order-traversal-of-a-binary-tree/README.md) | Hash Table | Hard | Solved |
 | 1110 | [Delete Nodes And Return Forest](../Array/1110-delete-nodes-and-return-forest/README.md) | Array | Medium | Solved |
