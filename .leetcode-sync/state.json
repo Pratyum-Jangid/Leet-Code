@@ -2774,6 +2774,282 @@
       "submissions": [
         {"id":2010632680,"status":"Accepted","lang":"cpp","timestamp":1779530545,"runtime":"0 ms","memory":"50.3 MB"}
       ]
+    },
+    "single-number": {
+      "id": "136",
+      "title": "Single Number",
+      "slug": "single-number",
+      "difficulty": "Easy",
+      "tags": ["Array","Bit Manipulation"],
+      "topic": "Array",
+      "dir": "Array/0136-single-number",
+      "first_attempt_at": 1779530801,
+      "last_attempt_at": 1786596852,
+      "solved_at": 1779530801,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2104965486,"status":"Accepted","lang":"cpp","timestamp":1786596852,"runtime":"0 ms","memory":"20.7 MB"}
+      },
+      "submissions": [
+        {"id":2010635834,"status":"Accepted","lang":"cpp","timestamp":1779530801,"runtime":null,"memory":null},
+        {"id":2045001753,"status":"Accepted","lang":"cpp","timestamp":1782327078,"runtime":null,"memory":null},
+        {"id":2104965486,"status":"Accepted","lang":"cpp","timestamp":1786596852,"runtime":"0 ms","memory":"20.7 MB"}
+      ]
+    },
+    "sort-colors": {
+      "id": "75",
+      "title": "Sort Colors",
+      "slug": "sort-colors",
+      "difficulty": "Medium",
+      "tags": ["Array","Two Pointers","Sorting","Quicksort","Bubble Sort"],
+      "topic": "Array",
+      "dir": "Array/0075-sort-colors",
+      "first_attempt_at": 1780159960,
+      "last_attempt_at": 1798022688,
+      "solved_at": 1780159960,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2223239251,"status":"Accepted","lang":"cpp","timestamp":1798022688,"runtime":"0 ms","memory":"11.8 MB"}
+      },
+      "submissions": [
+        {"id":2017420330,"status":"Accepted","lang":"cpp","timestamp":1780159960,"runtime":null,"memory":null},
+        {"id":2223239251,"status":"Accepted","lang":"cpp","timestamp":1798022688,"runtime":"0 ms","memory":"11.8 MB"}
+      ]
+    },
+    "maximum-subarray": {
+      "id": "53",
+      "title": "Maximum Subarray",
+      "slug": "maximum-subarray",
+      "difficulty": "Medium",
+      "tags": ["Array","Divide and Conquer","Dynamic Programming"],
+      "topic": "Array",
+      "dir": "Array/0053-maximum-subarray",
+      "first_attempt_at": 1780162245,
+      "last_attempt_at": 1780162245,
+      "solved_at": 1780162245,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2017452377,"status":"Accepted","lang":"cpp","timestamp":1780162245,"runtime":"0 ms","memory":"71.6 MB"}
+      },
+      "submissions": [
+        {"id":2017452377,"status":"Accepted","lang":"cpp","timestamp":1780162245,"runtime":"0 ms","memory":"71.6 MB"}
+      ]
+    },
+    "best-time-to-buy-and-sell-stock": {
+      "id": "121",
+      "title": "Best Time to Buy and Sell Stock",
+      "slug": "best-time-to-buy-and-sell-stock",
+      "difficulty": "Easy",
+      "tags": ["Array","Dynamic Programming"],
+      "topic": "Array",
+      "dir": "Array/0121-best-time-to-buy-and-sell-stock",
+      "first_attempt_at": 1780163898,
+      "last_attempt_at": 1793381360,
+      "solved_at": 1780163898,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2185690783,"status":"Accepted","lang":"cpp","timestamp":1793381360,"runtime":"1 ms","memory":"97.3 MB"}
+      },
+      "submissions": [
+        {"id":2017475919,"status":"Accepted","lang":"cpp","timestamp":1780163898,"runtime":null,"memory":null},
+        {"id":2185690783,"status":"Accepted","lang":"cpp","timestamp":1793381360,"runtime":"1 ms","memory":"97.3 MB"}
+      ]
+    },
+    "rearrange-array-elements-by-sign": {
+      "id": "2149",
+      "title": "Rearrange Array Elements by Sign",
+      "slug": "rearrange-array-elements-by-sign",
+      "difficulty": "Medium",
+      "tags": ["Array","Two Pointers","Simulation"],
+      "topic": "Array",
+      "dir": "Array/2149-rearrange-array-elements-by-sign",
+      "first_attempt_at": 1780169269,
+      "last_attempt_at": 1780169269,
+      "solved_at": 1780169269,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2017537341,"status":"Accepted","lang":"cpp","timestamp":1780169269,"runtime":"8 ms","memory":"145.1 MB"}
+      },
+      "submissions": [
+        {"id":2017537341,"status":"Accepted","lang":"cpp","timestamp":1780169269,"runtime":"8 ms","memory":"145.1 MB"}
+      ]
+    },
+    "next-permutation": {
+      "id": "31",
+      "title": "Next Permutation",
+      "slug": "next-permutation",
+      "difficulty": "Medium",
+      "tags": ["Array","Two Pointers"],
+      "topic": "Array",
+      "dir": "Array/0031-next-permutation",
+      "first_attempt_at": 1780220076,
+      "last_attempt_at": 1780220076,
+      "solved_at": 1780220076,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2018027867,"status":"Accepted","lang":"cpp","timestamp":1780220076,"runtime":"0 ms","memory":"15.8 MB"}
+      },
+      "submissions": [
+        {"id":2018027867,"status":"Accepted","lang":"cpp","timestamp":1780220076,"runtime":"0 ms","memory":"15.8 MB"}
+      ]
+    },
+    "set-matrix-zeroes": {
+      "id": "73",
+      "title": "Set Matrix Zeroes",
+      "slug": "set-matrix-zeroes",
+      "difficulty": "Medium",
+      "tags": ["Array","Hash Table","Matrix"],
+      "topic": "Array",
+      "dir": "Array/0073-set-matrix-zeroes",
+      "first_attempt_at": 1780423155,
+      "last_attempt_at": 1780423155,
+      "solved_at": 1780423155,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2020488219,"status":"Accepted","lang":"cpp","timestamp":1780423155,"runtime":"0 ms","memory":"20.8 MB"}
+      },
+      "submissions": [
+        {"id":2020488219,"status":"Accepted","lang":"cpp","timestamp":1780423155,"runtime":"0 ms","memory":"20.8 MB"}
+      ]
+    },
+    "rotate-image": {
+      "id": "48",
+      "title": "Rotate Image",
+      "slug": "rotate-image",
+      "difficulty": "Medium",
+      "tags": ["Array","Math","Matrix"],
+      "topic": "Array",
+      "dir": "Array/0048-rotate-image",
+      "first_attempt_at": 1780424706,
+      "last_attempt_at": 1780424706,
+      "solved_at": 1780424706,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2020517828,"status":"Accepted","lang":"cpp","timestamp":1780424706,"runtime":"0 ms","memory":"10.2 MB"}
+      },
+      "submissions": [
+        {"id":2020517828,"status":"Accepted","lang":"cpp","timestamp":1780424706,"runtime":"0 ms","memory":"10.2 MB"}
+      ]
+    },
+    "earliest-finish-time-for-land-and-water-rides-i": {
+      "id": "3633",
+      "title": "Earliest Finish Time for Land and Water Rides I",
+      "slug": "earliest-finish-time-for-land-and-water-rides-i",
+      "difficulty": "Easy",
+      "tags": ["Array","Two Pointers","Binary Search","Greedy","Sorting"],
+      "topic": "Array",
+      "dir": "Array/3633-earliest-finish-time-for-land-and-water-rides-i",
+      "first_attempt_at": 1780426024,
+      "last_attempt_at": 1780426024,
+      "solved_at": 1780426024,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2020538704,"status":"Accepted","lang":"cpp","timestamp":1780426024,"runtime":"13 ms","memory":"91.9 MB"}
+      },
+      "submissions": [
+        {"id":2020538704,"status":"Accepted","lang":"cpp","timestamp":1780426024,"runtime":"13 ms","memory":"91.9 MB"}
+      ]
+    },
+    "spiral-matrix": {
+      "id": "54",
+      "title": "Spiral Matrix",
+      "slug": "spiral-matrix",
+      "difficulty": "Medium",
+      "tags": ["Array","Matrix","Simulation"],
+      "topic": "Array",
+      "dir": "Array/0054-spiral-matrix",
+      "first_attempt_at": 1780428390,
+      "last_attempt_at": 1780428390,
+      "solved_at": 1780428390,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2020568782,"status":"Accepted","lang":"cpp","timestamp":1780428390,"runtime":"0 ms","memory":"9.4 MB"}
+      },
+      "submissions": [
+        {"id":2020568782,"status":"Accepted","lang":"cpp","timestamp":1780428390,"runtime":"0 ms","memory":"9.4 MB"}
+      ]
+    },
+    "subarray-sum-equals-k": {
+      "id": "560",
+      "title": "Subarray Sum Equals K",
+      "slug": "subarray-sum-equals-k",
+      "difficulty": "Medium",
+      "tags": ["Array","Hash Table","Prefix Sum"],
+      "topic": "Array",
+      "dir": "Array/0560-subarray-sum-equals-k",
+      "first_attempt_at": 1780428752,
+      "last_attempt_at": 1780428752,
+      "solved_at": 1780428752,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2020572692,"status":"Accepted","lang":"cpp","timestamp":1780428752,"runtime":"1614 ms","memory":"34.2 MB"}
+      },
+      "submissions": [
+        {"id":2020572692,"status":"Accepted","lang":"cpp","timestamp":1780428752,"runtime":"1614 ms","memory":"34.2 MB"}
+      ]
+    },
+    "3sum": {
+      "id": "15",
+      "title": "3Sum",
+      "slug": "3sum",
+      "difficulty": "Medium",
+      "tags": ["Array","Two Pointers","Sorting"],
+      "topic": "Array",
+      "dir": "Array/0015-3sum",
+      "first_attempt_at": 1780495080,
+      "last_attempt_at": 1780495080,
+      "solved_at": 1780495080,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2021304745,"status":"Accepted","lang":"cpp","timestamp":1780495080,"runtime":"43 ms","memory":"29.2 MB"}
+      },
+      "submissions": [
+        {"id":2021304745,"status":"Accepted","lang":"cpp","timestamp":1780495080,"runtime":"43 ms","memory":"29.2 MB"}
+      ]
+    },
+    "4sum": {
+      "id": "18",
+      "title": "4Sum",
+      "slug": "4sum",
+      "difficulty": "Medium",
+      "tags": ["Array","Two Pointers","Sorting"],
+      "topic": "Array",
+      "dir": "Array/0018-4sum",
+      "first_attempt_at": 1780508557,
+      "last_attempt_at": 1780508557,
+      "solved_at": 1780508557,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2021525615,"status":"Accepted","lang":"cpp","timestamp":1780508557,"runtime":"23 ms","memory":"17.5 MB"}
+      },
+      "submissions": [
+        {"id":2021525615,"status":"Accepted","lang":"cpp","timestamp":1780508557,"runtime":"23 ms","memory":"17.5 MB"}
+      ]
+    },
+    "total-waviness-of-numbers-in-range-i": {
+      "id": "3751",
+      "title": "Total Waviness of Numbers in Range I",
+      "slug": "total-waviness-of-numbers-in-range-i",
+      "difficulty": "Medium",
+      "tags": ["Math","Dynamic Programming","Enumeration"],
+      "topic": "Math",
+      "dir": "Math/3751-total-waviness-of-numbers-in-range-i",
+      "first_attempt_at": 1780608499,
+      "last_attempt_at": 1780608499,
+      "solved_at": 1780608499,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2022705729,"status":"Accepted","lang":"cpp","timestamp":1780608499,"runtime":"451 ms","memory":"118.6 MB"}
+      },
+      "submissions": [
+        {"id":2022705729,"status":"Accepted","lang":"cpp","timestamp":1780608499,"runtime":"451 ms","memory":"118.6 MB"}
+      ]
+    },
+    "merge-intervals": {
+      "id": "56",
+      "title": "Merge Intervals",
+      "slug": "merge-intervals",
+      "difficulty": "Medium",
+      "tags": ["Array","Sorting","Quicksort"],
+      "topic": "Array",
+      "dir": "Array/0056-merge-intervals",
+      "first_attempt_at": 1780651207,
+      "last_attempt_at": 1789582829,
+      "solved_at": 1780651207,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2144005163,"status":"Accepted","lang":"cpp","timestamp":1789582829,"runtime":"7 ms","memory":"24.2 MB"}
+      },
+      "submissions": [
+        {"id":2023116550,"status":"Accepted","lang":"cpp","timestamp":1780651207,"runtime":null,"memory":null},
+        {"id":2077556906,"status":"Accepted","lang":"cpp","timestamp":1784745074,"runtime":null,"memory":null},
+        {"id":2144005163,"status":"Accepted","lang":"cpp","timestamp":1789582829,"runtime":"7 ms","memory":"24.2 MB"}
+      ]
     }
   }
 }
