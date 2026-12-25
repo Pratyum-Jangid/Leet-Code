@@ -26,7 +26,10 @@ Filed under their main topic, but they use this one too.
 | 124 | [Binary Tree Maximum Path Sum](../Dynamic-Programming/0124-binary-tree-maximum-path-sum/README.md) | Dynamic Programming | Hard | Solved |
 | 144 | [Binary Tree Preorder Traversal](../Stack/0144-binary-tree-preorder-traversal/README.md) | Stack | Easy | Solved |
 | 145 | [Binary Tree Postorder Traversal](../Stack/0145-binary-tree-postorder-traversal/README.md) | Stack | Easy | Solved |
+| 199 | [Binary Tree Right Side View](../Tree/0199-binary-tree-right-side-view/README.md) | Tree | Medium | Solved |
+| 236 | [Lowest Common Ancestor of a Binary Tree](../Tree/0236-lowest-common-ancestor-of-a-binary-tree/README.md) | Tree | Medium | Solved |
 | 543 | [Diameter of Binary Tree](../Tree/0543-diameter-of-binary-tree/README.md) | Tree | Easy | Solved |
+| 662 | [Maximum Width of Binary Tree](../Tree/0662-maximum-width-of-binary-tree/README.md) | Tree | Medium | Solved |
 | 897 | [Increasing Order Search Tree](../Stack/0897-increasing-order-search-tree/README.md) | Stack | Easy | Solved |
 | 987 | [Vertical Order Traversal of a Binary Tree](../Hash-Table/0987-vertical-order-traversal-of-a-binary-tree/README.md) | Hash Table | Hard | Solved |
 | 1110 | [Delete Nodes And Return Forest](../Array/1110-delete-nodes-and-return-forest/README.md) | Array | Medium | Solved |

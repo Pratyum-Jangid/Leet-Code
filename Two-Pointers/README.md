@@ -53,7 +53,9 @@ Filed under their main topic, but they use this one too.
 | 845 | [Longest Mountain in Array](../Array/0845-longest-mountain-in-array/README.md) | Array | Medium | Solved |
 | 876 | [Middle of the Linked List](../Linked-List/0876-middle-of-the-linked-list/README.md) | Linked List | Easy | Solved |
 | 881 | [Boats to Save People](../Array/0881-boats-to-save-people/README.md) | Array | Medium | Solved |
+| 905 | [Sort Array By Parity](../Array/0905-sort-array-by-parity/README.md) | Array | Easy | Solved |
 | 977 | [Squares of a Sorted Array](../Array/0977-squares-of-a-sorted-array/README.md) | Array | Easy | Solved |
+| 1385 | [Find the Distance Value Between Two Arrays](../Array/1385-find-the-distance-value-between-two-arrays/README.md) | Array | Easy | Solved |
 | 1679 | [Max Number of K-Sum Pairs](../Array/1679-max-number-of-k-sum-pairs/README.md) | Array | Medium | Solved |
 | 1721 | [Swapping Nodes in a Linked List](../Linked-List/1721-swapping-nodes-in-a-linked-list/README.md) | Linked List | Medium | Solved |
 | 1793 | [Maximum Score of a Good Subarray](../Array/1793-maximum-score-of-a-good-subarray/README.md) | Array | Hard | Solved |

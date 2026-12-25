@@ -22,6 +22,7 @@ Filed under their main topic, but they use this one too.
 | # | Problem | Filed under | Difficulty | Status |
 | --- | --- | --- | --- | --- |
 | 29 | [Divide Two Integers](../Math/0029-divide-two-integers/README.md) | Math | Medium | Solved |
+| 67 | [Add Binary](../Math/0067-add-binary/README.md) | Math | Medium | Solved |
 | 78 | [Subsets](../Array/0078-subsets/README.md) | Array | Medium | Solved |
 | 90 | [Subsets II](../Array/0090-subsets-ii/README.md) | Array | Medium | Solved |
 | 136 | [Single Number](../Array/0136-single-number/README.md) | Array | Easy | Solved |

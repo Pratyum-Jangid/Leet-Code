@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 247 | 247 | 0 | 87 | 136 | 24 |
+| 249 | 249 | 0 | 89 | 136 | 24 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -108,6 +108,7 @@
 | 881 | [Boats to Save People](../Array/0881-boats-to-save-people/README.md) | Medium | Solved | 1 | cpp | 2026-08-26 |
 | 888 | [Fair Candy Swap](../Array/0888-fair-candy-swap/README.md) | Easy | Solved | 1 | cpp | 2026-03-31 |
 | 904 | [Fruit Into Baskets](../Array/0904-fruit-into-baskets/README.md) | Medium | Solved | 1 | cpp | 2026-09-14 |
+| 905 | [Sort Array By Parity](../Array/0905-sort-array-by-parity/README.md) | Easy | Solved | 1 | cpp | 2026-12-23 |
 | 907 | [Sum of Subarray Minimums](../Array/0907-sum-of-subarray-minimums/README.md) | Medium | Solved | 2 | cpp | 2026-04-07 |
 | 908 | [Smallest Range I](../Array/0908-smallest-range-i/README.md) | Easy | Solved | 1 | cpp | 2026-07-30 |
 | 912 | [Sort an Array](../Array/0912-sort-an-array/README.md) | Medium | Solved | 1 | cpp | 2025-11-11 |
@@ -131,6 +132,7 @@
 | 1331 | [Rank Transform of an Array](../Array/1331-rank-transform-of-an-array/README.md) | Easy | Solved | 1 | cpp | 2026-07-12 |
 | 1343 | [Number of Sub-arrays of Size K and Average Greater than or Equal to Threshold](../Array/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/README.md) | Medium | Solved | 1 | cpp | 2026-09-10 |
 | 1345 | [Jump Game IV](../Array/1345-jump-game-iv/README.md) | Hard | Solved | 1 | cpp | 2026-10-13 |
+| 1385 | [Find the Distance Value Between Two Arrays](../Array/1385-find-the-distance-value-between-two-arrays/README.md) | Easy | Solved | 1 | cpp | 2026-11-05 |
 | 1386 | [Cinema Seat Allocation](../Array/1386-cinema-seat-allocation/README.md) | Medium | Solved | 1 | cpp | 2026-08-19 |
 | 1423 | [Maximum Points You Can Obtain from Cards](../Array/1423-maximum-points-you-can-obtain-from-cards/README.md) | Medium | Solved | 1 | cpp | 2026-10-22 |
 | 1425 | [Constrained Subsequence Sum](../Array/1425-constrained-subsequence-sum/README.md) | Hard | Solved | 1 | cpp | 2026-09-02 |

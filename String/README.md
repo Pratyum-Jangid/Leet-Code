@@ -4,11 +4,12 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 39 | 39 | 0 | 14 | 23 | 2 |
+| 40 | 40 | 0 | 14 | 23 | 3 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
 | 8 | [String to Integer (atoi)](../String/0008-string-to-integer-atoi/README.md) | Medium | Solved | 2 | cpp | 2026-07-05 |
+| 10 | [Regular Expression Matching](../String/0010-regular-expression-matching/README.md) | Hard | Solved | 1 | cpp | 2026-12-23 |
 | 20 | [Valid Parentheses](../String/0020-valid-parentheses/README.md) | Easy | Solved | 1 | cpp | 2026-08-17 |
 | 22 | [Generate Parentheses](../String/0022-generate-parentheses/README.md) | Medium | Solved | 1 | cpp | 2026-07-15 |
 | 71 | [Simplify Path](../String/0071-simplify-path/README.md) | Medium | Solved | 2 | cpp | 2026-08-18 |
@@ -56,9 +57,12 @@ Filed under their main topic, but they use this one too.
 | --- | --- | --- | --- | --- |
 | 3 | [Longest Substring Without Repeating Characters](../Hash-Table/0003-longest-substring-without-repeating-characters/README.md) | Hash Table | Medium | Solved |
 | 5 | [Longest Palindromic Substring](../Two-Pointers/0005-longest-palindromic-substring/README.md) | Two Pointers | Medium | Solved |
+| 12 | [Integer to Roman](../Hash-Table/0012-integer-to-roman/README.md) | Hash Table | Medium | Solved |
 | 13 | [Roman to Integer](../Hash-Table/0013-roman-to-integer/README.md) | Hash Table | Easy | Solved |
 | 14 | [Longest Common Prefix](../Array/0014-longest-common-prefix/README.md) | Array | Easy | Solved |
 | 17 | [Letter Combinations of a Phone Number](../Hash-Table/0017-letter-combinations-of-a-phone-number/README.md) | Hash Table | Medium | Solved |
+| 43 | [Multiply Strings](../Math/0043-multiply-strings/README.md) | Math | Medium | Solved |
+| 67 | [Add Binary](../Math/0067-add-binary/README.md) | Math | Medium | Solved |
 | 76 | [Minimum Window Substring](../Hash-Table/0076-minimum-window-substring/README.md) | Hash Table | Hard | Solved |
 | 79 | [Word Search](../Array/0079-word-search/README.md) | Array | Medium | Solved |
 | 125 | [Valid Palindrome](../Two-Pointers/0125-valid-palindrome/README.md) | Two Pointers | Easy | Solved |
@@ -92,6 +96,7 @@ Filed under their main topic, but they use this one too.
 | 1781 | [Sum of Beauty of All Substrings](../Hash-Table/1781-sum-of-beauty-of-all-substrings/README.md) | Hash Table | Medium | Solved |
 | 1903 | [Largest Odd Number in String](../Math/1903-largest-odd-number-in-string/README.md) | Math | Easy | Solved |
 | 1967 | [Number of Strings That Appear as Substrings in Word](../Array/1967-number-of-strings-that-appear-as-substrings-in-word/README.md) | Array | Easy | Solved |
+| 2262 | [Total Appeal of A String](../Hash-Table/2262-total-appeal-of-a-string/README.md) | Hash Table | Hard | Solved |
 | 2343 | [Query Kth Smallest Trimmed Number](../Array/2343-query-kth-smallest-trimmed-number/README.md) | Array | Medium | Solved |
 | 2351 | [First Letter to Appear Twice](../Hash-Table/2351-first-letter-to-appear-twice/README.md) | Hash Table | Easy | Solved |
 | 2409 | [Count Days Spent Together](../Math/2409-count-days-spent-together/README.md) | Math | Easy | Solved |
@@ -104,6 +109,7 @@ Filed under their main topic, but they use this one too.
 | 3090 | [Maximum Length Substring With Two Occurrences](../Hash-Table/3090-maximum-length-substring-with-two-occurrences/README.md) | Hash Table | Easy | Solved |
 | 3137 | [Minimum Number of Operations to Make Word K-Periodic](../Hash-Table/3137-minimum-number-of-operations-to-make-word-k-periodic/README.md) | Hash Table | Medium | Solved |
 | 3302 | [Find the Lexicographically Smallest Valid Sequence](../Two-Pointers/3302-find-the-lexicographically-smallest-valid-sequence/README.md) | Two Pointers | Medium | Solved |
+| 3545 | [Minimum Deletions for At Most K Distinct Characters](../Hash-Table/3545-minimum-deletions-for-at-most-k-distinct-characters/README.md) | Hash Table | Easy | Solved |
 | 3756 | [Concatenate Non-Zero Digits and Multiply by Sum II](../Math/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii/README.md) | Math | Medium | Solved |
 | 3838 | [Weighted Word Mapping](../Array/3838-weighted-word-mapping/README.md) | Array | Easy | Solved |
 | 3889 | [Mirror Frequency Distance](../Hash-Table/3889-mirror-frequency-distance/README.md) | Hash Table | Medium | Solved |

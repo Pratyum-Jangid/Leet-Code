@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 9 | 9 | 0 | 5 | 4 | 0 |
+| 12 | 12 | 0 | 5 | 7 | 0 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14,7 +14,10 @@
 | 103 | [Binary Tree Zigzag Level Order Traversal](../Tree/0103-binary-tree-zigzag-level-order-traversal/README.md) | Medium | Solved | 1 | cpp | 2026-10-25 |
 | 104 | [Maximum Depth of Binary Tree](../Tree/0104-maximum-depth-of-binary-tree/README.md) | Easy | Solved | 1 | cpp | 2026-04-26 |
 | 110 | [Balanced Binary Tree](../Tree/0110-balanced-binary-tree/README.md) | Easy | Solved | 1 | cpp | 2026-02-08 |
+| 199 | [Binary Tree Right Side View](../Tree/0199-binary-tree-right-side-view/README.md) | Medium | Solved | 1 | cpp | 2026-10-26 |
+| 236 | [Lowest Common Ancestor of a Binary Tree](../Tree/0236-lowest-common-ancestor-of-a-binary-tree/README.md) | Medium | Solved | 1 | cpp | 2026-10-26 |
 | 543 | [Diameter of Binary Tree](../Tree/0543-diameter-of-binary-tree/README.md) | Easy | Solved | 1 | cpp | 2026-10-25 |
+| 662 | [Maximum Width of Binary Tree](../Tree/0662-maximum-width-of-binary-tree/README.md) | Medium | Solved | 1 | cpp | 2026-10-27 |
 | 2265 | [Count Nodes Equal to Average of Subtree](../Tree/2265-count-nodes-equal-to-average-of-subtree/README.md) | Medium | Solved | 1 | cpp | 2026-09-10 |
 | 3319 | [K-th Largest Perfect Subtree Size in Binary Tree](../Tree/3319-k-th-largest-perfect-subtree-size-in-binary-tree/README.md) | Medium | Solved | 1 | cpp | 2026-08-02 |
 

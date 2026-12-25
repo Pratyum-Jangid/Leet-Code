@@ -19,11 +19,13 @@ Filed under their main topic, but they use this one too.
 | # | Problem | Filed under | Difficulty | Status |
 | --- | --- | --- | --- | --- |
 | 5 | [Longest Palindromic Substring](../Two-Pointers/0005-longest-palindromic-substring/README.md) | Two Pointers | Medium | Solved |
+| 10 | [Regular Expression Matching](../String/0010-regular-expression-matching/README.md) | String | Hard | Solved |
 | 22 | [Generate Parentheses](../String/0022-generate-parentheses/README.md) | String | Medium | Solved |
 | 42 | [Trapping Rain Water](../Array/0042-trapping-rain-water/README.md) | Array | Hard | Solved |
 | 45 | [Jump Game II](../Array/0045-jump-game-ii/README.md) | Array | Medium | Solved |
 | 53 | [Maximum Subarray](../Array/0053-maximum-subarray/README.md) | Array | Medium | Solved |
 | 55 | [Jump Game](../Array/0055-jump-game/README.md) | Array | Medium | Solved |
+| 70 | [Climbing Stairs](../Math/0070-climbing-stairs/README.md) | Math | Easy | Solved |
 | 85 | [Maximal Rectangle](../Array/0085-maximal-rectangle/README.md) | Array | Hard | Solved |
 | 97 | [Interleaving String](../String/0097-interleaving-string/README.md) | String | Medium | Solved |
 | 118 | [Pascal's Triangle](../Array/0118-pascals-triangle/README.md) | Array | Easy | Solved |
@@ -48,6 +50,7 @@ Filed under their main topic, but they use this one too.
 | 1696 | [Jump Game VI](../Array/1696-jump-game-vi/README.md) | Array | Medium | Solved |
 | 1872 | [Stone Game VIII](../Array/1872-stone-game-viii/README.md) | Array | Hard | Solved |
 | 2110 | [Number of Smooth Descent Periods of a Stock](../Array/2110-number-of-smooth-descent-periods-of-a-stock/README.md) | Array | Medium | Solved |
+| 2262 | [Total Appeal of A String](../Hash-Table/2262-total-appeal-of-a-string/README.md) | Hash Table | Hard | Solved |
 | 3302 | [Find the Lexicographically Smallest Valid Sequence](../Two-Pointers/3302-find-the-lexicographically-smallest-valid-sequence/README.md) | Two Pointers | Medium | Solved |
 | 3751 | [Total Waviness of Numbers in Range I](../Math/3751-total-waviness-of-numbers-in-range-i/README.md) | Math | Medium | Solved |
 | 3882 | [Minimum XOR Path in a Grid](../Array/3882-minimum-xor-path-in-a-grid/README.md) | Array | Medium | Solved |

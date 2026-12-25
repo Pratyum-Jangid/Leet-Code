@@ -4,14 +4,17 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 42 | 42 | 0 | 24 | 16 | 2 |
+| 45 | 45 | 0 | 25 | 18 | 2 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
 | 7 | [Reverse Integer](../Math/0007-reverse-integer/README.md) | Medium | Solved | 3 | c | 2025-07-20 |
 | 9 | [Palindrome Number](../Math/0009-palindrome-number/README.md) | Easy | Solved | 3 | c | 2025-07-22 |
 | 29 | [Divide Two Integers](../Math/0029-divide-two-integers/README.md) | Medium | Solved | 2 | cpp | 2026-08-10 |
+| 43 | [Multiply Strings](../Math/0043-multiply-strings/README.md) | Medium | Solved | 1 | cpp | 2026-12-23 |
 | 50 | [Pow(x, n)](../Math/0050-powx-n/README.md) | Medium | Solved | 2 | cpp | 2026-07-13 |
+| 67 | [Add Binary](../Math/0067-add-binary/README.md) | Medium | Solved | 1 | cpp | 2026-12-22 |
+| 70 | [Climbing Stairs](../Math/0070-climbing-stairs/README.md) | Easy | Solved | 1 | cpp | 2026-12-22 |
 | 224 | [Basic Calculator](../Math/0224-basic-calculator/README.md) | Hard | Solved | 2 | cpp | 2026-08-28 |
 | 227 | [Basic Calculator II](../Math/0227-basic-calculator-ii/README.md) | Medium | Solved | 2 | cpp | 2026-08-28 |
 | 231 | [Power of Two](../Math/0231-power-of-two/README.md) | Easy | Solved | 1 | cpp | 2026-08-10 |
@@ -58,6 +61,7 @@ Filed under their main topic, but they use this one too.
 | # | Problem | Filed under | Difficulty | Status |
 | --- | --- | --- | --- | --- |
 | 2 | [Add Two Numbers](../Linked-List/0002-add-two-numbers/README.md) | Linked List | Medium | Solved |
+| 12 | [Integer to Roman](../Hash-Table/0012-integer-to-roman/README.md) | Hash Table | Medium | Solved |
 | 13 | [Roman to Integer](../Hash-Table/0013-roman-to-integer/README.md) | Hash Table | Easy | Solved |
 | 48 | [Rotate Image](../Array/0048-rotate-image/README.md) | Array | Medium | Solved |
 | 150 | [Evaluate Reverse Polish Notation](../Array/0150-evaluate-reverse-polish-notation/README.md) | Array | Medium | Solved |

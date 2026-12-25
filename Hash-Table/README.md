@@ -4,11 +4,12 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 29 | 29 | 0 | 10 | 17 | 2 |
+| 32 | 32 | 0 | 11 | 18 | 3 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
 | 3 | [Longest Substring Without Repeating Characters](../Hash-Table/0003-longest-substring-without-repeating-characters/README.md) | Medium | Solved | 2 | c, cpp | 2025-07-16 |
+| 12 | [Integer to Roman](../Hash-Table/0012-integer-to-roman/README.md) | Medium | Solved | 1 | cpp | 2026-12-23 |
 | 13 | [Roman to Integer](../Hash-Table/0013-roman-to-integer/README.md) | Easy | Solved | 2 | cpp | 2026-03-31 |
 | 17 | [Letter Combinations of a Phone Number](../Hash-Table/0017-letter-combinations-of-a-phone-number/README.md) | Medium | Solved | 2 | cpp | 2026-07-17 |
 | 76 | [Minimum Window Substring](../Hash-Table/0076-minimum-window-substring/README.md) | Hard | Solved | 1 | cpp | 2026-09-14 |
@@ -31,10 +32,12 @@
 | 1358 | [Number of Substrings Containing All Three Characters](../Hash-Table/1358-number-of-substrings-containing-all-three-characters/README.md) | Medium | Solved | 1 | cpp | 2026-06-30 |
 | 1657 | [Determine if Two Strings Are Close](../Hash-Table/1657-determine-if-two-strings-are-close/README.md) | Medium | Solved | 1 | cpp | 2026-03-27 |
 | 1781 | [Sum of Beauty of All Substrings](../Hash-Table/1781-sum-of-beauty-of-all-substrings/README.md) | Medium | Solved | 1 | cpp | 2026-07-05 |
+| 2262 | [Total Appeal of A String](../Hash-Table/2262-total-appeal-of-a-string/README.md) | Hard | Solved | 1 | cpp | 2026-12-23 |
 | 2351 | [First Letter to Appear Twice](../Hash-Table/2351-first-letter-to-appear-twice/README.md) | Easy | Solved | 1 | cpp | 2026-08-14 |
 | 3016 | [Minimum Number of Pushes to Type Word II](../Hash-Table/3016-minimum-number-of-pushes-to-type-word-ii/README.md) | Medium | Solved | 2 | cpp | 2026-07-31 |
 | 3090 | [Maximum Length Substring With Two Occurrences](../Hash-Table/3090-maximum-length-substring-with-two-occurrences/README.md) | Easy | Solved | 1 | cpp | 2026-08-14 |
 | 3137 | [Minimum Number of Operations to Make Word K-Periodic](../Hash-Table/3137-minimum-number-of-operations-to-make-word-k-periodic/README.md) | Medium | Solved | 1 | python | 2025-08-09 |
+| 3545 | [Minimum Deletions for At Most K Distinct Characters](../Hash-Table/3545-minimum-deletions-for-at-most-k-distinct-characters/README.md) | Easy | Solved | 1 | cpp | 2026-12-22 |
 | 3889 | [Mirror Frequency Distance](../Hash-Table/3889-mirror-frequency-distance/README.md) | Medium | Solved | 1 | cpp | 2026-04-05 |
 | 3890 | [Integers With Multiple Sum of Two Cubes](../Hash-Table/3890-integers-with-multiple-sum-of-two-cubes/README.md) | Medium | Solved | 1 | cpp | 2026-04-05 |
 

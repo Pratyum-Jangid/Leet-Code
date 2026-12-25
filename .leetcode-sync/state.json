@@ -7676,6 +7676,276 @@
         {"id":2181355235,"status":"Accepted","lang":"cpp","timestamp":1792929713,"runtime":null,"memory":null},
         {"id":2184144176,"status":"Accepted","lang":"cpp","timestamp":1793209185,"runtime":"3 ms","memory":"15.9 MB"}
       ]
+    },
+    "binary-tree-right-side-view": {
+      "id": "199",
+      "title": "Binary Tree Right Side View",
+      "slug": "binary-tree-right-side-view",
+      "difficulty": "Medium",
+      "tags": ["Tree","Depth-First Search","Breadth-First Search","Binary Tree"],
+      "topic": "Tree",
+      "dir": "Tree/0199-binary-tree-right-side-view",
+      "first_attempt_at": 1793019556,
+      "last_attempt_at": 1793019556,
+      "solved_at": 1793019556,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2182223996,"status":"Accepted","lang":"cpp","timestamp":1793019556,"runtime":"2 ms","memory":"16 MB"}
+      },
+      "submissions": [
+        {"id":2182223996,"status":"Accepted","lang":"cpp","timestamp":1793019556,"runtime":"2 ms","memory":"16 MB"}
+      ]
+    },
+    "lowest-common-ancestor-of-a-binary-tree": {
+      "id": "236",
+      "title": "Lowest Common Ancestor of a Binary Tree",
+      "slug": "lowest-common-ancestor-of-a-binary-tree",
+      "difficulty": "Medium",
+      "tags": ["Tree","Depth-First Search","Binary Tree","Binary Lifting","Lowest Common Ancestor"],
+      "topic": "Tree",
+      "dir": "Tree/0236-lowest-common-ancestor-of-a-binary-tree",
+      "first_attempt_at": 1793021764,
+      "last_attempt_at": 1793021764,
+      "solved_at": 1793021764,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2182253724,"status":"Accepted","lang":"cpp","timestamp":1793021764,"runtime":"64 ms","memory":"43.8 MB"}
+      },
+      "submissions": [
+        {"id":2182253724,"status":"Accepted","lang":"cpp","timestamp":1793021764,"runtime":"64 ms","memory":"43.8 MB"}
+      ]
+    },
+    "create-grid-with-exactly-one-path": {
+      "id": "3963",
+      "title": "Create Grid With Exactly One Path",
+      "slug": "create-grid-with-exactly-one-path",
+      "difficulty": "Easy",
+      "tags": [],
+      "topic": "Other",
+      "dir": "Other/3963-create-grid-with-exactly-one-path",
+      "first_attempt_at": 1793109976,
+      "last_attempt_at": 1793109976,
+      "solved_at": 1793109976,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2183132322,"status":"Accepted","lang":"cpp","timestamp":1793109976,"runtime":"6 ms","memory":"12.4 MB"}
+      },
+      "submissions": [
+        {"id":2183132322,"status":"Accepted","lang":"cpp","timestamp":1793109976,"runtime":"6 ms","memory":"12.4 MB"}
+      ]
+    },
+    "maximum-width-of-binary-tree": {
+      "id": "662",
+      "title": "Maximum Width of Binary Tree",
+      "slug": "maximum-width-of-binary-tree",
+      "difficulty": "Medium",
+      "tags": ["Tree","Depth-First Search","Breadth-First Search","Binary Tree"],
+      "topic": "Tree",
+      "dir": "Tree/0662-maximum-width-of-binary-tree",
+      "first_attempt_at": 1793121404,
+      "last_attempt_at": 1793121404,
+      "solved_at": 1793121404,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2183297108,"status":"Accepted","lang":"cpp","timestamp":1793121404,"runtime":"7 ms","memory":"22.2 MB"}
+      },
+      "submissions": [
+        {"id":2183297108,"status":"Accepted","lang":"cpp","timestamp":1793121404,"runtime":"7 ms","memory":"22.2 MB"}
+      ]
+    },
+    "find-the-distance-value-between-two-arrays": {
+      "id": "1385",
+      "title": "Find the Distance Value Between Two Arrays",
+      "slug": "find-the-distance-value-between-two-arrays",
+      "difficulty": "Easy",
+      "tags": ["Array","Two Pointers","Binary Search","Sorting"],
+      "topic": "Array",
+      "dir": "Array/1385-find-the-distance-value-between-two-arrays",
+      "first_attempt_at": 1793890053,
+      "last_attempt_at": 1793890053,
+      "solved_at": 1793890053,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2190131098,"status":"Accepted","lang":"cpp","timestamp":1793890053,"runtime":"9 ms","memory":"16.3 MB"}
+      },
+      "submissions": [
+        {"id":2190131098,"status":"Accepted","lang":"cpp","timestamp":1793890053,"runtime":"9 ms","memory":"16.3 MB"}
+      ]
+    },
+    "total-character-score": {
+      "id": "4148",
+      "title": "Total Character Score",
+      "slug": "total-character-score",
+      "difficulty": "Easy",
+      "tags": [],
+      "topic": "Other",
+      "dir": "Other/4148-total-character-score",
+      "first_attempt_at": 1797747893,
+      "last_attempt_at": 1797747893,
+      "solved_at": 1797747893,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2221006704,"status":"Accepted","lang":"cpp","timestamp":1797747893,"runtime":"6 ms","memory":"31.7 MB"}
+      },
+      "submissions": [
+        {"id":2221006704,"status":"Accepted","lang":"cpp","timestamp":1797747893,"runtime":"6 ms","memory":"31.7 MB"}
+      ]
+    },
+    "sum-of-subarray-extremum-ratios-i": {
+      "id": "4144",
+      "title": "Sum of Subarray Extremum Ratios I",
+      "slug": "sum-of-subarray-extremum-ratios-i",
+      "difficulty": "Easy",
+      "tags": [],
+      "topic": "Other",
+      "dir": "Other/4144-sum-of-subarray-extremum-ratios-i",
+      "first_attempt_at": 1797773780,
+      "last_attempt_at": 1797773780,
+      "solved_at": 1797773780,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2221215126,"status":"Accepted","lang":"cpp","timestamp":1797773780,"runtime":"2 ms","memory":"32 MB"}
+      },
+      "submissions": [
+        {"id":2221215126,"status":"Accepted","lang":"cpp","timestamp":1797773780,"runtime":"2 ms","memory":"32 MB"}
+      ]
+    },
+    "minimum-deletions-for-at-most-k-distinct-characters": {
+      "id": "3545",
+      "title": "Minimum Deletions for At Most K Distinct Characters",
+      "slug": "minimum-deletions-for-at-most-k-distinct-characters",
+      "difficulty": "Easy",
+      "tags": ["Hash Table","String","Greedy","Sorting","Counting"],
+      "topic": "Hash Table",
+      "dir": "Hash-Table/3545-minimum-deletions-for-at-most-k-distinct-characters",
+      "first_attempt_at": 1797921655,
+      "last_attempt_at": 1797921655,
+      "solved_at": 1797921655,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2222365250,"status":"Accepted","lang":"cpp","timestamp":1797921655,"runtime":"3 ms","memory":"9.2 MB"}
+      },
+      "submissions": [
+        {"id":2222365250,"status":"Accepted","lang":"cpp","timestamp":1797921655,"runtime":"3 ms","memory":"9.2 MB"}
+      ]
+    },
+    "add-binary": {
+      "id": "67",
+      "title": "Add Binary",
+      "slug": "add-binary",
+      "difficulty": "Medium",
+      "tags": ["Math","String","Bit Manipulation","Simulation"],
+      "topic": "Math",
+      "dir": "Math/0067-add-binary",
+      "first_attempt_at": 1797924753,
+      "last_attempt_at": 1797924753,
+      "solved_at": 1797924753,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2222400910,"status":"Accepted","lang":"cpp","timestamp":1797924753,"runtime":"1 ms","memory":"8.8 MB"}
+      },
+      "submissions": [
+        {"id":2222400910,"status":"Accepted","lang":"cpp","timestamp":1797924753,"runtime":"1 ms","memory":"8.8 MB"}
+      ]
+    },
+    "climbing-stairs": {
+      "id": "70",
+      "title": "Climbing Stairs",
+      "slug": "climbing-stairs",
+      "difficulty": "Easy",
+      "tags": ["Math","Dynamic Programming","Memoization"],
+      "topic": "Math",
+      "dir": "Math/0070-climbing-stairs",
+      "first_attempt_at": 1797933297,
+      "last_attempt_at": 1797933297,
+      "solved_at": 1797933297,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2222491519,"status":"Accepted","lang":"cpp","timestamp":1797933297,"runtime":"0 ms","memory":"8 MB"}
+      },
+      "submissions": [
+        {"id":2222491519,"status":"Accepted","lang":"cpp","timestamp":1797933297,"runtime":"0 ms","memory":"8 MB"}
+      ]
+    },
+    "total-appeal-of-a-string": {
+      "id": "2262",
+      "title": "Total Appeal of A String",
+      "slug": "total-appeal-of-a-string",
+      "difficulty": "Hard",
+      "tags": ["Hash Table","String","Dynamic Programming"],
+      "topic": "Hash Table",
+      "dir": "Hash-Table/2262-total-appeal-of-a-string",
+      "first_attempt_at": 1798017077,
+      "last_attempt_at": 1798017077,
+      "solved_at": 1798017077,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2223183268,"status":"Accepted","lang":"cpp","timestamp":1798017077,"runtime":"4 ms","memory":"13.8 MB"}
+      },
+      "submissions": [
+        {"id":2223183268,"status":"Accepted","lang":"cpp","timestamp":1798017077,"runtime":"4 ms","memory":"13.8 MB"}
+      ]
+    },
+    "multiply-strings": {
+      "id": "43",
+      "title": "Multiply Strings",
+      "slug": "multiply-strings",
+      "difficulty": "Medium",
+      "tags": ["Math","String","Simulation"],
+      "topic": "Math",
+      "dir": "Math/0043-multiply-strings",
+      "first_attempt_at": 1798017988,
+      "last_attempt_at": 1798017988,
+      "solved_at": 1798017988,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2223192996,"status":"Accepted","lang":"cpp","timestamp":1798017988,"runtime":"4 ms","memory":"9.5 MB"}
+      },
+      "submissions": [
+        {"id":2223192996,"status":"Accepted","lang":"cpp","timestamp":1798017988,"runtime":"4 ms","memory":"9.5 MB"}
+      ]
+    },
+    "integer-to-roman": {
+      "id": "12",
+      "title": "Integer to Roman",
+      "slug": "integer-to-roman",
+      "difficulty": "Medium",
+      "tags": ["Hash Table","Math","String"],
+      "topic": "Hash Table",
+      "dir": "Hash-Table/0012-integer-to-roman",
+      "first_attempt_at": 1798018833,
+      "last_attempt_at": 1798018833,
+      "solved_at": 1798018833,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2223201803,"status":"Accepted","lang":"cpp","timestamp":1798018833,"runtime":"10 ms","memory":"12.1 MB"}
+      },
+      "submissions": [
+        {"id":2223201803,"status":"Accepted","lang":"cpp","timestamp":1798018833,"runtime":"10 ms","memory":"12.1 MB"}
+      ]
+    },
+    "regular-expression-matching": {
+      "id": "10",
+      "title": "Regular Expression Matching",
+      "slug": "regular-expression-matching",
+      "difficulty": "Hard",
+      "tags": ["String","Dynamic Programming","Recursion"],
+      "topic": "String",
+      "dir": "String/0010-regular-expression-matching",
+      "first_attempt_at": 1798019688,
+      "last_attempt_at": 1798019688,
+      "solved_at": 1798019688,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2223210341,"status":"Accepted","lang":"cpp","timestamp":1798019688,"runtime":"3 ms","memory":"9.1 MB"}
+      },
+      "submissions": [
+        {"id":2223210341,"status":"Accepted","lang":"cpp","timestamp":1798019688,"runtime":"3 ms","memory":"9.1 MB"}
+      ]
+    },
+    "sort-array-by-parity": {
+      "id": "905",
+      "title": "Sort Array By Parity",
+      "slug": "sort-array-by-parity",
+      "difficulty": "Easy",
+      "tags": ["Array","Two Pointers","Sorting"],
+      "topic": "Array",
+      "dir": "Array/0905-sort-array-by-parity",
+      "first_attempt_at": 1798020260,
+      "last_attempt_at": 1798020260,
+      "solved_at": 1798020260,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2223215917,"status":"Accepted","lang":"cpp","timestamp":1798020260,"runtime":"0 ms","memory":"20.4 MB"}
+      },
+      "submissions": [
+        {"id":2223215917,"status":"Accepted","lang":"cpp","timestamp":1798020260,"runtime":"0 ms","memory":"20.4 MB"}
+      ]
     }
   }
 }
