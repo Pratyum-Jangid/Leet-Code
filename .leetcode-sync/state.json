@@ -7131,6 +7131,278 @@
       "submissions": [
         {"id":2173052379,"status":"Accepted","lang":"cpp","timestamp":1792071789,"runtime":"199 ms","memory":"166.3 MB"}
       ]
+    },
+    "non-overlapping-intervals": {
+      "id": "435",
+      "title": "Non-overlapping Intervals",
+      "slug": "non-overlapping-intervals",
+      "difficulty": "Medium",
+      "tags": ["Array","Dynamic Programming","Greedy","Sorting"],
+      "topic": "Array",
+      "dir": "Array/0435-non-overlapping-intervals",
+      "first_attempt_at": 1792072889,
+      "last_attempt_at": 1792072889,
+      "solved_at": 1792072889,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2173067323,"status":"Accepted","lang":"cpp","timestamp":1792072889,"runtime":"64 ms","memory":"94.1 MB"}
+      },
+      "submissions": [
+        {"id":2173067323,"status":"Accepted","lang":"cpp","timestamp":1792072889,"runtime":"64 ms","memory":"94.1 MB"}
+      ]
+    },
+    "minimum-number-of-arrows-to-burst-balloons": {
+      "id": "452",
+      "title": "Minimum Number of Arrows to Burst Balloons",
+      "slug": "minimum-number-of-arrows-to-burst-balloons",
+      "difficulty": "Medium",
+      "tags": ["Array","Greedy","Sorting"],
+      "topic": "Array",
+      "dir": "Array/0452-minimum-number-of-arrows-to-burst-balloons",
+      "first_attempt_at": 1792073618,
+      "last_attempt_at": 1792073618,
+      "solved_at": 1792073618,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2173077226,"status":"Accepted","lang":"cpp","timestamp":1792073618,"runtime":"49 ms","memory":"93.7 MB"}
+      },
+      "submissions": [
+        {"id":2173077226,"status":"Accepted","lang":"cpp","timestamp":1792073618,"runtime":"49 ms","memory":"93.7 MB"}
+      ]
+    },
+    "determine-if-two-events-have-conflict": {
+      "id": "2446",
+      "title": "Determine if Two Events Have Conflict",
+      "slug": "determine-if-two-events-have-conflict",
+      "difficulty": "Easy",
+      "tags": ["Array","String"],
+      "topic": "Array",
+      "dir": "Array/2446-determine-if-two-events-have-conflict",
+      "first_attempt_at": 1792075000,
+      "last_attempt_at": 1792075000,
+      "solved_at": 1792075000,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2173095546,"status":"Accepted","lang":"cpp","timestamp":1792075000,"runtime":"0 ms","memory":"13.8 MB"}
+      },
+      "submissions": [
+        {"id":2173095546,"status":"Accepted","lang":"cpp","timestamp":1792075000,"runtime":"0 ms","memory":"13.8 MB"}
+      ]
+    },
+    "insert-interval": {
+      "id": "57",
+      "title": "Insert Interval",
+      "slug": "insert-interval",
+      "difficulty": "Medium",
+      "tags": ["Array"],
+      "topic": "Array",
+      "dir": "Array/0057-insert-interval",
+      "first_attempt_at": 1792160936,
+      "last_attempt_at": 1793735449,
+      "solved_at": 1792160936,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2188907657,"status":"Accepted","lang":"cpp","timestamp":1793735449,"runtime":"0 ms","memory":"21.8 MB"}
+      },
+      "submissions": [
+        {"id":2173895734,"status":"Accepted","lang":"cpp","timestamp":1792160936,"runtime":null,"memory":null},
+        {"id":2188907657,"status":"Accepted","lang":"cpp","timestamp":1793735449,"runtime":"0 ms","memory":"21.8 MB"}
+      ]
+    },
+    "range-module": {
+      "id": "715",
+      "title": "Range Module",
+      "slug": "range-module",
+      "difficulty": "Hard",
+      "tags": ["Design","Segment Tree","Ordered Set"],
+      "topic": "Design",
+      "dir": "Design/0715-range-module",
+      "first_attempt_at": 1792162761,
+      "last_attempt_at": 1792346758,
+      "solved_at": 1792162761,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2175633029,"status":"Accepted","lang":"cpp","timestamp":1792346758,"runtime":"2196 ms","memory":"457.2 MB"}
+      },
+      "submissions": [
+        {"id":2173917692,"status":"Accepted","lang":"cpp","timestamp":1792162761,"runtime":null,"memory":null},
+        {"id":2175633029,"status":"Accepted","lang":"cpp","timestamp":1792346758,"runtime":"2196 ms","memory":"457.2 MB"}
+      ]
+    },
+    "count-integers-in-intervals": {
+      "id": "2276",
+      "title": "Count Integers in Intervals",
+      "slug": "count-integers-in-intervals",
+      "difficulty": "Hard",
+      "tags": ["Design","Segment Tree","Ordered Set"],
+      "topic": "Design",
+      "dir": "Design/2276-count-integers-in-intervals",
+      "first_attempt_at": 1792221630,
+      "last_attempt_at": 1792221630,
+      "solved_at": 1792221630,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2174374776,"status":"Accepted","lang":"cpp","timestamp":1792221630,"runtime":"247 ms","memory":"193.7 MB"}
+      },
+      "submissions": [
+        {"id":2174374776,"status":"Accepted","lang":"cpp","timestamp":1792221630,"runtime":"247 ms","memory":"193.7 MB"}
+      ]
+    },
+    "minimum-number-of-frogs-croaking": {
+      "id": "1419",
+      "title": "Minimum Number of Frogs Croaking",
+      "slug": "minimum-number-of-frogs-croaking",
+      "difficulty": "Medium",
+      "tags": ["String","Counting"],
+      "topic": "String",
+      "dir": "String/1419-minimum-number-of-frogs-croaking",
+      "first_attempt_at": 1792237028,
+      "last_attempt_at": 1792237028,
+      "solved_at": 1792237028,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2174519368,"status":"Accepted","lang":"cpp","timestamp":1792237028,"runtime":"4 ms","memory":"11.6 MB"}
+      },
+      "submissions": [
+        {"id":2174519368,"status":"Accepted","lang":"cpp","timestamp":1792237028,"runtime":"4 ms","memory":"11.6 MB"}
+      ]
+    },
+    "divide-intervals-into-minimum-number-of-groups": {
+      "id": "2406",
+      "title": "Divide Intervals Into Minimum Number of Groups",
+      "slug": "divide-intervals-into-minimum-number-of-groups",
+      "difficulty": "Medium",
+      "tags": ["Array","Two Pointers","Greedy","Sorting","Heap (Priority Queue)","Prefix Sum"],
+      "topic": "Array",
+      "dir": "Array/2406-divide-intervals-into-minimum-number-of-groups",
+      "first_attempt_at": 1792246718,
+      "last_attempt_at": 1792246718,
+      "solved_at": 1792246718,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2174622350,"status":"Accepted","lang":"cpp","timestamp":1792246718,"runtime":"76 ms","memory":"92.9 MB"}
+      },
+      "submissions": [
+        {"id":2174622350,"status":"Accepted","lang":"cpp","timestamp":1792246718,"runtime":"76 ms","memory":"92.9 MB"}
+      ]
+    },
+    "minimum-swaps-to-sort-by-digit-sum": {
+      "id": "3551",
+      "title": "Minimum Swaps to Sort by Digit Sum",
+      "slug": "minimum-swaps-to-sort-by-digit-sum",
+      "difficulty": "Medium",
+      "tags": ["Array","Hash Table","Sorting"],
+      "topic": "Array",
+      "dir": "Array/3551-minimum-swaps-to-sort-by-digit-sum",
+      "first_attempt_at": 1792247921,
+      "last_attempt_at": 1792247921,
+      "solved_at": 1792247921,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2174636788,"status":"Accepted","lang":"cpp","timestamp":1792247921,"runtime":"463 ms","memory":"226.2 MB"}
+      },
+      "submissions": [
+        {"id":2174636788,"status":"Accepted","lang":"cpp","timestamp":1792247921,"runtime":"463 ms","memory":"226.2 MB"}
+      ]
+    },
+    "add-two-integers": {
+      "id": "2235",
+      "title": "Add Two Integers",
+      "slug": "add-two-integers",
+      "difficulty": "Easy",
+      "tags": ["Math"],
+      "topic": "Math",
+      "dir": "Math/2235-add-two-integers",
+      "first_attempt_at": 1792347963,
+      "last_attempt_at": 1792347963,
+      "solved_at": 1792347963,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2175650621,"status":"Accepted","lang":"cpp","timestamp":1792347963,"runtime":"0 ms","memory":"8 MB"}
+      },
+      "submissions": [
+        {"id":2175650621,"status":"Accepted","lang":"cpp","timestamp":1792347963,"runtime":"0 ms","memory":"8 MB"}
+      ]
+    },
+    "find-target-indices-after-sorting-array": {
+      "id": "2089",
+      "title": "Find Target Indices After Sorting Array",
+      "slug": "find-target-indices-after-sorting-array",
+      "difficulty": "Easy",
+      "tags": ["Array","Binary Search","Sorting"],
+      "topic": "Array",
+      "dir": "Array/2089-find-target-indices-after-sorting-array",
+      "first_attempt_at": 1792422179,
+      "last_attempt_at": 1792422179,
+      "solved_at": 1792422179,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2176326196,"status":"Accepted","lang":"cpp","timestamp":1792422179,"runtime":"0 ms","memory":"15.2 MB"}
+      },
+      "submissions": [
+        {"id":2176326196,"status":"Accepted","lang":"cpp","timestamp":1792422179,"runtime":"0 ms","memory":"15.2 MB"}
+      ]
+    },
+    "special-binary-string": {
+      "id": "761",
+      "title": "Special Binary String",
+      "slug": "special-binary-string",
+      "difficulty": "Hard",
+      "tags": ["String","Divide and Conquer","Sorting"],
+      "topic": "String",
+      "dir": "String/0761-special-binary-string",
+      "first_attempt_at": 1792437527,
+      "last_attempt_at": 1792437527,
+      "solved_at": 1792437527,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2176543208,"status":"Accepted","lang":"cpp","timestamp":1792437527,"runtime":"1 ms","memory":"9.8 MB"}
+      },
+      "submissions": [
+        {"id":2176543208,"status":"Accepted","lang":"cpp","timestamp":1792437527,"runtime":"1 ms","memory":"9.8 MB"}
+      ]
+    },
+    "check-if-a-parentheses-string-can-be-valid": {
+      "id": "2116",
+      "title": "Check if a Parentheses String Can Be Valid",
+      "slug": "check-if-a-parentheses-string-can-be-valid",
+      "difficulty": "Medium",
+      "tags": ["String","Stack","Greedy","Bracket Sequences"],
+      "topic": "String",
+      "dir": "String/2116-check-if-a-parentheses-string-can-be-valid",
+      "first_attempt_at": 1792477309,
+      "last_attempt_at": 1792477309,
+      "solved_at": 1792477309,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2176808661,"status":"Accepted","lang":"cpp","timestamp":1792477309,"runtime":"16 ms","memory":"29.8 MB"}
+      },
+      "submissions": [
+        {"id":2176808661,"status":"Accepted","lang":"cpp","timestamp":1792477309,"runtime":"16 ms","memory":"29.8 MB"}
+      ]
+    },
+    "candy": {
+      "id": "135",
+      "title": "Candy",
+      "slug": "candy",
+      "difficulty": "Hard",
+      "tags": ["Array","Greedy"],
+      "topic": "Array",
+      "dir": "Array/0135-candy",
+      "first_attempt_at": 1792479524,
+      "last_attempt_at": 1792479524,
+      "solved_at": 1792479524,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2176835579,"status":"Accepted","lang":"cpp","timestamp":1792479524,"runtime":"0 ms","memory":"68.2 MB"}
+      },
+      "submissions": [
+        {"id":2176835579,"status":"Accepted","lang":"cpp","timestamp":1792479524,"runtime":"0 ms","memory":"68.2 MB"}
+      ]
+    },
+    "minimum-operations-to-sort-a-string": {
+      "id": "3863",
+      "title": "Minimum Operations to Sort a String",
+      "slug": "minimum-operations-to-sort-a-string",
+      "difficulty": "Medium",
+      "tags": ["String"],
+      "topic": "String",
+      "dir": "String/3863-minimum-operations-to-sort-a-string",
+      "first_attempt_at": 1792589689,
+      "last_attempt_at": 1792589689,
+      "solved_at": 1792589689,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2177978783,"status":"Accepted","lang":"cpp","timestamp":1792589689,"runtime":"12 ms","memory":"27.4 MB"}
+      },
+      "submissions": [
+        {"id":2177978783,"status":"Accepted","lang":"cpp","timestamp":1792589689,"runtime":"12 ms","memory":"27.4 MB"}
+      ]
     }
   }
 }

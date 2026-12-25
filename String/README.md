@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 34 | 34 | 0 | 13 | 20 | 1 |
+| 38 | 38 | 0 | 13 | 23 | 2 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -18,6 +18,7 @@
 | 402 | [Remove K Digits](../String/0402-remove-k-digits/README.md) | Medium | Solved | 2 | cpp | 2026-08-22 |
 | 649 | [Dota2 Senate](../String/0649-dota2-senate/README.md) | Medium | Solved | 2 | cpp | 2026-04-12 |
 | 678 | [Valid Parenthesis String](../String/0678-valid-parenthesis-string/README.md) | Medium | Solved | 1 | cpp | 2026-10-04 |
+| 761 | [Special Binary String](../String/0761-special-binary-string/README.md) | Hard | Solved | 1 | cpp | 2026-10-20 |
 | 796 | [Rotate String](../String/0796-rotate-string/README.md) | Easy | Solved | 1 | cpp | 2026-07-02 |
 | 856 | [Score of Parentheses](../String/0856-score-of-parentheses/README.md) | Medium | Solved | 1 | cpp | 2026-10-05 |
 | 921 | [Minimum Add to Make Parentheses Valid](../String/0921-minimum-add-to-make-parentheses-valid/README.md) | Medium | Solved | 2 | cpp, python | 2025-08-03 |
@@ -26,12 +27,14 @@
 | 1047 | [Remove All Adjacent Duplicates In String](../String/1047-remove-all-adjacent-duplicates-in-string/README.md) | Easy | Solved | 1 | cpp | 2026-08-18 |
 | 1081 | [Smallest Subsequence of Distinct Characters](../String/1081-smallest-subsequence-of-distinct-characters/README.md) | Medium | Solved | 2 | cpp | 2026-07-19 |
 | 1209 | [Remove All Adjacent Duplicates in String II](../String/1209-remove-all-adjacent-duplicates-in-string-ii/README.md) | Medium | Solved | 1 | cpp | 2026-08-30 |
+| 1419 | [Minimum Number of Frogs Croaking](../String/1419-minimum-number-of-frogs-croaking/README.md) | Medium | Solved | 1 | cpp | 2026-10-17 |
 | 1456 | [Maximum Number of Vowels in a Substring of Given Length](../String/1456-maximum-number-of-vowels-in-a-substring-of-given-length/README.md) | Medium | Solved | 1 | cpp | 2026-03-14 |
 | 1541 | [Minimum Insertions to Balance a Parentheses String](../String/1541-minimum-insertions-to-balance-a-parentheses-string/README.md) | Medium | Solved | 1 | cpp | 2026-10-09 |
 | 1544 | [Make The String Great](../String/1544-make-the-string-great/README.md) | Easy | Solved | 1 | cpp | 2026-08-18 |
 | 1614 | [Maximum Nesting Depth of the Parentheses](../String/1614-maximum-nesting-depth-of-the-parentheses/README.md) | Easy | Solved | 1 | cpp | 2026-07-05 |
 | 1678 | [Goal Parser Interpretation](../String/1678-goal-parser-interpretation/README.md) | Easy | Solved | 1 | cpp | 2025-12-21 |
 | 2030 | [Smallest K-Length Subsequence With Occurrences of a Letter](../String/2030-smallest-k-length-subsequence-with-occurrences-of-a-letter/README.md) | Hard | Solved | 1 | cpp | 2026-04-10 |
+| 2116 | [Check if a Parentheses String Can Be Valid](../String/2116-check-if-a-parentheses-string-can-be-valid/README.md) | Medium | Solved | 1 | cpp | 2026-10-20 |
 | 2264 | [Largest 3-Same-Digit Number in String](../String/2264-largest-3-same-digit-number-in-string/README.md) | Easy | Solved | 1 | cpp | 2026-03-28 |
 | 2390 | [Removing Stars From a String](../String/2390-removing-stars-from-a-string/README.md) | Medium | Solved | 1 | cpp | 2026-04-06 |
 | 2609 | [Find the Longest Balanced Substring of a Binary String](../String/2609-find-the-longest-balanced-substring-of-a-binary-string/README.md) | Easy | Solved | 1 | c | 2025-08-02 |
@@ -42,6 +45,7 @@
 | 3517 | [Smallest Palindromic Rearrangement I](../String/3517-smallest-palindromic-rearrangement-i/README.md) | Medium | Solved | 2 | cpp | 2026-07-29 |
 | 3582 | [Generate Tag for Video Caption](../String/3582-generate-tag-for-video-caption/README.md) | Easy | Solved | 1 | c | 2025-08-09 |
 | 3707 | [Equal Score Substrings](../String/3707-equal-score-substrings/README.md) | Easy | Solved | 1 | c | 2025-10-11 |
+| 3863 | [Minimum Operations to Sort a String](../String/3863-minimum-operations-to-sort-a-string/README.md) | Medium | Solved | 1 | cpp | 2026-10-21 |
 
 ## Also tagged String
 
@@ -89,6 +93,7 @@ Filed under their main topic, but they use this one too.
 | 1967 | [Number of Strings That Appear as Substrings in Word](../Array/1967-number-of-strings-that-appear-as-substrings-in-word/README.md) | Array | Easy | Solved |
 | 2343 | [Query Kth Smallest Trimmed Number](../Array/2343-query-kth-smallest-trimmed-number/README.md) | Array | Medium | Solved |
 | 2351 | [First Letter to Appear Twice](../Hash-Table/2351-first-letter-to-appear-twice/README.md) | Hash Table | Easy | Solved |
+| 2446 | [Determine if Two Events Have Conflict](../Array/2446-determine-if-two-events-have-conflict/README.md) | Array | Easy | Solved |
 | 2452 | [Words Within Two Edits of Dictionary](../Array/2452-words-within-two-edits-of-dictionary/README.md) | Array | Medium | Solved |
 | 2515 | [Shortest Distance to Target String in a Circular Array](../Array/2515-shortest-distance-to-target-string-in-a-circular-array/README.md) | Array | Easy | Solved |
 | 3014 | [Minimum Number of Pushes to Type Word I](../Math/3014-minimum-number-of-pushes-to-type-word-i/README.md) | Math | Easy | Solved |

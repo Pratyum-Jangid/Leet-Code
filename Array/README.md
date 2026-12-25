@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 236 | 236 | 0 | 84 | 130 | 22 |
+| 244 | 244 | 0 | 86 | 135 | 23 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -34,6 +34,7 @@
 | 54 | [Spiral Matrix](../Array/0054-spiral-matrix/README.md) | Medium | Solved | 1 | cpp | 2026-06-03 |
 | 55 | [Jump Game](../Array/0055-jump-game/README.md) | Medium | Solved | 1 | cpp | 2026-10-12 |
 | 56 | [Merge Intervals](../Array/0056-merge-intervals/README.md) | Medium | Solved | 3 | cpp | 2026-06-05 |
+| 57 | [Insert Interval](../Array/0057-insert-interval/README.md) | Medium | Solved | 2 | cpp | 2026-10-16 |
 | 73 | [Set Matrix Zeroes](../Array/0073-set-matrix-zeroes/README.md) | Medium | Solved | 1 | cpp | 2026-06-02 |
 | 74 | [Search a 2D Matrix](../Array/0074-search-a-2d-matrix/README.md) | Medium | Solved | 1 | cpp | 2026-07-01 |
 | 75 | [Sort Colors](../Array/0075-sort-colors/README.md) | Medium | Solved | 2 | cpp | 2026-05-30 |
@@ -49,6 +50,7 @@
 | 121 | [Best Time to Buy and Sell Stock](../Array/0121-best-time-to-buy-and-sell-stock/README.md) | Easy | Solved | 2 | cpp | 2026-05-30 |
 | 122 | [Best Time to Buy and Sell Stock II](../Array/0122-best-time-to-buy-and-sell-stock-ii/README.md) | Medium | Solved | 3 | c | 2025-07-26 |
 | 128 | [Longest Consecutive Sequence](../Array/0128-longest-consecutive-sequence/README.md) | Medium | Solved | 1 | cpp | 2026-10-05 |
+| 135 | [Candy](../Array/0135-candy/README.md) | Hard | Solved | 1 | cpp | 2026-10-20 |
 | 136 | [Single Number](../Array/0136-single-number/README.md) | Easy | Solved | 3 | cpp | 2026-05-23 |
 | 150 | [Evaluate Reverse Polish Notation](../Array/0150-evaluate-reverse-polish-notation/README.md) | Medium | Solved | 1 | cpp | 2026-08-28 |
 | 152 | [Maximum Product Subarray](../Array/0152-maximum-product-subarray/README.md) | Medium | Solved | 1 | cpp | 2026-06-07 |
@@ -72,6 +74,8 @@
 | 283 | [Move Zeroes](../Array/0283-move-zeroes/README.md) | Easy | Solved | 3 | cpp | 2026-03-09 |
 | 334 | [Increasing Triplet Subsequence](../Array/0334-increasing-triplet-subsequence/README.md) | Medium | Solved | 1 | c | 2025-10-11 |
 | 410 | [Split Array Largest Sum](../Array/0410-split-array-largest-sum/README.md) | Hard | Solved | 1 | cpp | 2026-06-30 |
+| 435 | [Non-overlapping Intervals](../Array/0435-non-overlapping-intervals/README.md) | Medium | Solved | 1 | cpp | 2026-10-15 |
+| 452 | [Minimum Number of Arrows to Burst Balloons](../Array/0452-minimum-number-of-arrows-to-burst-balloons/README.md) | Medium | Solved | 1 | cpp | 2026-10-15 |
 | 455 | [Assign Cookies](../Array/0455-assign-cookies/README.md) | Easy | Solved | 1 | cpp | 2026-10-11 |
 | 456 | [132 Pattern](../Array/0456-132-pattern/README.md) | Medium | Solved | 1 | cpp | 2026-08-30 |
 | 474 | [Ones and Zeroes](../Array/0474-ones-and-zeroes/README.md) | Medium | Solved | 1 | cpp | 2025-11-11 |
@@ -162,6 +166,7 @@
 | 1979 | [Find Greatest Common Divisor of Array](../Array/1979-find-greatest-common-divisor-of-array/README.md) | Easy | Solved | 1 | cpp | 2026-07-18 |
 | 1984 | [Minimum Difference Between Highest and Lowest of K Scores](../Array/1984-minimum-difference-between-highest-and-lowest-of-k-scores/README.md) | Easy | Solved | 1 | cpp | 2026-01-26 |
 | 2059 | [Minimum Operations to Convert Number](../Array/2059-minimum-operations-to-convert-number/README.md) | Medium | Solved | 1 | cpp | 2026-04-07 |
+| 2089 | [Find Target Indices After Sorting Array](../Array/2089-find-target-indices-after-sorting-array/README.md) | Easy | Solved | 1 | cpp | 2026-10-19 |
 | 2091 | [Removing Minimum and Maximum From Array](../Array/2091-removing-minimum-and-maximum-from-array/README.md) | Medium | Solved | 1 | cpp | 2026-08-30 |
 | 2104 | [Sum of Subarray Ranges](../Array/2104-sum-of-subarray-ranges/README.md) | Medium | Solved | 3 | cpp | 2026-08-22 |
 | 2110 | [Number of Smooth Descent Periods of a Stock](../Array/2110-number-of-smooth-descent-periods-of-a-stock/README.md) | Medium | Solved | 1 | cpp | 2025-12-15 |
@@ -174,9 +179,11 @@
 | 2343 | [Query Kth Smallest Trimmed Number](../Array/2343-query-kth-smallest-trimmed-number/README.md) | Medium | Solved | 1 | cpp | 2025-11-12 |
 | 2348 | [Number of Zero-Filled Subarrays](../Array/2348-number-of-zero-filled-subarrays/README.md) | Medium | Solved | 1 | c | 2025-08-19 |
 | 2352 | [Equal Row and Column Pairs](../Array/2352-equal-row-and-column-pairs/README.md) | Medium | Solved | 1 | cpp | 2026-03-31 |
+| 2406 | [Divide Intervals Into Minimum Number of Groups](../Array/2406-divide-intervals-into-minimum-number-of-groups/README.md) | Medium | Solved | 1 | cpp | 2026-10-17 |
 | 2410 | [Maximum Matching of Players With Trainers](../Array/2410-maximum-matching-of-players-with-trainers/README.md) | Medium | Solved | 1 | cpp | 2026-10-11 |
 | 2411 | [Smallest Subarrays With Maximum Bitwise OR](../Array/2411-smallest-subarrays-with-maximum-bitwise-or/README.md) | Medium | Solved | 1 | cpp | 2026-10-11 |
 | 2438 | [Range Product Queries of Powers](../Array/2438-range-product-queries-of-powers/README.md) | Medium | Solved | 1 | c | 2025-08-11 |
+| 2446 | [Determine if Two Events Have Conflict](../Array/2446-determine-if-two-events-have-conflict/README.md) | Easy | Solved | 1 | cpp | 2026-10-15 |
 | 2452 | [Words Within Two Edits of Dictionary](../Array/2452-words-within-two-edits-of-dictionary/README.md) | Medium | Solved | 1 | cpp | 2026-04-22 |
 | 2515 | [Shortest Distance to Target String in a Circular Array](../Array/2515-shortest-distance-to-target-string-in-a-circular-array/README.md) | Easy | Solved | 1 | cpp | 2026-04-16 |
 | 2570 | [Merge Two 2D Arrays by Summing Values](../Array/2570-merge-two-2d-arrays-by-summing-values/README.md) | Easy | Solved | 1 | cpp | 2026-10-09 |
@@ -210,6 +217,7 @@
 | 3513 | [Number of Unique XOR Triplets I](../Array/3513-number-of-unique-xor-triplets-i/README.md) | Medium | Solved | 1 | cpp | 2026-07-23 |
 | 3514 | [Number of Unique XOR Triplets II](../Array/3514-number-of-unique-xor-triplets-ii/README.md) | Medium | Solved | 1 | cpp | 2026-07-24 |
 | 3532 | [Path Existence Queries in a Graph I](../Array/3532-path-existence-queries-in-a-graph-i/README.md) | Medium | Solved | 1 | cpp | 2026-07-09 |
+| 3551 | [Minimum Swaps to Sort by Digit Sum](../Array/3551-minimum-swaps-to-sort-by-digit-sum/README.md) | Medium | Solved | 1 | cpp | 2026-10-17 |
 | 3589 | [Count Prime-Gap Balanced Subarrays](../Array/3589-count-prime-gap-balanced-subarrays/README.md) | Medium | Solved | 1 | cpp | 2026-04-13 |
 | 3633 | [Earliest Finish Time for Land and Water Rides I](../Array/3633-earliest-finish-time-for-land-and-water-rides-i/README.md) | Easy | Solved | 1 | cpp | 2026-06-03 |
 | 3634 | [Minimum Removals to Balance Array](../Array/3634-minimum-removals-to-balance-array/README.md) | Medium | Solved | 1 | cpp | 2026-02-06 |

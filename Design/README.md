@@ -4,11 +4,13 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 1 | 0 | 1 | 0 | 0 |
+| 3 | 3 | 0 | 1 | 0 | 2 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
+| 715 | [Range Module](../Design/0715-range-module/README.md) | Hard | Solved | 2 | cpp | 2026-10-16 |
 | 933 | [Number of Recent Calls](../Design/0933-number-of-recent-calls/README.md) | Easy | Solved | 1 | cpp | 2026-04-12 |
+| 2276 | [Count Integers in Intervals](../Design/2276-count-integers-in-intervals/README.md) | Hard | Solved | 1 | cpp | 2026-10-17 |
 
 ## Also tagged Design
 

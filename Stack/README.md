@@ -61,6 +61,7 @@ Filed under their main topic, but they use this one too.
 | 1944 | [Number of Visible People in a Queue](../Array/1944-number-of-visible-people-in-a-queue/README.md) | Array | Hard | Solved |
 | 2030 | [Smallest K-Length Subsequence With Occurrences of a Letter](../String/2030-smallest-k-length-subsequence-with-occurrences-of-a-letter/README.md) | String | Hard | Solved |
 | 2104 | [Sum of Subarray Ranges](../Array/2104-sum-of-subarray-ranges/README.md) | Array | Medium | Solved |
+| 2116 | [Check if a Parentheses String Can Be Valid](../String/2116-check-if-a-parentheses-string-can-be-valid/README.md) | String | Medium | Solved |
 | 2130 | [Maximum Twin Sum of a Linked List](../Linked-List/2130-maximum-twin-sum-of-a-linked-list/README.md) | Linked List | Medium | Solved |
 | 2281 | [Sum of Total Strength of Wizards](../Array/2281-sum-of-total-strength-of-wizards/README.md) | Array | Hard | Solved |
 | 2390 | [Removing Stars From a String](../String/2390-removing-stars-from-a-string/README.md) | String | Medium | Solved |

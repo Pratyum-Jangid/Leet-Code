@@ -33,6 +33,7 @@ Filed under their main topic, but they use this one too.
 | 174 | [Dungeon Game](../Array/0174-dungeon-game/README.md) | Array | Hard | Solved |
 | 392 | [Is Subsequence](../Two-Pointers/0392-is-subsequence/README.md) | Two Pointers | Easy | Solved |
 | 410 | [Split Array Largest Sum](../Array/0410-split-array-largest-sum/README.md) | Array | Hard | Solved |
+| 435 | [Non-overlapping Intervals](../Array/0435-non-overlapping-intervals/README.md) | Array | Medium | Solved |
 | 474 | [Ones and Zeroes](../Array/0474-ones-and-zeroes/README.md) | Array | Medium | Solved |
 | 509 | [Fibonacci Number](../Math/0509-fibonacci-number/README.md) | Math | Easy | Solved |
 | 678 | [Valid Parenthesis String](../String/0678-valid-parenthesis-string/README.md) | String | Medium | Solved |

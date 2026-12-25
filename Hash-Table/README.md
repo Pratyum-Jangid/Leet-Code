@@ -85,6 +85,7 @@ Filed under their main topic, but they use this one too.
 | 3488 | [Closest Equal Element Queries](../Array/3488-closest-equal-element-queries/README.md) | Array | Medium | Solved |
 | 3507 | [Minimum Pair Removal to Sort Array I](../Array/3507-minimum-pair-removal-to-sort-array-i/README.md) | Array | Easy | Solved |
 | 3532 | [Path Existence Queries in a Graph I](../Array/3532-path-existence-queries-in-a-graph-i/README.md) | Array | Medium | Solved |
+| 3551 | [Minimum Swaps to Sort by Digit Sum](../Array/3551-minimum-swaps-to-sort-by-digit-sum/README.md) | Array | Medium | Solved |
 | 3718 | [Smallest Missing Multiple of K](../Array/3718-smallest-missing-multiple-of-k/README.md) | Array | Easy | Solved |
 | 3731 | [Find Missing Elements](../Array/3731-find-missing-elements/README.md) | Array | Easy | Solved |
 | 3737 | [Count Subarrays With Majority Element I](../Array/3737-count-subarrays-with-majority-element-i/README.md) | Array | Medium | Solved |

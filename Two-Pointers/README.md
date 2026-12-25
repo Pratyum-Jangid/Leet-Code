@@ -64,6 +64,7 @@ Filed under their main topic, but they use this one too.
 | 2149 | [Rearrange Array Elements by Sign](../Array/2149-rearrange-array-elements-by-sign/README.md) | Array | Medium | Solved |
 | 2161 | [Partition Array According to Given Pivot](../Array/2161-partition-array-according-to-given-pivot/README.md) | Array | Medium | Solved |
 | 2396 | [Strictly Palindromic Number](../Math/2396-strictly-palindromic-number/README.md) | Math | Medium | Solved |
+| 2406 | [Divide Intervals Into Minimum Number of Groups](../Array/2406-divide-intervals-into-minimum-number-of-groups/README.md) | Array | Medium | Solved |
 | 2410 | [Maximum Matching of Players With Trainers](../Array/2410-maximum-matching-of-players-with-trainers/README.md) | Array | Medium | Solved |
 | 2570 | [Merge Two 2D Arrays by Summing Values](../Array/2570-merge-two-2d-arrays-by-summing-values/README.md) | Array | Easy | Solved |
 | 3069 | [Distribute Elements Into Two Arrays I](../Array/3069-distribute-elements-into-two-arrays-i/README.md) | Array | Easy | Solved |
