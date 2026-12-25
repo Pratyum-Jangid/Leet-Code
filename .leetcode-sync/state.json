@@ -3594,6 +3594,279 @@
       "submissions": [
         {"id":2052434723,"status":"Accepted","lang":"cpp","timestamp":1782915073,"runtime":"0 ms","memory":"50.1 MB"}
       ]
+    },
+    "remove-outermost-parentheses": {
+      "id": "1021",
+      "title": "Remove Outermost Parentheses",
+      "slug": "remove-outermost-parentheses",
+      "difficulty": "Easy",
+      "tags": ["String","Stack","Bracket Sequences"],
+      "topic": "String",
+      "dir": "String/1021-remove-outermost-parentheses",
+      "first_attempt_at": 1782933488,
+      "last_attempt_at": 1791464611,
+      "solved_at": 1782933488,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2166330377,"status":"Accepted","lang":"cpp","timestamp":1791464611,"runtime":"2 ms","memory":"10.6 MB"}
+      },
+      "submissions": [
+        {"id":2052768330,"status":"Accepted","lang":"cpp","timestamp":1782933488,"runtime":null,"memory":null},
+        {"id":2110244426,"status":"Accepted","lang":"cpp","timestamp":1786977237,"runtime":null,"memory":null},
+        {"id":2166330377,"status":"Accepted","lang":"cpp","timestamp":1791464611,"runtime":"2 ms","memory":"10.6 MB"}
+      ]
+    },
+    "largest-odd-number-in-string": {
+      "id": "1903",
+      "title": "Largest Odd Number in String",
+      "slug": "largest-odd-number-in-string",
+      "difficulty": "Easy",
+      "tags": ["Math","String","Greedy"],
+      "topic": "Math",
+      "dir": "Math/1903-largest-odd-number-in-string",
+      "first_attempt_at": 1782934694,
+      "last_attempt_at": 1782934694,
+      "solved_at": 1782934694,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2052782499,"status":"Accepted","lang":"cpp","timestamp":1782934694,"runtime":"0 ms","memory":"16.6 MB"}
+      },
+      "submissions": [
+        {"id":2052782499,"status":"Accepted","lang":"cpp","timestamp":1782934694,"runtime":"0 ms","memory":"16.6 MB"}
+      ]
+    },
+    "longest-common-prefix": {
+      "id": "14",
+      "title": "Longest Common Prefix",
+      "slug": "longest-common-prefix",
+      "difficulty": "Easy",
+      "tags": ["Array","String","Trie"],
+      "topic": "Array",
+      "dir": "Array/0014-longest-common-prefix",
+      "first_attempt_at": 1782935933,
+      "last_attempt_at": 1782935933,
+      "solved_at": 1782935933,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2052795893,"status":"Accepted","lang":"cpp","timestamp":1782935933,"runtime":"0 ms","memory":"11.7 MB"}
+      },
+      "submissions": [
+        {"id":2052795893,"status":"Accepted","lang":"cpp","timestamp":1782935933,"runtime":"0 ms","memory":"11.7 MB"}
+      ]
+    },
+    "isomorphic-strings": {
+      "id": "205",
+      "title": "Isomorphic Strings",
+      "slug": "isomorphic-strings",
+      "difficulty": "Easy",
+      "tags": ["Hash Table","String"],
+      "topic": "Hash Table",
+      "dir": "Hash-Table/0205-isomorphic-strings",
+      "first_attempt_at": 1782986068,
+      "last_attempt_at": 1782986068,
+      "solved_at": 1782986068,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2053357196,"status":"Accepted","lang":"cpp","timestamp":1782986068,"runtime":"0 ms","memory":"9.1 MB"}
+      },
+      "submissions": [
+        {"id":2053357196,"status":"Accepted","lang":"cpp","timestamp":1782986068,"runtime":"0 ms","memory":"9.1 MB"}
+      ]
+    },
+    "rotate-string": {
+      "id": "796",
+      "title": "Rotate String",
+      "slug": "rotate-string",
+      "difficulty": "Easy",
+      "tags": ["String","String Matching"],
+      "topic": "String",
+      "dir": "String/0796-rotate-string",
+      "first_attempt_at": 1782987270,
+      "last_attempt_at": 1782987270,
+      "solved_at": 1782987270,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2053379587,"status":"Accepted","lang":"cpp","timestamp":1782987270,"runtime":"0 ms","memory":"8.2 MB"}
+      },
+      "submissions": [
+        {"id":2053379587,"status":"Accepted","lang":"cpp","timestamp":1782987270,"runtime":"0 ms","memory":"8.2 MB"}
+      ]
+    },
+    "valid-anagram": {
+      "id": "242",
+      "title": "Valid Anagram",
+      "slug": "valid-anagram",
+      "difficulty": "Easy",
+      "tags": ["Hash Table","String","Sorting"],
+      "topic": "Hash Table",
+      "dir": "Hash-Table/0242-valid-anagram",
+      "first_attempt_at": 1782987949,
+      "last_attempt_at": 1782987949,
+      "solved_at": 1782987949,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2053391410,"status":"Accepted","lang":"cpp","timestamp":1782987949,"runtime":"2 ms","memory":"9.7 MB"}
+      },
+      "submissions": [
+        {"id":2053391410,"status":"Accepted","lang":"cpp","timestamp":1782987949,"runtime":"2 ms","memory":"9.7 MB"}
+      ]
+    },
+    "minimum-score-of-a-path-between-two-cities": {
+      "id": "2492",
+      "title": "Minimum Score of a Path Between Two Cities",
+      "slug": "minimum-score-of-a-path-between-two-cities",
+      "difficulty": "Medium",
+      "tags": ["Depth-First Search","Breadth-First Search","Union-Find","Graph Theory"],
+      "topic": "Depth-First Search",
+      "dir": "Depth-First-Search/2492-minimum-score-of-a-path-between-two-cities",
+      "first_attempt_at": 1783189581,
+      "last_attempt_at": 1783189581,
+      "solved_at": 1783189581,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2056153569,"status":"Accepted","lang":"cpp","timestamp":1783189581,"runtime":"62 ms","memory":"134.4 MB"}
+      },
+      "submissions": [
+        {"id":2056153569,"status":"Accepted","lang":"cpp","timestamp":1783189581,"runtime":"62 ms","memory":"134.4 MB"}
+      ]
+    },
+    "maximum-nesting-depth-of-the-parentheses": {
+      "id": "1614",
+      "title": "Maximum Nesting Depth of the Parentheses",
+      "slug": "maximum-nesting-depth-of-the-parentheses",
+      "difficulty": "Easy",
+      "tags": ["String","Stack","Bracket Sequences"],
+      "topic": "String",
+      "dir": "String/1614-maximum-nesting-depth-of-the-parentheses",
+      "first_attempt_at": 1783251776,
+      "last_attempt_at": 1783251776,
+      "solved_at": 1783251776,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2056857301,"status":"Accepted","lang":"cpp","timestamp":1783251776,"runtime":"0 ms","memory":"8.3 MB"}
+      },
+      "submissions": [
+        {"id":2056857301,"status":"Accepted","lang":"cpp","timestamp":1783251776,"runtime":"0 ms","memory":"8.3 MB"}
+      ]
+    },
+    "string-to-integer-atoi": {
+      "id": "8",
+      "title": "String to Integer (atoi)",
+      "slug": "string-to-integer-atoi",
+      "difficulty": "Medium",
+      "tags": ["String"],
+      "topic": "String",
+      "dir": "String/0008-string-to-integer-atoi",
+      "first_attempt_at": 1783252812,
+      "last_attempt_at": 1783947713,
+      "solved_at": 1783252812,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2066145163,"status":"Accepted","lang":"cpp","timestamp":1783947713,"runtime":"0 ms","memory":"9.1 MB"}
+      },
+      "submissions": [
+        {"id":2056871662,"status":"Accepted","lang":"cpp","timestamp":1783252812,"runtime":null,"memory":null},
+        {"id":2066145163,"status":"Accepted","lang":"cpp","timestamp":1783947713,"runtime":"0 ms","memory":"9.1 MB"}
+      ]
+    },
+    "sum-of-beauty-of-all-substrings": {
+      "id": "1781",
+      "title": "Sum of Beauty of All Substrings",
+      "slug": "sum-of-beauty-of-all-substrings",
+      "difficulty": "Medium",
+      "tags": ["Hash Table","String","Counting"],
+      "topic": "Hash Table",
+      "dir": "Hash-Table/1781-sum-of-beauty-of-all-substrings",
+      "first_attempt_at": 1783254781,
+      "last_attempt_at": 1783254781,
+      "solved_at": 1783254781,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2056898645,"status":"Accepted","lang":"cpp","timestamp":1783254781,"runtime":"112 ms","memory":"11.2 MB"}
+      },
+      "submissions": [
+        {"id":2056898645,"status":"Accepted","lang":"cpp","timestamp":1783254781,"runtime":"112 ms","memory":"11.2 MB"}
+      ]
+    },
+    "remove-covered-intervals": {
+      "id": "1288",
+      "title": "Remove Covered Intervals",
+      "slug": "remove-covered-intervals",
+      "difficulty": "Medium",
+      "tags": ["Array","Sorting"],
+      "topic": "Array",
+      "dir": "Array/1288-remove-covered-intervals",
+      "first_attempt_at": 1783371042,
+      "last_attempt_at": 1783371042,
+      "solved_at": 1783371042,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2058540455,"status":"Accepted","lang":"cpp","timestamp":1783371042,"runtime":"0 ms","memory":"15.2 MB"}
+      },
+      "submissions": [
+        {"id":2058540455,"status":"Accepted","lang":"cpp","timestamp":1783371042,"runtime":"0 ms","memory":"15.2 MB"}
+      ]
+    },
+    "concatenate-non-zero-digits-and-multiply-by-sum-i": {
+      "id": "3754",
+      "title": "Concatenate Non-Zero Digits and Multiply by Sum I",
+      "slug": "concatenate-non-zero-digits-and-multiply-by-sum-i",
+      "difficulty": "Easy",
+      "tags": ["Math"],
+      "topic": "Math",
+      "dir": "Math/3754-concatenate-non-zero-digits-and-multiply-by-sum-i",
+      "first_attempt_at": 1783435250,
+      "last_attempt_at": 1783435250,
+      "solved_at": 1783435250,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2059409681,"status":"Accepted","lang":"cpp","timestamp":1783435250,"runtime":"0 ms","memory":"9.2 MB"}
+      },
+      "submissions": [
+        {"id":2059409681,"status":"Accepted","lang":"cpp","timestamp":1783435250,"runtime":"0 ms","memory":"9.2 MB"}
+      ]
+    },
+    "middle-of-the-linked-list": {
+      "id": "876",
+      "title": "Middle of the Linked List",
+      "slug": "middle-of-the-linked-list",
+      "difficulty": "Easy",
+      "tags": ["Linked List","Two Pointers"],
+      "topic": "Linked List",
+      "dir": "Linked-List/0876-middle-of-the-linked-list",
+      "first_attempt_at": 1783442041,
+      "last_attempt_at": 1783442041,
+      "solved_at": 1783442041,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2059547052,"status":"Accepted","lang":"cpp","timestamp":1783442041,"runtime":"0 ms","memory":"9.9 MB"}
+      },
+      "submissions": [
+        {"id":2059547052,"status":"Accepted","lang":"cpp","timestamp":1783442041,"runtime":"0 ms","memory":"9.9 MB"}
+      ]
+    },
+    "concatenate-non-zero-digits-and-multiply-by-sum-ii": {
+      "id": "3756",
+      "title": "Concatenate Non-Zero Digits and Multiply by Sum II",
+      "slug": "concatenate-non-zero-digits-and-multiply-by-sum-ii",
+      "difficulty": "Medium",
+      "tags": ["Math","String","Prefix Sum"],
+      "topic": "Math",
+      "dir": "Math/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii",
+      "first_attempt_at": 1783502745,
+      "last_attempt_at": 1783502745,
+      "solved_at": 1783502745,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2060308149,"status":"Accepted","lang":"cpp","timestamp":1783502745,"runtime":"7 ms","memory":"152.1 MB"}
+      },
+      "submissions": [
+        {"id":2060308149,"status":"Accepted","lang":"cpp","timestamp":1783502745,"runtime":"7 ms","memory":"152.1 MB"}
+      ]
+    },
+    "linked-list-cycle": {
+      "id": "141",
+      "title": "Linked List Cycle",
+      "slug": "linked-list-cycle",
+      "difficulty": "Easy",
+      "tags": ["Hash Table","Linked List","Two Pointers","Floyd's Cycle Finding Algorithm"],
+      "topic": "Hash Table",
+      "dir": "Hash-Table/0141-linked-list-cycle",
+      "first_attempt_at": 1783507302,
+      "last_attempt_at": 1783507302,
+      "solved_at": 1783507302,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2060391317,"status":"Accepted","lang":"cpp","timestamp":1783507302,"runtime":"9 ms","memory":"11.7 MB"}
+      },
+      "submissions": [
+        {"id":2060391317,"status":"Accepted","lang":"cpp","timestamp":1783507302,"runtime":"9 ms","memory":"11.7 MB"}
+      ]
     }
   }
 }

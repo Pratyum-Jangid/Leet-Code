@@ -4,13 +4,14 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 138 | 138 | 0 | 48 | 82 | 8 |
+| 140 | 140 | 0 | 49 | 83 | 8 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | [Two Sum](../Array/0001-two-sum/README.md) | Easy | Solved | 8 | c, cpp | 2025-06-15 |
 | 4 | [Median of Two Sorted Arrays](../Array/0004-median-of-two-sorted-arrays/README.md) | Hard | Solved | 3 | c | 2025-07-18 |
 | 11 | [Container With Most Water](../Array/0011-container-with-most-water/README.md) | Medium | Solved | 1 | cpp | 2026-03-10 |
+| 14 | [Longest Common Prefix](../Array/0014-longest-common-prefix/README.md) | Easy | Solved | 1 | cpp | 2026-07-02 |
 | 15 | [3Sum](../Array/0015-3sum/README.md) | Medium | Solved | 1 | cpp | 2026-06-03 |
 | 18 | [4Sum](../Array/0018-4sum/README.md) | Medium | Solved | 1 | cpp | 2026-06-03 |
 | 26 | [Remove Duplicates from Sorted Array](../Array/0026-remove-duplicates-from-sorted-array/README.md) | Easy | Solved | 2 | cpp | 2026-05-23 |
@@ -71,6 +72,7 @@
 | 1248 | [Count Number of Nice Subarrays](../Array/1248-count-number-of-nice-subarrays/README.md) | Medium | Solved | 1 | cpp | 2026-04-01 |
 | 1275 | [Find Winner on a Tic Tac Toe Game](../Array/1275-find-winner-on-a-tic-tac-toe-game/README.md) | Easy | Solved | 1 | cpp | 2026-03-31 |
 | 1283 | [Find the Smallest Divisor Given a Threshold](../Array/1283-find-the-smallest-divisor-given-a-threshold/README.md) | Medium | Solved | 1 | cpp | 2026-06-26 |
+| 1288 | [Remove Covered Intervals](../Array/1288-remove-covered-intervals/README.md) | Medium | Solved | 1 | cpp | 2026-07-07 |
 | 1431 | [Kids With the Greatest Number of Candies](../Array/1431-kids-with-the-greatest-number-of-candies/README.md) | Easy | Solved | 1 | c | 2025-08-26 |
 | 1472 | [Design Browser History](../Array/1472-design-browser-history/README.md) | Medium | Solved | 1 | cpp | 2026-04-08 |
 | 1482 | [Minimum Number of Days to Make m Bouquets](../Array/1482-minimum-number-of-days-to-make-m-bouquets/README.md) | Medium | Solved | 1 | cpp | 2026-06-23 |

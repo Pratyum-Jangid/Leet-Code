@@ -4,17 +4,21 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 10 | 10 | 0 | 2 | 8 | 0 |
+| 14 | 14 | 0 | 5 | 9 | 0 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
 | 3 | [Longest Substring Without Repeating Characters](../Hash-Table/0003-longest-substring-without-repeating-characters/README.md) | Medium | Solved | 2 | c, cpp | 2025-07-16 |
 | 13 | [Roman to Integer](../Hash-Table/0013-roman-to-integer/README.md) | Easy | Solved | 2 | cpp | 2026-03-31 |
+| 141 | [Linked List Cycle](../Hash-Table/0141-linked-list-cycle/README.md) | Easy | Solved | 1 | cpp | 2026-07-08 |
+| 205 | [Isomorphic Strings](../Hash-Table/0205-isomorphic-strings/README.md) | Easy | Solved | 1 | cpp | 2026-07-02 |
+| 242 | [Valid Anagram](../Hash-Table/0242-valid-anagram/README.md) | Easy | Solved | 1 | cpp | 2026-07-02 |
 | 355 | [Design Twitter](../Hash-Table/0355-design-twitter/README.md) | Medium | Solved | 1 | cpp | 2026-03-31 |
 | 451 | [Sort Characters By Frequency](../Hash-Table/0451-sort-characters-by-frequency/README.md) | Medium | Solved | 2 | cpp | 2025-11-11 |
 | 1189 | [Maximum Number of Balloons](../Hash-Table/1189-maximum-number-of-balloons/README.md) | Easy | Solved | 1 | cpp | 2026-06-22 |
 | 1358 | [Number of Substrings Containing All Three Characters](../Hash-Table/1358-number-of-substrings-containing-all-three-characters/README.md) | Medium | Solved | 1 | cpp | 2026-06-30 |
 | 1657 | [Determine if Two Strings Are Close](../Hash-Table/1657-determine-if-two-strings-are-close/README.md) | Medium | Solved | 1 | cpp | 2026-03-27 |
+| 1781 | [Sum of Beauty of All Substrings](../Hash-Table/1781-sum-of-beauty-of-all-substrings/README.md) | Medium | Solved | 1 | cpp | 2026-07-05 |
 | 3137 | [Minimum Number of Operations to Make Word K-Periodic](../Hash-Table/3137-minimum-number-of-operations-to-make-word-k-periodic/README.md) | Medium | Solved | 1 | python | 2025-08-09 |
 | 3889 | [Mirror Frequency Distance](../Hash-Table/3889-mirror-frequency-distance/README.md) | Medium | Solved | 1 | cpp | 2026-04-05 |
 | 3890 | [Integers With Multiple Sum of Two Cubes](../Hash-Table/3890-integers-with-multiple-sum-of-two-cubes/README.md) | Medium | Solved | 1 | cpp | 2026-04-05 |

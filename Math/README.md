@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 12 | 12 | 0 | 7 | 5 | 0 |
+| 15 | 15 | 0 | 9 | 6 | 0 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14,9 +14,12 @@
 | 837 | [New 21 Game](../Math/0837-new-21-game/README.md) | Medium | Solved | 1 | c | 2025-08-17 |
 | 1071 | [Greatest Common Divisor of Strings](../Math/1071-greatest-common-divisor-of-strings/README.md) | Easy | Solved | 1 | c | 2025-08-21 |
 | 1344 | [Angle Between Hands of a Clock](../Math/1344-angle-between-hands-of-a-clock/README.md) | Medium | Solved | 1 | cpp | 2026-06-18 |
+| 1903 | [Largest Odd Number in String](../Math/1903-largest-odd-number-in-string/README.md) | Easy | Solved | 1 | cpp | 2026-07-02 |
 | 3370 | [Smallest Number With All Set Bits](../Math/3370-smallest-number-with-all-set-bits/README.md) | Easy | Solved | 2 | c | 2025-10-29 |
 | 3622 | [Check Divisibility by Digit Sum and Product](../Math/3622-check-divisibility-by-digit-sum-and-product/README.md) | Easy | Solved | 2 | c | 2025-07-20 |
 | 3751 | [Total Waviness of Numbers in Range I](../Math/3751-total-waviness-of-numbers-in-range-i/README.md) | Medium | Solved | 1 | cpp | 2026-06-05 |
+| 3754 | [Concatenate Non-Zero Digits and Multiply by Sum I](../Math/3754-concatenate-non-zero-digits-and-multiply-by-sum-i/README.md) | Easy | Solved | 1 | cpp | 2026-07-07 |
+| 3756 | [Concatenate Non-Zero Digits and Multiply by Sum II](../Math/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii/README.md) | Medium | Solved | 1 | cpp | 2026-07-08 |
 | 3783 | [Mirror Distance of an Integer](../Math/3783-mirror-distance-of-an-integer/README.md) | Easy | Solved | 1 | cpp | 2026-04-19 |
 | 3881 | [Direction Assignments with Exactly K Visible People](../Math/3881-direction-assignments-with-exactly-k-visible-people/README.md) | Medium | Solved | 1 | cpp | 2026-03-28 |
 | 3894 | [Traffic Signal Color](../Math/3894-traffic-signal-color/README.md) | Easy | Solved | 1 | cpp | 2026-04-11 |
