@@ -27,3 +27,4 @@ Filed under their main topic, but they use this one too.
 | 1493 | [Longest Subarray of 1's After Deleting One Element](../Array/1493-longest-subarray-of-1s-after-deleting-one-element/README.md) | Array | Medium | Solved |
 | 1526 | [Minimum Number of Increments on Subarrays to Form a Target Array](../Array/1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array/README.md) | Array | Hard | Solved |
 | 2110 | [Number of Smooth Descent Periods of a Stock](../Array/2110-number-of-smooth-descent-periods-of-a-stock/README.md) | Array | Medium | Solved |
+| 3882 | [Minimum XOR Path in a Grid](../Array/3882-minimum-xor-path-in-a-grid/README.md) | Array | Medium | Solved |

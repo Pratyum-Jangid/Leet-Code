@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 7 | 7 | 0 | 4 | 3 | 0 |
+| 9 | 9 | 0 | 6 | 3 | 0 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12,7 +12,9 @@
 | 921 | [Minimum Add to Make Parentheses Valid](../String/0921-minimum-add-to-make-parentheses-valid/README.md) | Medium | Solved | 2 | cpp, python | 2025-08-03 |
 | 1456 | [Maximum Number of Vowels in a Substring of Given Length](../String/1456-maximum-number-of-vowels-in-a-substring-of-given-length/README.md) | Medium | Solved | 1 | cpp | 2026-03-14 |
 | 1678 | [Goal Parser Interpretation](../String/1678-goal-parser-interpretation/README.md) | Easy | Solved | 1 | cpp | 2025-12-21 |
+| 2264 | [Largest 3-Same-Digit Number in String](../String/2264-largest-3-same-digit-number-in-string/README.md) | Easy | Solved | 1 | cpp | 2026-03-28 |
 | 2609 | [Find the Longest Balanced Substring of a Binary String](../String/2609-find-the-longest-balanced-substring-of-a-binary-string/README.md) | Easy | Solved | 1 | c | 2025-08-02 |
+| 2839 | [Check if Strings Can be Made Equal With Operations I](../String/2839-check-if-strings-can-be-made-equal-with-operations-i/README.md) | Easy | Solved | 1 | cpp | 2026-03-29 |
 | 3582 | [Generate Tag for Video Caption](../String/3582-generate-tag-for-video-caption/README.md) | Easy | Solved | 1 | c | 2025-08-09 |
 | 3707 | [Equal Score Substrings](../String/3707-equal-score-substrings/README.md) | Easy | Solved | 1 | c | 2025-10-11 |
 
@@ -24,6 +26,7 @@ Filed under their main topic, but they use this one too.
 | --- | --- | --- | --- | --- |
 | 3 | [Longest Substring Without Repeating Characters](../Hash-Table/0003-longest-substring-without-repeating-characters/README.md) | Hash Table | Medium | Solved |
 | 5 | [Longest Palindromic Substring](../Two-Pointers/0005-longest-palindromic-substring/README.md) | Two Pointers | Medium | Solved |
+| 13 | [Roman to Integer](../Hash-Table/0013-roman-to-integer/README.md) | Hash Table | Easy | Solved |
 | 125 | [Valid Palindrome](../Two-Pointers/0125-valid-palindrome/README.md) | Two Pointers | Easy | Solved |
 | 151 | [Reverse Words in a String](../Two-Pointers/0151-reverse-words-in-a-string/README.md) | Two Pointers | Medium | Solved |
 | 345 | [Reverse Vowels of a String](../Two-Pointers/0345-reverse-vowels-of-a-string/README.md) | Two Pointers | Easy | Solved |
@@ -34,6 +37,7 @@ Filed under their main topic, but they use this one too.
 | 806 | [Number of Lines To Write String](../Array/0806-number-of-lines-to-write-string/README.md) | Array | Easy | Solved |
 | 929 | [Unique Email Addresses](../Array/0929-unique-email-addresses/README.md) | Array | Easy | Solved |
 | 1071 | [Greatest Common Divisor of Strings](../Math/1071-greatest-common-divisor-of-strings/README.md) | Math | Easy | Solved |
+| 1657 | [Determine if Two Strings Are Close](../Hash-Table/1657-determine-if-two-strings-are-close/README.md) | Hash Table | Medium | Solved |
 | 1768 | [Merge Strings Alternately](../Two-Pointers/1768-merge-strings-alternately/README.md) | Two Pointers | Easy | Solved |
 | 2343 | [Query Kth Smallest Trimmed Number](../Array/2343-query-kth-smallest-trimmed-number/README.md) | Array | Medium | Solved |
 | 3137 | [Minimum Number of Operations to Make Word K-Periodic](../Hash-Table/3137-minimum-number-of-operations-to-make-word-k-periodic/README.md) | Hash Table | Medium | Solved |

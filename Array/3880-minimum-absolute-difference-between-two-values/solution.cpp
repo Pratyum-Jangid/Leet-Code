@@ -1,0 +1,16 @@
+class Solution {
+public:
+    int minAbsoluteDifference(vector<int>& nums) {
+        int n = nums.size();
+        int r = INT_MAX;
+        for(int i=0;i<n;i++){
+            if(nums[i] == 1){
+                for(int j=0;j<n;j++){
+                    if(nums[j] == 2) r = min(r,abs(i-j));
+                }
+            }
+        }
+        if(r == INT_MAX) return -1;
+        else return r;
+    }
+};

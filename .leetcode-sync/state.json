@@ -1682,6 +1682,279 @@
       "submissions": [
         {"id":1960975041,"status":"Accepted","lang":"cpp","timestamp":1774623077,"runtime":"0 ms","memory":"11.9 MB"}
       ]
+    },
+    "determine-if-two-strings-are-close": {
+      "id": "1657",
+      "title": "Determine if Two Strings Are Close",
+      "slug": "determine-if-two-strings-are-close",
+      "difficulty": "Medium",
+      "tags": ["Hash Table","String","Sorting","Counting"],
+      "topic": "Hash Table",
+      "dir": "Hash-Table/1657-determine-if-two-strings-are-close",
+      "first_attempt_at": 1774624701,
+      "last_attempt_at": 1774624701,
+      "solved_at": 1774624701,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":1960996201,"status":"Accepted","lang":"cpp","timestamp":1774624701,"runtime":"3 ms","memory":"23.5 MB"}
+      },
+      "submissions": [
+        {"id":1960996201,"status":"Accepted","lang":"cpp","timestamp":1774624701,"runtime":"3 ms","memory":"23.5 MB"}
+      ]
+    },
+    "largest-3-same-digit-number-in-string": {
+      "id": "2264",
+      "title": "Largest 3-Same-Digit Number in String",
+      "slug": "largest-3-same-digit-number-in-string",
+      "difficulty": "Easy",
+      "tags": ["String"],
+      "topic": "String",
+      "dir": "String/2264-largest-3-same-digit-number-in-string",
+      "first_attempt_at": 1774636811,
+      "last_attempt_at": 1774636811,
+      "solved_at": 1774636811,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":1961191439,"status":"Accepted","lang":"cpp","timestamp":1774636811,"runtime":"0 ms","memory":"9.1 MB"}
+      },
+      "submissions": [
+        {"id":1961191439,"status":"Accepted","lang":"cpp","timestamp":1774636811,"runtime":"0 ms","memory":"9.1 MB"}
+      ]
+    },
+    "minimum-absolute-difference-between-two-values": {
+      "id": "3880",
+      "title": "Minimum Absolute Difference Between Two Values",
+      "slug": "minimum-absolute-difference-between-two-values",
+      "difficulty": "Easy",
+      "tags": ["Array","Enumeration"],
+      "topic": "Array",
+      "dir": "Array/3880-minimum-absolute-difference-between-two-values",
+      "first_attempt_at": 1774708549,
+      "last_attempt_at": 1774708549,
+      "solved_at": 1774708549,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":1961824336,"status":"Accepted","lang":"cpp","timestamp":1774708549,"runtime":"0 ms","memory":"25.7 MB"}
+      },
+      "submissions": [
+        {"id":1961824336,"status":"Accepted","lang":"cpp","timestamp":1774708549,"runtime":"0 ms","memory":"25.7 MB"}
+      ]
+    },
+    "direction-assignments-with-exactly-k-visible-people": {
+      "id": "3881",
+      "title": "Direction Assignments with Exactly K Visible People",
+      "slug": "direction-assignments-with-exactly-k-visible-people",
+      "difficulty": "Medium",
+      "tags": ["Math","Combinatorics"],
+      "topic": "Math",
+      "dir": "Math/3881-direction-assignments-with-exactly-k-visible-people",
+      "first_attempt_at": 1774709896,
+      "last_attempt_at": 1774709896,
+      "solved_at": 1774709896,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":1961872376,"status":"Accepted","lang":"cpp","timestamp":1774709896,"runtime":"867 ms","memory":"10.4 MB"}
+      },
+      "submissions": [
+        {"id":1961872376,"status":"Accepted","lang":"cpp","timestamp":1774709896,"runtime":"867 ms","memory":"10.4 MB"}
+      ]
+    },
+    "minimum-xor-path-in-a-grid": {
+      "id": "3882",
+      "title": "Minimum XOR Path in a Grid",
+      "slug": "minimum-xor-path-in-a-grid",
+      "difficulty": "Medium",
+      "tags": ["Array","Dynamic Programming","Bit Manipulation","Matrix"],
+      "topic": "Array",
+      "dir": "Array/3882-minimum-xor-path-in-a-grid",
+      "first_attempt_at": 1774711164,
+      "last_attempt_at": 1774711164,
+      "solved_at": 1774711164,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":1961912685,"status":"Accepted","lang":"cpp","timestamp":1774711164,"runtime":"2941 ms","memory":"520.8 MB"}
+      },
+      "submissions": [
+        {"id":1961912685,"status":"Accepted","lang":"cpp","timestamp":1774711164,"runtime":"2941 ms","memory":"520.8 MB"}
+      ]
+    },
+    "check-if-strings-can-be-made-equal-with-operations-i": {
+      "id": "2839",
+      "title": "Check if Strings Can be Made Equal With Operations I",
+      "slug": "check-if-strings-can-be-made-equal-with-operations-i",
+      "difficulty": "Easy",
+      "tags": ["String"],
+      "topic": "String",
+      "dir": "String/2839-check-if-strings-can-be-made-equal-with-operations-i",
+      "first_attempt_at": 1774795151,
+      "last_attempt_at": 1774795151,
+      "solved_at": 1774795151,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":1962940136,"status":"Accepted","lang":"cpp","timestamp":1774795151,"runtime":"0 ms","memory":"8.1 MB"}
+      },
+      "submissions": [
+        {"id":1962940136,"status":"Accepted","lang":"cpp","timestamp":1774795151,"runtime":"0 ms","memory":"8.1 MB"}
+      ]
+    },
+    "equal-row-and-column-pairs": {
+      "id": "2352",
+      "title": "Equal Row and Column Pairs",
+      "slug": "equal-row-and-column-pairs",
+      "difficulty": "Medium",
+      "tags": ["Array","Hash Table","Matrix","Simulation"],
+      "topic": "Array",
+      "dir": "Array/2352-equal-row-and-column-pairs",
+      "first_attempt_at": 1774896424,
+      "last_attempt_at": 1774896424,
+      "solved_at": 1774896424,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":1964183548,"status":"Accepted","lang":"cpp","timestamp":1774896424,"runtime":"16 ms","memory":"30.4 MB"}
+      },
+      "submissions": [
+        {"id":1964183548,"status":"Accepted","lang":"cpp","timestamp":1774896424,"runtime":"16 ms","memory":"30.4 MB"}
+      ]
+    },
+    "roman-to-integer": {
+      "id": "13",
+      "title": "Roman to Integer",
+      "slug": "roman-to-integer",
+      "difficulty": "Easy",
+      "tags": ["Hash Table","Math","String"],
+      "topic": "Hash Table",
+      "dir": "Hash-Table/0013-roman-to-integer",
+      "first_attempt_at": 1774897003,
+      "last_attempt_at": 1783251867,
+      "solved_at": 1774897003,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2056858619,"status":"Accepted","lang":"cpp","timestamp":1783251867,"runtime":"12 ms","memory":"13.4 MB"}
+      },
+      "submissions": [
+        {"id":1964192004,"status":"Accepted","lang":"cpp","timestamp":1774897003,"runtime":null,"memory":null},
+        {"id":2056858619,"status":"Accepted","lang":"cpp","timestamp":1783251867,"runtime":"12 ms","memory":"13.4 MB"}
+      ]
+    },
+    "majority-element-ii": {
+      "id": "229",
+      "title": "Majority Element II",
+      "slug": "majority-element-ii",
+      "difficulty": "Medium",
+      "tags": ["Array","Hash Table","Sorting","Counting","Boyer–Moore Majority Vote Algorithm"],
+      "topic": "Array",
+      "dir": "Array/0229-majority-element-ii",
+      "first_attempt_at": 1774898107,
+      "last_attempt_at": 1780494085,
+      "solved_at": 1774898107,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2021290450,"status":"Accepted","lang":"cpp","timestamp":1780494085,"runtime":"7 ms","memory":"26.4 MB"}
+      },
+      "submissions": [
+        {"id":1964206708,"status":"Accepted","lang":"cpp","timestamp":1774898107,"runtime":null,"memory":null},
+        {"id":2021290450,"status":"Accepted","lang":"cpp","timestamp":1780494085,"runtime":"7 ms","memory":"26.4 MB"}
+      ]
+    },
+    "can-make-arithmetic-progression-from-sequence": {
+      "id": "1502",
+      "title": "Can Make Arithmetic Progression From Sequence",
+      "slug": "can-make-arithmetic-progression-from-sequence",
+      "difficulty": "Easy",
+      "tags": ["Array","Sorting"],
+      "topic": "Array",
+      "dir": "Array/1502-can-make-arithmetic-progression-from-sequence",
+      "first_attempt_at": 1774899660,
+      "last_attempt_at": 1774899660,
+      "solved_at": 1774899660,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":1964225044,"status":"Accepted","lang":"cpp","timestamp":1774899660,"runtime":"0 ms","memory":"12.7 MB"}
+      },
+      "submissions": [
+        {"id":1964225044,"status":"Accepted","lang":"cpp","timestamp":1774899660,"runtime":"0 ms","memory":"12.7 MB"}
+      ]
+    },
+    "majority-element": {
+      "id": "169",
+      "title": "Majority Element",
+      "slug": "majority-element",
+      "difficulty": "Easy",
+      "tags": ["Array","Hash Table","Divide and Conquer","Sorting","Counting","Boyer–Moore Majority Vote Algorithm"],
+      "topic": "Array",
+      "dir": "Array/0169-majority-element",
+      "first_attempt_at": 1774952265,
+      "last_attempt_at": 1780160817,
+      "solved_at": 1774952265,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2017432458,"status":"Accepted","lang":"cpp","timestamp":1780160817,"runtime":"0 ms","memory":"28.4 MB"}
+      },
+      "submissions": [
+        {"id":1964731534,"status":"Accepted","lang":"cpp","timestamp":1774952265,"runtime":null,"memory":null},
+        {"id":2017432458,"status":"Accepted","lang":"cpp","timestamp":1780160817,"runtime":"0 ms","memory":"28.4 MB"}
+      ]
+    },
+    "design-twitter": {
+      "id": "355",
+      "title": "Design Twitter",
+      "slug": "design-twitter",
+      "difficulty": "Medium",
+      "tags": ["Hash Table","Linked List","Design","Heap (Priority Queue)"],
+      "topic": "Hash Table",
+      "dir": "Hash-Table/0355-design-twitter",
+      "first_attempt_at": 1774955315,
+      "last_attempt_at": 1774955315,
+      "solved_at": 1774955315,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":1964770376,"status":"Accepted","lang":"cpp","timestamp":1774955315,"runtime":"0 ms","memory":"55.6 MB"}
+      },
+      "submissions": [
+        {"id":1964770376,"status":"Accepted","lang":"cpp","timestamp":1774955315,"runtime":"0 ms","memory":"55.6 MB"}
+      ]
+    },
+    "find-winner-on-a-tic-tac-toe-game": {
+      "id": "1275",
+      "title": "Find Winner on a Tic Tac Toe Game",
+      "slug": "find-winner-on-a-tic-tac-toe-game",
+      "difficulty": "Easy",
+      "tags": ["Array","Hash Table","Matrix","Simulation"],
+      "topic": "Array",
+      "dir": "Array/1275-find-winner-on-a-tic-tac-toe-game",
+      "first_attempt_at": 1774965882,
+      "last_attempt_at": 1774965882,
+      "solved_at": 1774965882,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":1964911067,"status":"Accepted","lang":"cpp","timestamp":1774965882,"runtime":"0 ms","memory":"10.5 MB"}
+      },
+      "submissions": [
+        {"id":1964911067,"status":"Accepted","lang":"cpp","timestamp":1774965882,"runtime":"0 ms","memory":"10.5 MB"}
+      ]
+    },
+    "fair-candy-swap": {
+      "id": "888",
+      "title": "Fair Candy Swap",
+      "slug": "fair-candy-swap",
+      "difficulty": "Easy",
+      "tags": ["Array","Hash Table","Binary Search","Sorting"],
+      "topic": "Array",
+      "dir": "Array/0888-fair-candy-swap",
+      "first_attempt_at": 1774969304,
+      "last_attempt_at": 1774969304,
+      "solved_at": 1774969304,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":1964965487,"status":"Accepted","lang":"cpp","timestamp":1774969304,"runtime":"31 ms","memory":"53.5 MB"}
+      },
+      "submissions": [
+        {"id":1964965487,"status":"Accepted","lang":"cpp","timestamp":1774969304,"runtime":"31 ms","memory":"53.5 MB"}
+      ]
+    },
+    "count-number-of-nice-subarrays": {
+      "id": "1248",
+      "title": "Count Number of Nice Subarrays",
+      "slug": "count-number-of-nice-subarrays",
+      "difficulty": "Medium",
+      "tags": ["Array","Hash Table","Math","Sliding Window","Prefix Sum"],
+      "topic": "Array",
+      "dir": "Array/1248-count-number-of-nice-subarrays",
+      "first_attempt_at": 1775054791,
+      "last_attempt_at": 1775054791,
+      "solved_at": 1775054791,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":1965932062,"status":"Accepted","lang":"cpp","timestamp":1775054791,"runtime":"71 ms","memory":"94.3 MB"}
+      },
+      "submissions": [
+        {"id":1965932062,"status":"Accepted","lang":"cpp","timestamp":1775054791,"runtime":"71 ms","memory":"94.3 MB"}
+      ]
     }
   }
 }
