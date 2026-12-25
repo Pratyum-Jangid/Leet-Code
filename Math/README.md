@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 47 | 47 | 0 | 25 | 20 | 2 |
+| 48 | 48 | 0 | 26 | 20 | 2 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -37,6 +37,7 @@
 | 2396 | [Strictly Palindromic Number](../Math/2396-strictly-palindromic-number/README.md) | Medium | Solved | 1 | cpp | 2026-09-11 |
 | 2409 | [Count Days Spent Together](../Math/2409-count-days-spent-together/README.md) | Easy | Solved | 1 | cpp | 2026-10-24 |
 | 2469 | [Convert the Temperature](../Math/2469-convert-the-temperature/README.md) | Easy | Solved | 1 | cpp | 2026-09-11 |
+| 2485 | [Find the Pivot Integer](../Math/2485-find-the-pivot-integer/README.md) | Easy | Solved | 1 | cpp | 2026-12-25 |
 | 3014 | [Minimum Number of Pushes to Type Word I](../Math/3014-minimum-number-of-pushes-to-type-word-i/README.md) | Easy | Solved | 1 | cpp | 2026-07-31 |
 | 3345 | [Smallest Divisible Digit Product I](../Math/3345-smallest-divisible-digit-product-i/README.md) | Easy | Solved | 1 | cpp | 2026-08-06 |
 | 3370 | [Smallest Number With All Set Bits](../Math/3370-smallest-number-with-all-set-bits/README.md) | Easy | Solved | 2 | c | 2025-10-29 |

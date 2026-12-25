@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_through": 2224431363,
+  "synced_through": 2224441655,
   "problems": {
     "two-sum": {
       "id": "1",
@@ -8089,6 +8089,24 @@
       },
       "submissions": [
         {"id":2224431363,"status":"Accepted","lang":"cpp","timestamp":1798185902,"runtime":"4 ms","memory":"64.9 MB"}
+      ]
+    },
+    "find-the-pivot-integer": {
+      "id": "2485",
+      "title": "Find the Pivot Integer",
+      "slug": "find-the-pivot-integer",
+      "difficulty": "Easy",
+      "tags": ["Math","Prefix Sum"],
+      "topic": "Math",
+      "dir": "Math/2485-find-the-pivot-integer",
+      "first_attempt_at": 1798187063,
+      "last_attempt_at": 1798187063,
+      "solved_at": 1798187063,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2224440079,"status":"Accepted","lang":"cpp","timestamp":1798187063,"runtime":"0 ms","memory":"8 MB"}
+      },
+      "submissions": [
+        {"id":2224440079,"status":"Accepted","lang":"cpp","timestamp":1798187063,"runtime":"0 ms","memory":"8 MB"}
       ]
     }
   }
