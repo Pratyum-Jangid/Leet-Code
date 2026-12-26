@@ -4,13 +4,13 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Problems | Solved | Attempted | Easy solved | Medium solved | Hard solved | Last activity |
 | --- | --- | --- | --- | --- | --- | --- |
-| 445 | 445 | 0 | 176 | 230 | 39 | 2026-12-26 |
+| 447 | 447 | 0 | 177 | 231 | 39 | 2026-12-26 |
 
 ## Topics
 
 | Topic | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Array](Array/README.md) | 256 | 256 | 0 | 93 | 138 | 25 |
+| [Array](Array/README.md) | 258 | 258 | 0 | 94 | 139 | 25 |
 | [Math](Math/README.md) | 48 | 48 | 0 | 26 | 20 | 2 |
 | [String](String/README.md) | 40 | 40 | 0 | 14 | 23 | 3 |
 | [Hash Table](Hash-Table/README.md) | 32 | 32 | 0 | 11 | 18 | 3 |
@@ -31,6 +31,9 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Date | Problem | Result | Language |
 | --- | --- | --- | --- |
+| 2026-12-26 | [268. Missing Number](Array/0268-missing-number/README.md) | Accepted | cpp |
+| 2026-12-26 | [268. Missing Number](Array/0268-missing-number/README.md) | Accepted | cpp |
+| 2026-12-26 | [918. Maximum Sum Circular Subarray](Array/0918-maximum-sum-circular-subarray/README.md) | Accepted | cpp |
 | 2026-12-26 | [3842. Toggle Light Bulbs](Array/3842-toggle-light-bulbs/README.md) | Accepted | cpp |
 | 2026-12-26 | [9. Palindrome Number](Math/0009-palindrome-number/README.md) | Accepted | cpp |
 | 2026-12-25 | [2485. Find the Pivot Integer](Math/2485-find-the-pivot-integer/README.md) | Accepted | cpp |
@@ -43,15 +46,12 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 2026-12-23 | [179. Largest Number](Array/0179-largest-number/README.md) | Accepted | cpp |
 | 2026-12-23 | [75. Sort Colors](Array/0075-sort-colors/README.md) | Accepted | cpp |
 | 2026-12-23 | [1122. Relative Sort Array](Array/1122-relative-sort-array/README.md) | Accepted | cpp |
-| 2026-12-23 | [905. Sort Array By Parity](Array/0905-sort-array-by-parity/README.md) | Accepted | cpp |
-| 2026-12-23 | [10. Regular Expression Matching](String/0010-regular-expression-matching/README.md) | Accepted | cpp |
-| 2026-12-23 | [12. Integer to Roman](Hash-Table/0012-integer-to-roman/README.md) | Accepted | cpp |
 
 ## Progress by month
 
 | Month | Problems solved | Submissions |
 | --- | --- | --- |
-| 2026-12 | 20 | 23 |
+| 2026-12 | 22 | 26 |
 | 2026-11 | 1 | 5 |
 | 2026-10 | 63 | 70 |
 | 2026-09 | 37 | 47 |
@@ -200,6 +200,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 240 | [Search a 2D Matrix II](Array/0240-search-a-2d-matrix-ii/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-07-01 | 2026-07-01 |
 | 242 | [Valid Anagram](Hash-Table/0242-valid-anagram/README.md) | [Hash Table](Hash-Table/README.md) | Easy | Solved | 1 | 2026-07-02 | 2026-07-02 |
 | 263 | [Ugly Number](Math/0263-ugly-number/README.md) | [Math](Math/README.md) | Easy | Solved | 1 | 2026-10-10 | 2026-10-10 |
+| 268 | [Missing Number](Array/0268-missing-number/README.md) | [Array](Array/README.md) | Easy | Solved | 2 | 2026-12-26 | 2026-12-26 |
 | 282 | [Expression Add Operators](Math/0282-expression-add-operators/README.md) | [Math](Math/README.md) | Hard | Solved | 1 | 2026-08-05 | 2026-08-05 |
 | 283 | [Move Zeroes](Array/0283-move-zeroes/README.md) | [Array](Array/README.md) | Easy | Solved | 3 | 2026-03-09 | 2026-03-09 |
 | 287 | [Find the Duplicate Number](Array/0287-find-the-duplicate-number/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-12-25 | 2026-12-25 |
@@ -284,6 +285,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 907 | [Sum of Subarray Minimums](Array/0907-sum-of-subarray-minimums/README.md) | [Array](Array/README.md) | Medium | Solved | 2 | 2026-04-07 | 2026-04-07 |
 | 908 | [Smallest Range I](Array/0908-smallest-range-i/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2026-07-30 | 2026-07-30 |
 | 912 | [Sort an Array](Array/0912-sort-an-array/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2025-11-11 | 2025-11-11 |
+| 918 | [Maximum Sum Circular Subarray](Array/0918-maximum-sum-circular-subarray/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-12-26 | 2026-12-26 |
 | 921 | [Minimum Add to Make Parentheses Valid](String/0921-minimum-add-to-make-parentheses-valid/README.md) | [String](String/README.md) | Medium | Solved | 2 | 2025-08-03 | 2025-08-03 |
 | 929 | [Unique Email Addresses](Array/0929-unique-email-addresses/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2025-10-29 | 2025-10-29 |
 | 930 | [Binary Subarrays With Sum](Array/0930-binary-subarrays-with-sum/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-04-01 | 2026-04-01 |

@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 256 | 256 | 0 | 93 | 138 | 25 |
+| 258 | 258 | 0 | 94 | 139 | 25 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -72,6 +72,7 @@
 | 238 | [Product of Array Except Self](../Array/0238-product-of-array-except-self/README.md) | Medium | Solved | 1 | c | 2025-10-11 |
 | 239 | [Sliding Window Maximum](../Array/0239-sliding-window-maximum/README.md) | Hard | Solved | 1 | cpp | 2026-09-01 |
 | 240 | [Search a 2D Matrix II](../Array/0240-search-a-2d-matrix-ii/README.md) | Medium | Solved | 1 | cpp | 2026-07-01 |
+| 268 | [Missing Number](../Array/0268-missing-number/README.md) | Easy | Solved | 2 | cpp | 2026-12-26 |
 | 283 | [Move Zeroes](../Array/0283-move-zeroes/README.md) | Easy | Solved | 3 | cpp | 2026-03-09 |
 | 287 | [Find the Duplicate Number](../Array/0287-find-the-duplicate-number/README.md) | Medium | Solved | 1 | cpp | 2026-12-25 |
 | 315 | [Count of Smaller Numbers After Self](../Array/0315-count-of-smaller-numbers-after-self/README.md) | Hard | Solved | 1 | cpp | 2026-12-23 |
@@ -117,6 +118,7 @@
 | 907 | [Sum of Subarray Minimums](../Array/0907-sum-of-subarray-minimums/README.md) | Medium | Solved | 2 | cpp | 2026-04-07 |
 | 908 | [Smallest Range I](../Array/0908-smallest-range-i/README.md) | Easy | Solved | 1 | cpp | 2026-07-30 |
 | 912 | [Sort an Array](../Array/0912-sort-an-array/README.md) | Medium | Solved | 1 | cpp | 2025-11-11 |
+| 918 | [Maximum Sum Circular Subarray](../Array/0918-maximum-sum-circular-subarray/README.md) | Medium | Solved | 1 | cpp | 2026-12-26 |
 | 929 | [Unique Email Addresses](../Array/0929-unique-email-addresses/README.md) | Easy | Solved | 1 | cpp | 2025-10-29 |
 | 930 | [Binary Subarrays With Sum](../Array/0930-binary-subarrays-with-sum/README.md) | Medium | Solved | 1 | cpp | 2026-04-01 |
 | 950 | [Reveal Cards In Increasing Order](../Array/0950-reveal-cards-in-increasing-order/README.md) | Medium | Solved | 1 | cpp | 2026-08-25 |

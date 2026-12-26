@@ -71,6 +71,7 @@ Filed under their main topic, but they use this one too.
 | 189 | [Rotate Array](../Array/0189-rotate-array/README.md) | Array | Medium | Solved |
 | 202 | [Happy Number](../Hash-Table/0202-happy-number/README.md) | Hash Table | Easy | Solved |
 | 204 | [Count Primes](../Array/0204-count-primes/README.md) | Array | Medium | Solved |
+| 268 | [Missing Number](../Array/0268-missing-number/README.md) | Array | Easy | Solved |
 | 628 | [Maximum Product of Three Numbers](../Array/0628-maximum-product-of-three-numbers/README.md) | Array | Easy | Solved |
 | 877 | [Stone Game](../Array/0877-stone-game/README.md) | Array | Medium | Solved |
 | 908 | [Smallest Range I](../Array/0908-smallest-range-i/README.md) | Array | Easy | Solved |
