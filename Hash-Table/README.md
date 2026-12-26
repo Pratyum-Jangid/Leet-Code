@@ -97,6 +97,7 @@ Filed under their main topic, but they use this one too.
 | 3737 | [Count Subarrays With Majority Element I](../Array/3737-count-subarrays-with-majority-element-i/README.md) | Array | Medium | Solved |
 | 3740 | [Minimum Distance Between Three Equal Elements I](../Array/3740-minimum-distance-between-three-equal-elements-i/README.md) | Array | Easy | Solved |
 | 3741 | [Minimum Distance Between Three Equal Elements II](../Array/3741-minimum-distance-between-three-equal-elements-ii/README.md) | Array | Medium | Solved |
+| 3842 | [Toggle Light Bulbs](../Array/3842-toggle-light-bulbs/README.md) | Array | Easy | Solved |
 | 3866 | [First Unique Even Element](../Array/3866-first-unique-even-element/README.md) | Array | Easy | Solved |
 | 3868 | [Minimum Cost to Equalize Arrays Using Swaps](../Array/3868-minimum-cost-to-equalize-arrays-using-swaps/README.md) | Array | Medium | Solved |
 | 4048 | [Count Values With Equally Spaced Occurrences I](../Array/4048-count-values-with-equally-spaced-occurrences-i/README.md) | Array | Easy | Solved |

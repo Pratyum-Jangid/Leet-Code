@@ -4,7 +4,7 @@
 
 | Difficulty | Status | Submissions | First tried | Solved on |
 | --- | --- | --- | --- | --- |
-| Easy | Solved | 3 | 2025-07-22 | 2025-07-22 |
+| Easy | Solved | 4 | 2025-07-22 | 2025-07-22 |
 
 **Topics:** Math
 
@@ -13,11 +13,13 @@
 | Language | Result | Runtime | Memory | Date |
 | --- | --- | --- | --- | --- |
 | [c](solution.c) | Accepted | 0 ms | 8.2 MB | 2025-08-05 |
+| [cpp](solution.cpp) | Accepted | 8 ms | 8.7 MB | 2026-12-26 |
 
 ## Submission history
 
 | Date | Result | Language | Runtime | Memory |
 | --- | --- | --- | --- | --- |
+| 2026-12-26 | Accepted | cpp | 8 ms | 8.7 MB |
 | 2025-08-05 | Accepted | c | 0 ms | 8.2 MB |
 | 2025-07-29 | Accepted | c | - | - |
 | 2025-07-22 | Accepted | c | - | - |

@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 255 | 255 | 0 | 92 | 138 | 25 |
+| 256 | 256 | 0 | 93 | 138 | 25 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -247,6 +247,7 @@
 | 3833 | [Count Dominant Indices](../Array/3833-count-dominant-indices/README.md) | Easy | Solved | 1 | cpp | 2026-02-08 |
 | 3834 | [Merge Adjacent Equal Elements](../Array/3834-merge-adjacent-equal-elements/README.md) | Medium | Solved | 1 | cpp | 2026-02-08 |
 | 3838 | [Weighted Word Mapping](../Array/3838-weighted-word-mapping/README.md) | Easy | Solved | 1 | cpp | 2026-06-13 |
+| 3842 | [Toggle Light Bulbs](../Array/3842-toggle-light-bulbs/README.md) | Easy | Solved | 1 | cpp | 2026-12-26 |
 | 3866 | [First Unique Even Element](../Array/3866-first-unique-even-element/README.md) | Easy | Solved | 1 | cpp | 2026-03-14 |
 | 3867 | [Sum of GCD of Formed Pairs](../Array/3867-sum-of-gcd-of-formed-pairs/README.md) | Medium | Solved | 2 | cpp | 2026-03-14 |
 | 3868 | [Minimum Cost to Equalize Arrays Using Swaps](../Array/3868-minimum-cost-to-equalize-arrays-using-swaps/README.md) | Medium | Solved | 1 | cpp | 2026-03-14 |

@@ -9,7 +9,7 @@
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
 | 7 | [Reverse Integer](../Math/0007-reverse-integer/README.md) | Medium | Solved | 3 | c | 2025-07-20 |
-| 9 | [Palindrome Number](../Math/0009-palindrome-number/README.md) | Easy | Solved | 3 | c | 2025-07-22 |
+| 9 | [Palindrome Number](../Math/0009-palindrome-number/README.md) | Easy | Solved | 4 | c, cpp | 2025-07-22 |
 | 29 | [Divide Two Integers](../Math/0029-divide-two-integers/README.md) | Medium | Solved | 2 | cpp | 2026-08-10 |
 | 43 | [Multiply Strings](../Math/0043-multiply-strings/README.md) | Medium | Solved | 1 | cpp | 2026-12-23 |
 | 50 | [Pow(x, n)](../Math/0050-powx-n/README.md) | Medium | Solved | 2 | cpp | 2026-07-13 |

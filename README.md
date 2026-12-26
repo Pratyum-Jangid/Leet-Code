@@ -4,13 +4,13 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Problems | Solved | Attempted | Easy solved | Medium solved | Hard solved | Last activity |
 | --- | --- | --- | --- | --- | --- | --- |
-| 444 | 444 | 0 | 175 | 230 | 39 | 2026-12-25 |
+| 445 | 445 | 0 | 176 | 230 | 39 | 2026-12-26 |
 
 ## Topics
 
 | Topic | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Array](Array/README.md) | 255 | 255 | 0 | 92 | 138 | 25 |
+| [Array](Array/README.md) | 256 | 256 | 0 | 93 | 138 | 25 |
 | [Math](Math/README.md) | 48 | 48 | 0 | 26 | 20 | 2 |
 | [String](String/README.md) | 40 | 40 | 0 | 14 | 23 | 3 |
 | [Hash Table](Hash-Table/README.md) | 32 | 32 | 0 | 11 | 18 | 3 |
@@ -31,6 +31,8 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Date | Problem | Result | Language |
 | --- | --- | --- | --- |
+| 2026-12-26 | [3842. Toggle Light Bulbs](Array/3842-toggle-light-bulbs/README.md) | Accepted | cpp |
+| 2026-12-26 | [9. Palindrome Number](Math/0009-palindrome-number/README.md) | Accepted | cpp |
 | 2026-12-25 | [2485. Find the Pivot Integer](Math/2485-find-the-pivot-integer/README.md) | Accepted | cpp |
 | 2026-12-25 | [287. Find the Duplicate Number](Array/0287-find-the-duplicate-number/README.md) | Accepted | cpp |
 | 2026-12-25 | [672. Bulb Switcher II](Math/0672-bulb-switcher-ii/README.md) | Accepted | cpp |
@@ -44,14 +46,12 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 2026-12-23 | [905. Sort Array By Parity](Array/0905-sort-array-by-parity/README.md) | Accepted | cpp |
 | 2026-12-23 | [10. Regular Expression Matching](String/0010-regular-expression-matching/README.md) | Accepted | cpp |
 | 2026-12-23 | [12. Integer to Roman](Hash-Table/0012-integer-to-roman/README.md) | Accepted | cpp |
-| 2026-12-23 | [43. Multiply Strings](Math/0043-multiply-strings/README.md) | Accepted | cpp |
-| 2026-12-23 | [2262. Total Appeal of A String](Hash-Table/2262-total-appeal-of-a-string/README.md) | Accepted | cpp |
 
 ## Progress by month
 
 | Month | Problems solved | Submissions |
 | --- | --- | --- |
-| 2026-12 | 19 | 21 |
+| 2026-12 | 20 | 23 |
 | 2026-11 | 1 | 5 |
 | 2026-10 | 63 | 70 |
 | 2026-09 | 37 | 47 |
@@ -82,7 +82,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 5 | [Longest Palindromic Substring](Two-Pointers/0005-longest-palindromic-substring/README.md) | [Two Pointers](Two-Pointers/README.md) | Medium | Solved | 4 | 2025-07-19 | 2025-07-19 |
 | 7 | [Reverse Integer](Math/0007-reverse-integer/README.md) | [Math](Math/README.md) | Medium | Solved | 3 | 2025-07-20 | 2025-07-20 |
 | 8 | [String to Integer (atoi)](String/0008-string-to-integer-atoi/README.md) | [String](String/README.md) | Medium | Solved | 2 | 2026-07-05 | 2026-07-05 |
-| 9 | [Palindrome Number](Math/0009-palindrome-number/README.md) | [Math](Math/README.md) | Easy | Solved | 3 | 2025-07-22 | 2025-07-22 |
+| 9 | [Palindrome Number](Math/0009-palindrome-number/README.md) | [Math](Math/README.md) | Easy | Solved | 4 | 2025-07-22 | 2025-07-22 |
 | 10 | [Regular Expression Matching](String/0010-regular-expression-matching/README.md) | [String](String/README.md) | Hard | Solved | 1 | 2026-12-23 | 2026-12-23 |
 | 11 | [Container With Most Water](Array/0011-container-with-most-water/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-03-10 | 2026-03-10 |
 | 12 | [Integer to Roman](Hash-Table/0012-integer-to-roman/README.md) | [Hash Table](Hash-Table/README.md) | Medium | Solved | 1 | 2026-12-23 | 2026-12-23 |
@@ -489,6 +489,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 3833 | [Count Dominant Indices](Array/3833-count-dominant-indices/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2026-02-08 | 2026-02-08 |
 | 3834 | [Merge Adjacent Equal Elements](Array/3834-merge-adjacent-equal-elements/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-02-08 | 2026-02-08 |
 | 3838 | [Weighted Word Mapping](Array/3838-weighted-word-mapping/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2026-06-13 | 2026-06-13 |
+| 3842 | [Toggle Light Bulbs](Array/3842-toggle-light-bulbs/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2026-12-26 | 2026-12-26 |
 | 3863 | [Minimum Operations to Sort a String](String/3863-minimum-operations-to-sort-a-string/README.md) | [String](String/README.md) | Medium | Solved | 1 | 2026-10-21 | 2026-10-21 |
 | 3866 | [First Unique Even Element](Array/3866-first-unique-even-element/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2026-03-14 | 2026-03-14 |
 | 3867 | [Sum of GCD of Formed Pairs](Array/3867-sum-of-gcd-of-formed-pairs/README.md) | [Array](Array/README.md) | Medium | Solved | 2 | 2026-03-14 | 2026-03-14 |

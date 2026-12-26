@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_through": 2224441655,
+  "synced_through": 2225219231,
   "problems": {
     "two-sum": {
       "id": "1",
@@ -159,15 +159,17 @@
       "topic": "Math",
       "dir": "Math/0009-palindrome-number",
       "first_attempt_at": 1753204066,
-      "last_attempt_at": 1754412990,
+      "last_attempt_at": 1798290643,
       "solved_at": 1753204066,
       "languages": {
-        "c": {"file":"solution.c","id":1724666678,"status":"Accepted","lang":"c","timestamp":1754412990,"runtime":"0 ms","memory":"8.2 MB"}
+        "c": {"file":"solution.c","id":1724666678,"status":"Accepted","lang":"c","timestamp":1754412990,"runtime":"0 ms","memory":"8.2 MB"},
+        "cpp": {"file":"solution.cpp","id":2225189450,"status":"Accepted","lang":"cpp","timestamp":1798290643,"runtime":"8 ms","memory":"8.7 MB"}
       },
       "submissions": [
         {"id":1707531856,"status":"Accepted","lang":"c","timestamp":1753204066,"runtime":null,"memory":null},
         {"id":1715501967,"status":"Accepted","lang":"c","timestamp":1753775009,"runtime":null,"memory":null},
-        {"id":1724666678,"status":"Accepted","lang":"c","timestamp":1754412990,"runtime":"0 ms","memory":"8.2 MB"}
+        {"id":1724666678,"status":"Accepted","lang":"c","timestamp":1754412990,"runtime":"0 ms","memory":"8.2 MB"},
+        {"id":2225189450,"status":"Accepted","lang":"cpp","timestamp":1798290643,"runtime":"8 ms","memory":"8.7 MB"}
       ]
     },
     "valid-palindrome": {
@@ -8107,6 +8109,24 @@
       },
       "submissions": [
         {"id":2224440079,"status":"Accepted","lang":"cpp","timestamp":1798187063,"runtime":"0 ms","memory":"8 MB"}
+      ]
+    },
+    "toggle-light-bulbs": {
+      "id": "3842",
+      "title": "Toggle Light Bulbs",
+      "slug": "toggle-light-bulbs",
+      "difficulty": "Easy",
+      "tags": ["Array","Hash Table","Sorting","Simulation"],
+      "topic": "Array",
+      "dir": "Array/3842-toggle-light-bulbs",
+      "first_attempt_at": 1798293529,
+      "last_attempt_at": 1798293529,
+      "solved_at": 1798293529,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2225219231,"status":"Accepted","lang":"cpp","timestamp":1798293529,"runtime":"3 ms","memory":"33.7 MB"}
+      },
+      "submissions": [
+        {"id":2225219231,"status":"Accepted","lang":"cpp","timestamp":1798293529,"runtime":"3 ms","memory":"33.7 MB"}
       ]
     }
   }
