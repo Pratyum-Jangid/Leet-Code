@@ -4,13 +4,13 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Problems | Solved | Attempted | Easy solved | Medium solved | Hard solved | Last activity |
 | --- | --- | --- | --- | --- | --- | --- |
-| 447 | 447 | 0 | 177 | 231 | 39 | 2026-12-26 |
+| 448 | 448 | 0 | 177 | 231 | 40 | 2026-12-27 |
 
 ## Topics
 
 | Topic | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Array](Array/README.md) | 258 | 258 | 0 | 94 | 139 | 25 |
+| [Array](Array/README.md) | 259 | 259 | 0 | 94 | 139 | 26 |
 | [Math](Math/README.md) | 48 | 48 | 0 | 26 | 20 | 2 |
 | [String](String/README.md) | 40 | 40 | 0 | 14 | 23 | 3 |
 | [Hash Table](Hash-Table/README.md) | 32 | 32 | 0 | 11 | 18 | 3 |
@@ -31,6 +31,8 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Date | Problem | Result | Language |
 | --- | --- | --- | --- |
+| 2026-12-27 | [41. First Missing Positive](Array/0041-first-missing-positive/README.md) | Accepted | cpp |
+| 2026-12-27 | [3894. Traffic Signal Color](Math/3894-traffic-signal-color/README.md) | Accepted | cpp |
 | 2026-12-26 | [268. Missing Number](Array/0268-missing-number/README.md) | Accepted | cpp |
 | 2026-12-26 | [268. Missing Number](Array/0268-missing-number/README.md) | Accepted | cpp |
 | 2026-12-26 | [918. Maximum Sum Circular Subarray](Array/0918-maximum-sum-circular-subarray/README.md) | Accepted | cpp |
@@ -44,14 +46,12 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 2026-12-23 | [315. Count of Smaller Numbers After Self](Array/0315-count-of-smaller-numbers-after-self/README.md) | Accepted | cpp |
 | 2026-12-23 | [448. Find All Numbers Disappeared in an Array](Array/0448-find-all-numbers-disappeared-in-an-array/README.md) | Accepted | cpp |
 | 2026-12-23 | [179. Largest Number](Array/0179-largest-number/README.md) | Accepted | cpp |
-| 2026-12-23 | [75. Sort Colors](Array/0075-sort-colors/README.md) | Accepted | cpp |
-| 2026-12-23 | [1122. Relative Sort Array](Array/1122-relative-sort-array/README.md) | Accepted | cpp |
 
 ## Progress by month
 
 | Month | Problems solved | Submissions |
 | --- | --- | --- |
-| 2026-12 | 22 | 26 |
+| 2026-12 | 23 | 28 |
 | 2026-11 | 1 | 5 |
 | 2026-10 | 63 | 70 |
 | 2026-09 | 37 | 47 |
@@ -109,6 +109,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 37 | [Sudoku Solver](Array/0037-sudoku-solver/README.md) | [Array](Array/README.md) | Hard | Solved | 1 | 2026-08-05 | 2026-08-05 |
 | 39 | [Combination Sum](Array/0039-combination-sum/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-07-15 | 2026-07-15 |
 | 40 | [Combination Sum II](Array/0040-combination-sum-ii/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-07-15 | 2026-07-15 |
+| 41 | [First Missing Positive](Array/0041-first-missing-positive/README.md) | [Array](Array/README.md) | Hard | Solved | 1 | 2026-12-27 | 2026-12-27 |
 | 42 | [Trapping Rain Water](Array/0042-trapping-rain-water/README.md) | [Array](Array/README.md) | Hard | Solved | 1 | 2026-08-19 | 2026-08-19 |
 | 43 | [Multiply Strings](Math/0043-multiply-strings/README.md) | [Math](Math/README.md) | Medium | Solved | 1 | 2026-12-23 | 2026-12-23 |
 | 45 | [Jump Game II](Array/0045-jump-game-ii/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-10-13 | 2026-10-13 |
@@ -504,7 +505,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 3882 | [Minimum XOR Path in a Grid](Array/3882-minimum-xor-path-in-a-grid/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-03-28 | 2026-03-28 |
 | 3889 | [Mirror Frequency Distance](Hash-Table/3889-mirror-frequency-distance/README.md) | [Hash Table](Hash-Table/README.md) | Medium | Solved | 1 | 2026-04-05 | 2026-04-05 |
 | 3890 | [Integers With Multiple Sum of Two Cubes](Hash-Table/3890-integers-with-multiple-sum-of-two-cubes/README.md) | [Hash Table](Hash-Table/README.md) | Medium | Solved | 1 | 2026-04-05 | 2026-04-05 |
-| 3894 | [Traffic Signal Color](Math/3894-traffic-signal-color/README.md) | [Math](Math/README.md) | Easy | Solved | 1 | 2026-04-11 | 2026-04-11 |
+| 3894 | [Traffic Signal Color](Math/3894-traffic-signal-color/README.md) | [Math](Math/README.md) | Easy | Solved | 2 | 2026-04-11 | 2026-04-11 |
 | 3895 | [Count Digit Appearances](Array/3895-count-digit-appearances/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-04-11 | 2026-04-11 |
 | 3896 | [Minimum Operations to Transform Array into Alternating Prime](Array/3896-minimum-operations-to-transform-array-into-alternating-prime/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-04-11 | 2026-04-11 |
 | 3897 | [Maximum Value of Concatenated Binary Segments](Array/3897-maximum-value-of-concatenated-binary-segments/README.md) | [Array](Array/README.md) | Hard | Solved | 1 | 2026-04-12 | 2026-04-12 |

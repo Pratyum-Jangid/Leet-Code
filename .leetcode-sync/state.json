@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_through": 2225298113,
+  "synced_through": 2226106816,
   "problems": {
     "two-sum": {
       "id": "1",
@@ -2258,13 +2258,14 @@
       "topic": "Math",
       "dir": "Math/3894-traffic-signal-color",
       "first_attempt_at": 1775918176,
-      "last_attempt_at": 1775918176,
+      "last_attempt_at": 1798390007,
       "solved_at": 1775918176,
       "languages": {
-        "cpp": {"file":"solution.cpp","id":1975390913,"status":"Accepted","lang":"cpp","timestamp":1775918176,"runtime":"0 ms","memory":"7.8 MB"}
+        "cpp": {"file":"solution.cpp","id":2226078964,"status":"Accepted","lang":"cpp","timestamp":1798390007,"runtime":"0 ms","memory":"7.5 MB"}
       },
       "submissions": [
-        {"id":1975390913,"status":"Accepted","lang":"cpp","timestamp":1775918176,"runtime":"0 ms","memory":"7.8 MB"}
+        {"id":1975390913,"status":"Accepted","lang":"cpp","timestamp":1775918176,"runtime":"0 ms","memory":"7.8 MB"},
+        {"id":2226078964,"status":"Accepted","lang":"cpp","timestamp":1798390007,"runtime":"0 ms","memory":"7.5 MB"}
       ]
     },
     "count-digit-appearances": {
@@ -8164,6 +8165,24 @@
       "submissions": [
         {"id":2225295528,"status":"Accepted","lang":"cpp","timestamp":1798300853,"runtime":null,"memory":null},
         {"id":2225298113,"status":"Accepted","lang":"cpp","timestamp":1798301095,"runtime":"5 ms","memory":"7.9 MB"}
+      ]
+    },
+    "first-missing-positive": {
+      "id": "41",
+      "title": "First Missing Positive",
+      "slug": "first-missing-positive",
+      "difficulty": "Hard",
+      "tags": ["Array","Hash Table"],
+      "topic": "Array",
+      "dir": "Array/0041-first-missing-positive",
+      "first_attempt_at": 1798392362,
+      "last_attempt_at": 1798392362,
+      "solved_at": 1798392362,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2226106816,"status":"Accepted","lang":"cpp","timestamp":1798392362,"runtime":"2 ms","memory":"74.7 MB"}
+      },
+      "submissions": [
+        {"id":2226106816,"status":"Accepted","lang":"cpp","timestamp":1798392362,"runtime":"2 ms","memory":"74.7 MB"}
       ]
     }
   }

@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 258 | 258 | 0 | 94 | 139 | 25 |
+| 259 | 259 | 0 | 94 | 139 | 26 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -24,6 +24,7 @@
 | 37 | [Sudoku Solver](../Array/0037-sudoku-solver/README.md) | Hard | Solved | 1 | cpp | 2026-08-05 |
 | 39 | [Combination Sum](../Array/0039-combination-sum/README.md) | Medium | Solved | 1 | cpp | 2026-07-15 |
 | 40 | [Combination Sum II](../Array/0040-combination-sum-ii/README.md) | Medium | Solved | 1 | cpp | 2026-07-15 |
+| 41 | [First Missing Positive](../Array/0041-first-missing-positive/README.md) | Hard | Solved | 1 | cpp | 2026-12-27 |
 | 42 | [Trapping Rain Water](../Array/0042-trapping-rain-water/README.md) | Hard | Solved | 1 | cpp | 2026-08-19 |
 | 45 | [Jump Game II](../Array/0045-jump-game-ii/README.md) | Medium | Solved | 1 | cpp | 2026-10-13 |
 | 46 | [Permutations](../Array/0046-permutations/README.md) | Medium | Solved | 1 | cpp | 2026-01-27 |

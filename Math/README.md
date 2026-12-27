@@ -52,7 +52,7 @@
 | 3870 | [Count Commas in Range](../Math/3870-count-commas-in-range/README.md) | Easy | Solved | 1 | cpp | 2026-09-08 |
 | 3871 | [Count Commas in Range II](../Math/3871-count-commas-in-range-ii/README.md) | Medium | Solved | 1 | cpp | 2026-09-09 |
 | 3881 | [Direction Assignments with Exactly K Visible People](../Math/3881-direction-assignments-with-exactly-k-visible-people/README.md) | Medium | Solved | 1 | cpp | 2026-03-28 |
-| 3894 | [Traffic Signal Color](../Math/3894-traffic-signal-color/README.md) | Easy | Solved | 1 | cpp | 2026-04-11 |
+| 3894 | [Traffic Signal Color](../Math/3894-traffic-signal-color/README.md) | Easy | Solved | 2 | cpp | 2026-04-11 |
 | 4021 | [Minimum Operations to Make a Rotated Palindrome I](../Math/4021-minimum-operations-to-make-a-rotated-palindrome-i/README.md) | Medium | Solved | 1 | cpp | 2026-08-15 |
 | 4022 | [K-th Digit in Infinite String](../Math/4022-k-th-digit-in-infinite-string/README.md) | Medium | Solved | 1 | cpp | 2026-08-15 |
 | 4050 | [Minimum Days to Score Exactly N Points](../Math/4050-minimum-days-to-score-exactly-n-points/README.md) | Medium | Solved | 1 | cpp | 2026-09-12 |

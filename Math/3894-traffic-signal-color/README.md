@@ -4,7 +4,7 @@
 
 | Difficulty | Status | Submissions | First tried | Solved on |
 | --- | --- | --- | --- | --- |
-| Easy | Solved | 1 | 2026-04-11 | 2026-04-11 |
+| Easy | Solved | 2 | 2026-04-11 | 2026-04-11 |
 
 **Topics:** Math, String, Simulation
 
@@ -12,12 +12,13 @@
 
 | Language | Result | Runtime | Memory | Date |
 | --- | --- | --- | --- | --- |
-| [cpp](solution.cpp) | Accepted | 0 ms | 7.8 MB | 2026-04-11 |
+| [cpp](solution.cpp) | Accepted | 0 ms | 7.5 MB | 2026-12-27 |
 
 ## Submission history
 
 | Date | Result | Language | Runtime | Memory |
 | --- | --- | --- | --- | --- |
+| 2026-12-27 | Accepted | cpp | 0 ms | 7.5 MB |
 | 2026-04-11 | Accepted | cpp | 0 ms | 7.8 MB |
 
 ## Problem
