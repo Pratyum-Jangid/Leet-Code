@@ -4,13 +4,13 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Problems | Solved | Attempted | Easy solved | Medium solved | Hard solved | Last activity |
 | --- | --- | --- | --- | --- | --- | --- |
-| 448 | 448 | 0 | 177 | 231 | 40 | 2026-12-27 |
+| 449 | 449 | 0 | 177 | 232 | 40 | 2026-12-28 |
 
 ## Topics
 
 | Topic | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Array](Array/README.md) | 259 | 259 | 0 | 94 | 139 | 26 |
+| [Array](Array/README.md) | 260 | 260 | 0 | 94 | 140 | 26 |
 | [Math](Math/README.md) | 48 | 48 | 0 | 26 | 20 | 2 |
 | [String](String/README.md) | 40 | 40 | 0 | 14 | 23 | 3 |
 | [Hash Table](Hash-Table/README.md) | 32 | 32 | 0 | 11 | 18 | 3 |
@@ -31,6 +31,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Date | Problem | Result | Language |
 | --- | --- | --- | --- |
+| 2026-12-28 | [3964. Minimum Lights to Illuminate a Road](Array/3964-minimum-lights-to-illuminate-a-road/README.md) | Accepted | cpp |
 | 2026-12-27 | [41. First Missing Positive](Array/0041-first-missing-positive/README.md) | Accepted | cpp |
 | 2026-12-27 | [3894. Traffic Signal Color](Math/3894-traffic-signal-color/README.md) | Accepted | cpp |
 | 2026-12-26 | [268. Missing Number](Array/0268-missing-number/README.md) | Accepted | cpp |
@@ -45,13 +46,12 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 2026-12-24 | [319. Bulb Switcher](Math/0319-bulb-switcher/README.md) | Accepted | cpp |
 | 2026-12-23 | [315. Count of Smaller Numbers After Self](Array/0315-count-of-smaller-numbers-after-self/README.md) | Accepted | cpp |
 | 2026-12-23 | [448. Find All Numbers Disappeared in an Array](Array/0448-find-all-numbers-disappeared-in-an-array/README.md) | Accepted | cpp |
-| 2026-12-23 | [179. Largest Number](Array/0179-largest-number/README.md) | Accepted | cpp |
 
 ## Progress by month
 
 | Month | Problems solved | Submissions |
 | --- | --- | --- |
-| 2026-12 | 23 | 28 |
+| 2026-12 | 24 | 29 |
 | 2026-11 | 1 | 5 |
 | 2026-10 | 63 | 70 |
 | 2026-09 | 37 | 47 |
@@ -515,6 +515,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 3904 | [Smallest Stable Index II](Array/3904-smallest-stable-index-ii/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-09-05 | 2026-09-05 |
 | 3954 | [Sum of Compatible Numbers in Range I](Dynamic-Programming/3954-sum-of-compatible-numbers-in-range-i/README.md) | [Dynamic Programming](Dynamic-Programming/README.md) | Easy | Solved | 1 | 2026-08-12 | 2026-08-12 |
 | 3963 | [Create Grid With Exactly One Path](Other/3963-create-grid-with-exactly-one-path/README.md) | [Other](Other/README.md) | Easy | Solved | 1 | 2026-10-27 | 2026-10-27 |
+| 3964 | [Minimum Lights to Illuminate a Road](Array/3964-minimum-lights-to-illuminate-a-road/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-12-28 | 2026-12-28 |
 | 4020 | [Elevator Requests I](Array/4020-elevator-requests-i/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2026-08-15 | 2026-08-15 |
 | 4021 | [Minimum Operations to Make a Rotated Palindrome I](Math/4021-minimum-operations-to-make-a-rotated-palindrome-i/README.md) | [Math](Math/README.md) | Medium | Solved | 1 | 2026-08-15 | 2026-08-15 |
 | 4022 | [K-th Digit in Infinite String](Math/4022-k-th-digit-in-infinite-string/README.md) | [Math](Math/README.md) | Medium | Solved | 1 | 2026-08-15 | 2026-08-15 |

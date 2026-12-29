@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 259 | 259 | 0 | 94 | 139 | 26 |
+| 260 | 260 | 0 | 94 | 140 | 26 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -264,6 +264,7 @@
 | 3899 | [Angles of a Triangle](../Array/3899-angles-of-a-triangle/README.md) | Medium | Solved | 1 | cpp | 2026-04-12 |
 | 3903 | [Smallest Stable Index I](../Array/3903-smallest-stable-index-i/README.md) | Easy | Solved | 1 | cpp | 2026-09-04 |
 | 3904 | [Smallest Stable Index II](../Array/3904-smallest-stable-index-ii/README.md) | Medium | Solved | 1 | cpp | 2026-09-05 |
+| 3964 | [Minimum Lights to Illuminate a Road](../Array/3964-minimum-lights-to-illuminate-a-road/README.md) | Medium | Solved | 1 | cpp | 2026-12-28 |
 | 4020 | [Elevator Requests I](../Array/4020-elevator-requests-i/README.md) | Easy | Solved | 1 | cpp | 2026-08-15 |
 | 4048 | [Count Values With Equally Spaced Occurrences I](../Array/4048-count-values-with-equally-spaced-occurrences-i/README.md) | Easy | Solved | 1 | cpp | 2026-09-12 |
 | 4049 | [Count Values With Equally Spaced Occurrences II](../Array/4049-count-values-with-equally-spaced-occurrences-ii/README.md) | Medium | Solved | 1 | cpp | 2026-09-12 |

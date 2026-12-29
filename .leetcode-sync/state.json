@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_through": 2226106816,
+  "synced_through": 2226659668,
   "problems": {
     "two-sum": {
       "id": "1",
@@ -8183,6 +8183,24 @@
       },
       "submissions": [
         {"id":2226106816,"status":"Accepted","lang":"cpp","timestamp":1798392362,"runtime":"2 ms","memory":"74.7 MB"}
+      ]
+    },
+    "minimum-lights-to-illuminate-a-road": {
+      "id": "3964",
+      "title": "Minimum Lights to Illuminate a Road",
+      "slug": "minimum-lights-to-illuminate-a-road",
+      "difficulty": "Medium",
+      "tags": ["Array","Prefix Sum"],
+      "topic": "Array",
+      "dir": "Array/3964-minimum-lights-to-illuminate-a-road",
+      "first_attempt_at": 1798464433,
+      "last_attempt_at": 1798464433,
+      "solved_at": 1798464433,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2226659668,"status":"Accepted","lang":"cpp","timestamp":1798464433,"runtime":"17 ms","memory":"277.8 MB"}
+      },
+      "submissions": [
+        {"id":2226659668,"status":"Accepted","lang":"cpp","timestamp":1798464433,"runtime":"17 ms","memory":"277.8 MB"}
       ]
     }
   }
