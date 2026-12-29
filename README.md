@@ -4,13 +4,13 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Problems | Solved | Attempted | Easy solved | Medium solved | Hard solved | Last activity |
 | --- | --- | --- | --- | --- | --- | --- |
-| 452 | 452 | 0 | 179 | 232 | 41 | 2026-12-29 |
+| 453 | 453 | 0 | 179 | 233 | 41 | 2026-12-29 |
 
 ## Topics
 
 | Topic | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Array](Array/README.md) | 261 | 261 | 0 | 94 | 140 | 27 |
+| [Array](Array/README.md) | 262 | 262 | 0 | 94 | 141 | 27 |
 | [Math](Math/README.md) | 48 | 48 | 0 | 26 | 20 | 2 |
 | [String](String/README.md) | 40 | 40 | 0 | 14 | 23 | 3 |
 | [Hash Table](Hash-Table/README.md) | 34 | 34 | 0 | 13 | 18 | 3 |
@@ -31,6 +31,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Date | Problem | Result | Language |
 | --- | --- | --- | --- |
+| 2026-12-29 | [49. Group Anagrams](Array/0049-group-anagrams/README.md) | Accepted | cpp |
 | 2026-12-29 | [771. Jewels and Stones](Hash-Table/0771-jewels-and-stones/README.md) | Accepted | cpp |
 | 2026-12-29 | [290. Word Pattern](Hash-Table/0290-word-pattern/README.md) | Accepted | cpp |
 | 2026-12-29 | [3530. Maximum Profit from Valid Topological Order in DAG](Array/3530-maximum-profit-from-valid-topological-order-in-dag/README.md) | Accepted | cpp |
@@ -45,13 +46,12 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 2026-12-25 | [2485. Find the Pivot Integer](Math/2485-find-the-pivot-integer/README.md) | Accepted | cpp |
 | 2026-12-25 | [287. Find the Duplicate Number](Array/0287-find-the-duplicate-number/README.md) | Accepted | cpp |
 | 2026-12-25 | [672. Bulb Switcher II](Math/0672-bulb-switcher-ii/README.md) | Accepted | cpp |
-| 2026-12-24 | [414. Third Maximum Number](Array/0414-third-maximum-number/README.md) | Accepted | cpp |
 
 ## Progress by month
 
 | Month | Problems solved | Submissions |
 | --- | --- | --- |
-| 2026-12 | 27 | 32 |
+| 2026-12 | 28 | 33 |
 | 2026-11 | 1 | 5 |
 | 2026-10 | 63 | 70 |
 | 2026-09 | 37 | 47 |
@@ -116,6 +116,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 46 | [Permutations](Array/0046-permutations/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-01-27 | 2026-01-27 |
 | 47 | [Permutations II](Array/0047-permutations-ii/README.md) | [Array](Array/README.md) | Medium | Solved | 3 | 2026-01-27 | 2026-01-27 |
 | 48 | [Rotate Image](Array/0048-rotate-image/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-06-02 | 2026-06-02 |
+| 49 | [Group Anagrams](Array/0049-group-anagrams/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-12-29 | 2026-12-29 |
 | 50 | [Pow(x, n)](Math/0050-powx-n/README.md) | [Math](Math/README.md) | Medium | Solved | 2 | 2026-07-13 | 2026-07-13 |
 | 51 | [N-Queens](Array/0051-n-queens/README.md) | [Array](Array/README.md) | Hard | Solved | 2 | 2026-08-04 | 2026-08-04 |
 | 52 | [N-Queens II](Backtracking/0052-n-queens-ii/README.md) | [Backtracking](Backtracking/README.md) | Hard | Solved | 1 | 2026-08-04 | 2026-08-04 |

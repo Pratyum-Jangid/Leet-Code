@@ -62,6 +62,7 @@ Filed under their main topic, but they use this one too.
 | 14 | [Longest Common Prefix](../Array/0014-longest-common-prefix/README.md) | Array | Easy | Solved |
 | 17 | [Letter Combinations of a Phone Number](../Hash-Table/0017-letter-combinations-of-a-phone-number/README.md) | Hash Table | Medium | Solved |
 | 43 | [Multiply Strings](../Math/0043-multiply-strings/README.md) | Math | Medium | Solved |
+| 49 | [Group Anagrams](../Array/0049-group-anagrams/README.md) | Array | Medium | Solved |
 | 67 | [Add Binary](../Math/0067-add-binary/README.md) | Math | Medium | Solved |
 | 76 | [Minimum Window Substring](../Hash-Table/0076-minimum-window-substring/README.md) | Hash Table | Hard | Solved |
 | 79 | [Word Search](../Array/0079-word-search/README.md) | Array | Medium | Solved |

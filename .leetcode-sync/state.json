@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_through": 2227439548,
+  "synced_through": 2227528901,
   "problems": {
     "two-sum": {
       "id": "1",
@@ -8255,6 +8255,24 @@
       },
       "submissions": [
         {"id":2227439548,"status":"Accepted","lang":"cpp","timestamp":1798551867,"runtime":"1 ms","memory":"8.6 MB"}
+      ]
+    },
+    "group-anagrams": {
+      "id": "49",
+      "title": "Group Anagrams",
+      "slug": "group-anagrams",
+      "difficulty": "Medium",
+      "tags": ["Array","Hash Table","String","Sorting"],
+      "topic": "Array",
+      "dir": "Array/0049-group-anagrams",
+      "first_attempt_at": 1798559245,
+      "last_attempt_at": 1798559245,
+      "solved_at": 1798559245,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2227528901,"status":"Accepted","lang":"cpp","timestamp":1798559245,"runtime":"18 ms","memory":"26.8 MB"}
+      },
+      "submissions": [
+        {"id":2227528901,"status":"Accepted","lang":"cpp","timestamp":1798559245,"runtime":"18 ms","memory":"26.8 MB"}
       ]
     }
   }

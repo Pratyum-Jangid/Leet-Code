@@ -52,6 +52,7 @@ Filed under their main topic, but they use this one too.
 | 1 | [Two Sum](../Array/0001-two-sum/README.md) | Array | Easy | Solved |
 | 37 | [Sudoku Solver](../Array/0037-sudoku-solver/README.md) | Array | Hard | Solved |
 | 41 | [First Missing Positive](../Array/0041-first-missing-positive/README.md) | Array | Hard | Solved |
+| 49 | [Group Anagrams](../Array/0049-group-anagrams/README.md) | Array | Medium | Solved |
 | 73 | [Set Matrix Zeroes](../Array/0073-set-matrix-zeroes/README.md) | Array | Medium | Solved |
 | 128 | [Longest Consecutive Sequence](../Array/0128-longest-consecutive-sequence/README.md) | Array | Medium | Solved |
 | 169 | [Majority Element](../Array/0169-majority-element/README.md) | Array | Easy | Solved |

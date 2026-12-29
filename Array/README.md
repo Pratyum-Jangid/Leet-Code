@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 261 | 261 | 0 | 94 | 140 | 27 |
+| 262 | 262 | 0 | 94 | 141 | 27 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -30,6 +30,7 @@
 | 46 | [Permutations](../Array/0046-permutations/README.md) | Medium | Solved | 1 | cpp | 2026-01-27 |
 | 47 | [Permutations II](../Array/0047-permutations-ii/README.md) | Medium | Solved | 3 | cpp | 2026-01-27 |
 | 48 | [Rotate Image](../Array/0048-rotate-image/README.md) | Medium | Solved | 1 | cpp | 2026-06-02 |
+| 49 | [Group Anagrams](../Array/0049-group-anagrams/README.md) | Medium | Solved | 1 | cpp | 2026-12-29 |
 | 51 | [N-Queens](../Array/0051-n-queens/README.md) | Hard | Solved | 2 | cpp | 2026-08-04 |
 | 53 | [Maximum Subarray](../Array/0053-maximum-subarray/README.md) | Medium | Solved | 1 | cpp | 2026-05-30 |
 | 54 | [Spiral Matrix](../Array/0054-spiral-matrix/README.md) | Medium | Solved | 1 | cpp | 2026-06-03 |
