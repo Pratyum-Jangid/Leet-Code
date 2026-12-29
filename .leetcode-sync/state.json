@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_through": 2226659668,
+  "synced_through": 2227439548,
   "problems": {
     "two-sum": {
       "id": "1",
@@ -8201,6 +8201,60 @@
       },
       "submissions": [
         {"id":2226659668,"status":"Accepted","lang":"cpp","timestamp":1798464433,"runtime":"17 ms","memory":"277.8 MB"}
+      ]
+    },
+    "maximum-profit-from-valid-topological-order-in-dag": {
+      "id": "3530",
+      "title": "Maximum Profit from Valid Topological Order in DAG",
+      "slug": "maximum-profit-from-valid-topological-order-in-dag",
+      "difficulty": "Hard",
+      "tags": ["Array","Dynamic Programming","Bit Manipulation","Graph Theory","Topological Sort","Bitmask"],
+      "topic": "Array",
+      "dir": "Array/3530-maximum-profit-from-valid-topological-order-in-dag",
+      "first_attempt_at": 1798532398,
+      "last_attempt_at": 1798532398,
+      "solved_at": 1798532398,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2227240401,"status":"Accepted","lang":"cpp","timestamp":1798532398,"runtime":"677 ms","memory":"323.7 MB"}
+      },
+      "submissions": [
+        {"id":2227240401,"status":"Accepted","lang":"cpp","timestamp":1798532398,"runtime":"677 ms","memory":"323.7 MB"}
+      ]
+    },
+    "word-pattern": {
+      "id": "290",
+      "title": "Word Pattern",
+      "slug": "word-pattern",
+      "difficulty": "Easy",
+      "tags": ["Hash Table","String"],
+      "topic": "Hash Table",
+      "dir": "Hash-Table/0290-word-pattern",
+      "first_attempt_at": 1798544031,
+      "last_attempt_at": 1798544031,
+      "solved_at": 1798544031,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2227363678,"status":"Accepted","lang":"cpp","timestamp":1798544031,"runtime":"0 ms","memory":"8.7 MB"}
+      },
+      "submissions": [
+        {"id":2227363678,"status":"Accepted","lang":"cpp","timestamp":1798544031,"runtime":"0 ms","memory":"8.7 MB"}
+      ]
+    },
+    "jewels-and-stones": {
+      "id": "771",
+      "title": "Jewels and Stones",
+      "slug": "jewels-and-stones",
+      "difficulty": "Easy",
+      "tags": ["Hash Table","String"],
+      "topic": "Hash Table",
+      "dir": "Hash-Table/0771-jewels-and-stones",
+      "first_attempt_at": 1798551867,
+      "last_attempt_at": 1798551867,
+      "solved_at": 1798551867,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2227439548,"status":"Accepted","lang":"cpp","timestamp":1798551867,"runtime":"1 ms","memory":"8.6 MB"}
+      },
+      "submissions": [
+        {"id":2227439548,"status":"Accepted","lang":"cpp","timestamp":1798551867,"runtime":"1 ms","memory":"8.6 MB"}
       ]
     }
   }

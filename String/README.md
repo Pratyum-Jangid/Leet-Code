@@ -74,6 +74,7 @@ Filed under their main topic, but they use this one too.
 | 227 | [Basic Calculator II](../Math/0227-basic-calculator-ii/README.md) | Math | Medium | Solved |
 | 242 | [Valid Anagram](../Hash-Table/0242-valid-anagram/README.md) | Hash Table | Easy | Solved |
 | 282 | [Expression Add Operators](../Math/0282-expression-add-operators/README.md) | Math | Hard | Solved |
+| 290 | [Word Pattern](../Hash-Table/0290-word-pattern/README.md) | Hash Table | Easy | Solved |
 | 344 | [Reverse String](../Two-Pointers/0344-reverse-string/README.md) | Two Pointers | Easy | Solved |
 | 345 | [Reverse Vowels of a String](../Two-Pointers/0345-reverse-vowels-of-a-string/README.md) | Two Pointers | Easy | Solved |
 | 383 | [Ransom Note](../Hash-Table/0383-ransom-note/README.md) | Hash Table | Easy | Solved |
@@ -86,6 +87,7 @@ Filed under their main topic, but they use this one too.
 | 474 | [Ones and Zeroes](../Array/0474-ones-and-zeroes/README.md) | Array | Medium | Solved |
 | 567 | [Permutation in String](../Hash-Table/0567-permutation-in-string/README.md) | Hash Table | Medium | Solved |
 | 599 | [Minimum Index Sum of Two Lists](../Array/0599-minimum-index-sum-of-two-lists/README.md) | Array | Easy | Solved |
+| 771 | [Jewels and Stones](../Hash-Table/0771-jewels-and-stones/README.md) | Hash Table | Easy | Solved |
 | 806 | [Number of Lines To Write String](../Array/0806-number-of-lines-to-write-string/README.md) | Array | Easy | Solved |
 | 844 | [Backspace String Compare](../Two-Pointers/0844-backspace-string-compare/README.md) | Two Pointers | Easy | Solved |
 | 929 | [Unique Email Addresses](../Array/0929-unique-email-addresses/README.md) | Array | Easy | Solved |

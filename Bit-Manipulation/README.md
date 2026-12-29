@@ -45,6 +45,7 @@ Filed under their main topic, but they use this one too.
 | 3370 | [Smallest Number With All Set Bits](../Math/3370-smallest-number-with-all-set-bits/README.md) | Math | Easy | Solved |
 | 3513 | [Number of Unique XOR Triplets I](../Array/3513-number-of-unique-xor-triplets-i/README.md) | Array | Medium | Solved |
 | 3514 | [Number of Unique XOR Triplets II](../Array/3514-number-of-unique-xor-triplets-ii/README.md) | Array | Medium | Solved |
+| 3530 | [Maximum Profit from Valid Topological Order in DAG](../Array/3530-maximum-profit-from-valid-topological-order-in-dag/README.md) | Array | Hard | Solved |
 | 3702 | [Longest Subsequence With Non-Zero Bitwise XOR](../Array/3702-longest-subsequence-with-non-zero-bitwise-xor/README.md) | Array | Medium | Solved |
 | 3882 | [Minimum XOR Path in a Grid](../Array/3882-minimum-xor-path-in-a-grid/README.md) | Array | Medium | Solved |
 | 3954 | [Sum of Compatible Numbers in Range I](../Dynamic-Programming/3954-sum-of-compatible-numbers-in-range-i/README.md) | Dynamic Programming | Easy | Solved |

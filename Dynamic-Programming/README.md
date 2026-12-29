@@ -53,6 +53,7 @@ Filed under their main topic, but they use this one too.
 | 2110 | [Number of Smooth Descent Periods of a Stock](../Array/2110-number-of-smooth-descent-periods-of-a-stock/README.md) | Array | Medium | Solved |
 | 2262 | [Total Appeal of A String](../Hash-Table/2262-total-appeal-of-a-string/README.md) | Hash Table | Hard | Solved |
 | 3302 | [Find the Lexicographically Smallest Valid Sequence](../Two-Pointers/3302-find-the-lexicographically-smallest-valid-sequence/README.md) | Two Pointers | Medium | Solved |
+| 3530 | [Maximum Profit from Valid Topological Order in DAG](../Array/3530-maximum-profit-from-valid-topological-order-in-dag/README.md) | Array | Hard | Solved |
 | 3751 | [Total Waviness of Numbers in Range I](../Math/3751-total-waviness-of-numbers-in-range-i/README.md) | Math | Medium | Solved |
 | 3882 | [Minimum XOR Path in a Grid](../Array/3882-minimum-xor-path-in-a-grid/README.md) | Array | Medium | Solved |
 | 4050 | [Minimum Days to Score Exactly N Points](../Math/4050-minimum-days-to-score-exactly-n-points/README.md) | Math | Medium | Solved |

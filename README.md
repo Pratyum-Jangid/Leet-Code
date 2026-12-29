@@ -4,16 +4,16 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Problems | Solved | Attempted | Easy solved | Medium solved | Hard solved | Last activity |
 | --- | --- | --- | --- | --- | --- | --- |
-| 449 | 449 | 0 | 177 | 232 | 40 | 2026-12-28 |
+| 452 | 452 | 0 | 179 | 232 | 41 | 2026-12-29 |
 
 ## Topics
 
 | Topic | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Array](Array/README.md) | 260 | 260 | 0 | 94 | 140 | 26 |
+| [Array](Array/README.md) | 261 | 261 | 0 | 94 | 140 | 27 |
 | [Math](Math/README.md) | 48 | 48 | 0 | 26 | 20 | 2 |
 | [String](String/README.md) | 40 | 40 | 0 | 14 | 23 | 3 |
-| [Hash Table](Hash-Table/README.md) | 32 | 32 | 0 | 11 | 18 | 3 |
+| [Hash Table](Hash-Table/README.md) | 34 | 34 | 0 | 13 | 18 | 3 |
 | [Linked List](Linked-List/README.md) | 19 | 19 | 0 | 4 | 13 | 2 |
 | [Tree](Tree/README.md) | 12 | 12 | 0 | 5 | 7 | 0 |
 | [Two Pointers](Two-Pointers/README.md) | 10 | 10 | 0 | 6 | 4 | 0 |
@@ -31,6 +31,9 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Date | Problem | Result | Language |
 | --- | --- | --- | --- |
+| 2026-12-29 | [771. Jewels and Stones](Hash-Table/0771-jewels-and-stones/README.md) | Accepted | cpp |
+| 2026-12-29 | [290. Word Pattern](Hash-Table/0290-word-pattern/README.md) | Accepted | cpp |
+| 2026-12-29 | [3530. Maximum Profit from Valid Topological Order in DAG](Array/3530-maximum-profit-from-valid-topological-order-in-dag/README.md) | Accepted | cpp |
 | 2026-12-28 | [3964. Minimum Lights to Illuminate a Road](Array/3964-minimum-lights-to-illuminate-a-road/README.md) | Accepted | cpp |
 | 2026-12-27 | [41. First Missing Positive](Array/0041-first-missing-positive/README.md) | Accepted | cpp |
 | 2026-12-27 | [3894. Traffic Signal Color](Math/3894-traffic-signal-color/README.md) | Accepted | cpp |
@@ -43,15 +46,12 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 2026-12-25 | [287. Find the Duplicate Number](Array/0287-find-the-duplicate-number/README.md) | Accepted | cpp |
 | 2026-12-25 | [672. Bulb Switcher II](Math/0672-bulb-switcher-ii/README.md) | Accepted | cpp |
 | 2026-12-24 | [414. Third Maximum Number](Array/0414-third-maximum-number/README.md) | Accepted | cpp |
-| 2026-12-24 | [319. Bulb Switcher](Math/0319-bulb-switcher/README.md) | Accepted | cpp |
-| 2026-12-23 | [315. Count of Smaller Numbers After Self](Array/0315-count-of-smaller-numbers-after-self/README.md) | Accepted | cpp |
-| 2026-12-23 | [448. Find All Numbers Disappeared in an Array](Array/0448-find-all-numbers-disappeared-in-an-array/README.md) | Accepted | cpp |
 
 ## Progress by month
 
 | Month | Problems solved | Submissions |
 | --- | --- | --- |
-| 2026-12 | 24 | 29 |
+| 2026-12 | 27 | 32 |
 | 2026-11 | 1 | 5 |
 | 2026-10 | 63 | 70 |
 | 2026-09 | 37 | 47 |
@@ -205,6 +205,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 282 | [Expression Add Operators](Math/0282-expression-add-operators/README.md) | [Math](Math/README.md) | Hard | Solved | 1 | 2026-08-05 | 2026-08-05 |
 | 283 | [Move Zeroes](Array/0283-move-zeroes/README.md) | [Array](Array/README.md) | Easy | Solved | 3 | 2026-03-09 | 2026-03-09 |
 | 287 | [Find the Duplicate Number](Array/0287-find-the-duplicate-number/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-12-25 | 2026-12-25 |
+| 290 | [Word Pattern](Hash-Table/0290-word-pattern/README.md) | [Hash Table](Hash-Table/README.md) | Easy | Solved | 1 | 2026-12-29 | 2026-12-29 |
 | 315 | [Count of Smaller Numbers After Self](Array/0315-count-of-smaller-numbers-after-self/README.md) | [Array](Array/README.md) | Hard | Solved | 1 | 2026-12-23 | 2026-12-23 |
 | 316 | [Remove Duplicate Letters](String/0316-remove-duplicate-letters/README.md) | [String](String/README.md) | Medium | Solved | 2 | 2026-07-19 | 2026-07-19 |
 | 319 | [Bulb Switcher](Math/0319-bulb-switcher/README.md) | [Math](Math/README.md) | Medium | Solved | 1 | 2026-12-24 | 2026-12-24 |
@@ -263,6 +264,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 735 | [Asteroid Collision](Array/0735-asteroid-collision/README.md) | [Array](Array/README.md) | Medium | Solved | 2 | 2026-04-06 | 2026-04-06 |
 | 739 | [Daily Temperatures](Array/0739-daily-temperatures/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-08-26 | 2026-08-26 |
 | 761 | [Special Binary String](String/0761-special-binary-string/README.md) | [String](String/README.md) | Hard | Solved | 1 | 2026-10-20 | 2026-10-20 |
+| 771 | [Jewels and Stones](Hash-Table/0771-jewels-and-stones/README.md) | [Hash Table](Hash-Table/README.md) | Easy | Solved | 1 | 2026-12-29 | 2026-12-29 |
 | 796 | [Rotate String](String/0796-rotate-string/README.md) | [String](String/README.md) | Easy | Solved | 1 | 2026-07-02 | 2026-07-02 |
 | 806 | [Number of Lines To Write String](Array/0806-number-of-lines-to-write-string/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2026-01-24 | 2026-01-24 |
 | 832 | [Flipping an Image](Array/0832-flipping-an-image/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2026-08-12 | 2026-08-12 |
@@ -459,6 +461,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 3513 | [Number of Unique XOR Triplets I](Array/3513-number-of-unique-xor-triplets-i/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-07-23 | 2026-07-23 |
 | 3514 | [Number of Unique XOR Triplets II](Array/3514-number-of-unique-xor-triplets-ii/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-07-24 | 2026-07-24 |
 | 3517 | [Smallest Palindromic Rearrangement I](String/3517-smallest-palindromic-rearrangement-i/README.md) | [String](String/README.md) | Medium | Solved | 2 | 2026-07-29 | 2026-07-29 |
+| 3530 | [Maximum Profit from Valid Topological Order in DAG](Array/3530-maximum-profit-from-valid-topological-order-in-dag/README.md) | [Array](Array/README.md) | Hard | Solved | 1 | 2026-12-29 | 2026-12-29 |
 | 3532 | [Path Existence Queries in a Graph I](Array/3532-path-existence-queries-in-a-graph-i/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-07-09 | 2026-07-09 |
 | 3536 | [Maximum Product of Two Digits](Math/3536-maximum-product-of-two-digits/README.md) | [Math](Math/README.md) | Easy | Solved | 2 | 2026-07-25 | 2026-07-25 |
 | 3545 | [Minimum Deletions for At Most K Distinct Characters](Hash-Table/3545-minimum-deletions-for-at-most-k-distinct-characters/README.md) | [Hash Table](Hash-Table/README.md) | Easy | Solved | 1 | 2026-12-22 | 2026-12-22 |

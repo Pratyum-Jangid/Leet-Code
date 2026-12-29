@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 260 | 260 | 0 | 94 | 140 | 26 |
+| 261 | 261 | 0 | 94 | 140 | 27 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -230,6 +230,7 @@
 | 3507 | [Minimum Pair Removal to Sort Array I](../Array/3507-minimum-pair-removal-to-sort-array-i/README.md) | Easy | Solved | 1 | cpp | 2026-01-22 |
 | 3513 | [Number of Unique XOR Triplets I](../Array/3513-number-of-unique-xor-triplets-i/README.md) | Medium | Solved | 1 | cpp | 2026-07-23 |
 | 3514 | [Number of Unique XOR Triplets II](../Array/3514-number-of-unique-xor-triplets-ii/README.md) | Medium | Solved | 1 | cpp | 2026-07-24 |
+| 3530 | [Maximum Profit from Valid Topological Order in DAG](../Array/3530-maximum-profit-from-valid-topological-order-in-dag/README.md) | Hard | Solved | 1 | cpp | 2026-12-29 |
 | 3532 | [Path Existence Queries in a Graph I](../Array/3532-path-existence-queries-in-a-graph-i/README.md) | Medium | Solved | 1 | cpp | 2026-07-09 |
 | 3551 | [Minimum Swaps to Sort by Digit Sum](../Array/3551-minimum-swaps-to-sort-by-digit-sum/README.md) | Medium | Solved | 1 | cpp | 2026-10-17 |
 | 3589 | [Count Prime-Gap Balanced Subarrays](../Array/3589-count-prime-gap-balanced-subarrays/README.md) | Medium | Solved | 1 | cpp | 2026-04-13 |
