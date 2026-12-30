@@ -4,13 +4,13 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Problems | Solved | Attempted | Easy solved | Medium solved | Hard solved | Last activity |
 | --- | --- | --- | --- | --- | --- | --- |
-| 454 | 454 | 0 | 179 | 234 | 41 | 2026-12-29 |
+| 455 | 455 | 0 | 180 | 234 | 41 | 2026-12-31 |
 
 ## Topics
 
 | Topic | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Array](Array/README.md) | 263 | 263 | 0 | 94 | 142 | 27 |
+| [Array](Array/README.md) | 264 | 264 | 0 | 95 | 142 | 27 |
 | [Math](Math/README.md) | 48 | 48 | 0 | 26 | 20 | 2 |
 | [String](String/README.md) | 40 | 40 | 0 | 14 | 23 | 3 |
 | [Hash Table](Hash-Table/README.md) | 34 | 34 | 0 | 13 | 18 | 3 |
@@ -31,6 +31,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Date | Problem | Result | Language |
 | --- | --- | --- | --- |
+| 2026-12-31 | [2053. Kth Distinct String in an Array](Array/2053-kth-distinct-string-in-an-array/README.md) | Accepted | cpp |
 | 2026-12-29 | [347. Top K Frequent Elements](Array/0347-top-k-frequent-elements/README.md) | Accepted | cpp |
 | 2026-12-29 | [49. Group Anagrams](Array/0049-group-anagrams/README.md) | Accepted | cpp |
 | 2026-12-29 | [771. Jewels and Stones](Hash-Table/0771-jewels-and-stones/README.md) | Accepted | cpp |
@@ -45,13 +46,12 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 2026-12-26 | [3842. Toggle Light Bulbs](Array/3842-toggle-light-bulbs/README.md) | Accepted | cpp |
 | 2026-12-26 | [9. Palindrome Number](Math/0009-palindrome-number/README.md) | Accepted | cpp |
 | 2026-12-25 | [2485. Find the Pivot Integer](Math/2485-find-the-pivot-integer/README.md) | Accepted | cpp |
-| 2026-12-25 | [287. Find the Duplicate Number](Array/0287-find-the-duplicate-number/README.md) | Accepted | cpp |
 
 ## Progress by month
 
 | Month | Problems solved | Submissions |
 | --- | --- | --- |
-| 2026-12 | 29 | 34 |
+| 2026-12 | 30 | 35 |
 | 2026-11 | 1 | 5 |
 | 2026-10 | 63 | 70 |
 | 2026-09 | 37 | 47 |
@@ -375,6 +375,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 1979 | [Find Greatest Common Divisor of Array](Array/1979-find-greatest-common-divisor-of-array/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2026-07-18 | 2026-07-18 |
 | 1984 | [Minimum Difference Between Highest and Lowest of K Scores](Array/1984-minimum-difference-between-highest-and-lowest-of-k-scores/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2026-01-26 | 2026-01-26 |
 | 2030 | [Smallest K-Length Subsequence With Occurrences of a Letter](String/2030-smallest-k-length-subsequence-with-occurrences-of-a-letter/README.md) | [String](String/README.md) | Hard | Solved | 1 | 2026-04-10 | 2026-04-10 |
+| 2053 | [Kth Distinct String in an Array](Array/2053-kth-distinct-string-in-an-array/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2026-12-31 | 2026-12-31 |
 | 2058 | [Find the Minimum and Maximum Number of Nodes Between Critical Points](Linked-List/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points/README.md) | [Linked List](Linked-List/README.md) | Medium | Solved | 1 | 2026-08-31 | 2026-08-31 |
 | 2059 | [Minimum Operations to Convert Number](Array/2059-minimum-operations-to-convert-number/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-04-07 | 2026-04-07 |
 | 2074 | [Reverse Nodes in Even Length Groups](Linked-List/2074-reverse-nodes-in-even-length-groups/README.md) | [Linked List](Linked-List/README.md) | Medium | Solved | 1 | 2026-10-07 | 2026-10-07 |

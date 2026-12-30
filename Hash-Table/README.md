@@ -78,6 +78,7 @@ Filed under their main topic, but they use this one too.
 | 1345 | [Jump Game IV](../Array/1345-jump-game-iv/README.md) | Array | Hard | Solved |
 | 1386 | [Cinema Seat Allocation](../Array/1386-cinema-seat-allocation/README.md) | Array | Medium | Solved |
 | 1679 | [Max Number of K-Sum Pairs](../Array/1679-max-number-of-k-sum-pairs/README.md) | Array | Medium | Solved |
+| 2053 | [Kth Distinct String in an Array](../Array/2053-kth-distinct-string-in-an-array/README.md) | Array | Easy | Solved |
 | 2215 | [Find the Difference of Two Arrays](../Array/2215-find-the-difference-of-two-arrays/README.md) | Array | Easy | Solved |
 | 2352 | [Equal Row and Column Pairs](../Array/2352-equal-row-and-column-pairs/README.md) | Array | Medium | Solved |
 | 2570 | [Merge Two 2D Arrays by Summing Values](../Array/2570-merge-two-2d-arrays-by-summing-values/README.md) | Array | Easy | Solved |

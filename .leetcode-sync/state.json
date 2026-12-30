@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_through": 2227545602,
+  "synced_through": 2228405261,
   "problems": {
     "two-sum": {
       "id": "1",
@@ -8291,6 +8291,24 @@
       },
       "submissions": [
         {"id":2227545602,"status":"Accepted","lang":"cpp","timestamp":1798560553,"runtime":"4 ms","memory":"20 MB"}
+      ]
+    },
+    "kth-distinct-string-in-an-array": {
+      "id": "2053",
+      "title": "Kth Distinct String in an Array",
+      "slug": "kth-distinct-string-in-an-array",
+      "difficulty": "Easy",
+      "tags": ["Array","Hash Table","String","Counting"],
+      "topic": "Array",
+      "dir": "Array/2053-kth-distinct-string-in-an-array",
+      "first_attempt_at": 1798655908,
+      "last_attempt_at": 1798655908,
+      "solved_at": 1798655908,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2228405261,"status":"Accepted","lang":"cpp","timestamp":1798655908,"runtime":"5 ms","memory":"18.5 MB"}
+      },
+      "submissions": [
+        {"id":2228405261,"status":"Accepted","lang":"cpp","timestamp":1798655908,"runtime":"5 ms","memory":"18.5 MB"}
       ]
     }
   }
