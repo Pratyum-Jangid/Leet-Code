@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_through": 2227528901,
+  "synced_through": 2227545602,
   "problems": {
     "two-sum": {
       "id": "1",
@@ -8273,6 +8273,24 @@
       },
       "submissions": [
         {"id":2227528901,"status":"Accepted","lang":"cpp","timestamp":1798559245,"runtime":"18 ms","memory":"26.8 MB"}
+      ]
+    },
+    "top-k-frequent-elements": {
+      "id": "347",
+      "title": "Top K Frequent Elements",
+      "slug": "top-k-frequent-elements",
+      "difficulty": "Medium",
+      "tags": ["Array","Hash Table","Divide and Conquer","Sorting","Heap (Priority Queue)","Bucket Sort","Counting","Quickselect"],
+      "topic": "Array",
+      "dir": "Array/0347-top-k-frequent-elements",
+      "first_attempt_at": 1798560553,
+      "last_attempt_at": 1798560553,
+      "solved_at": 1798560553,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2227545602,"status":"Accepted","lang":"cpp","timestamp":1798560553,"runtime":"4 ms","memory":"20 MB"}
+      },
+      "submissions": [
+        {"id":2227545602,"status":"Accepted","lang":"cpp","timestamp":1798560553,"runtime":"4 ms","memory":"20 MB"}
       ]
     }
   }

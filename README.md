@@ -4,13 +4,13 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Problems | Solved | Attempted | Easy solved | Medium solved | Hard solved | Last activity |
 | --- | --- | --- | --- | --- | --- | --- |
-| 453 | 453 | 0 | 179 | 233 | 41 | 2026-12-29 |
+| 454 | 454 | 0 | 179 | 234 | 41 | 2026-12-29 |
 
 ## Topics
 
 | Topic | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Array](Array/README.md) | 262 | 262 | 0 | 94 | 141 | 27 |
+| [Array](Array/README.md) | 263 | 263 | 0 | 94 | 142 | 27 |
 | [Math](Math/README.md) | 48 | 48 | 0 | 26 | 20 | 2 |
 | [String](String/README.md) | 40 | 40 | 0 | 14 | 23 | 3 |
 | [Hash Table](Hash-Table/README.md) | 34 | 34 | 0 | 13 | 18 | 3 |
@@ -31,6 +31,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Date | Problem | Result | Language |
 | --- | --- | --- | --- |
+| 2026-12-29 | [347. Top K Frequent Elements](Array/0347-top-k-frequent-elements/README.md) | Accepted | cpp |
 | 2026-12-29 | [49. Group Anagrams](Array/0049-group-anagrams/README.md) | Accepted | cpp |
 | 2026-12-29 | [771. Jewels and Stones](Hash-Table/0771-jewels-and-stones/README.md) | Accepted | cpp |
 | 2026-12-29 | [290. Word Pattern](Hash-Table/0290-word-pattern/README.md) | Accepted | cpp |
@@ -45,13 +46,12 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 2026-12-26 | [9. Palindrome Number](Math/0009-palindrome-number/README.md) | Accepted | cpp |
 | 2026-12-25 | [2485. Find the Pivot Integer](Math/2485-find-the-pivot-integer/README.md) | Accepted | cpp |
 | 2026-12-25 | [287. Find the Duplicate Number](Array/0287-find-the-duplicate-number/README.md) | Accepted | cpp |
-| 2026-12-25 | [672. Bulb Switcher II](Math/0672-bulb-switcher-ii/README.md) | Accepted | cpp |
 
 ## Progress by month
 
 | Month | Problems solved | Submissions |
 | --- | --- | --- |
-| 2026-12 | 28 | 33 |
+| 2026-12 | 29 | 34 |
 | 2026-11 | 1 | 5 |
 | 2026-10 | 63 | 70 |
 | 2026-09 | 37 | 47 |
@@ -215,6 +215,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 334 | [Increasing Triplet Subsequence](Array/0334-increasing-triplet-subsequence/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2025-10-11 | 2025-10-11 |
 | 344 | [Reverse String](Two-Pointers/0344-reverse-string/README.md) | [Two Pointers](Two-Pointers/README.md) | Easy | Solved | 2 | 2026-08-27 | 2026-08-27 |
 | 345 | [Reverse Vowels of a String](Two-Pointers/0345-reverse-vowels-of-a-string/README.md) | [Two Pointers](Two-Pointers/README.md) | Easy | Solved | 1 | 2025-09-15 | 2025-09-15 |
+| 347 | [Top K Frequent Elements](Array/0347-top-k-frequent-elements/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-12-29 | 2026-12-29 |
 | 355 | [Design Twitter](Hash-Table/0355-design-twitter/README.md) | [Hash Table](Hash-Table/README.md) | Medium | Solved | 1 | 2026-03-31 | 2026-03-31 |
 | 383 | [Ransom Note](Hash-Table/0383-ransom-note/README.md) | [Hash Table](Hash-Table/README.md) | Easy | Solved | 1 | 2026-08-28 | 2026-08-28 |
 | 390 | [Elimination Game](Math/0390-elimination-game/README.md) | [Math](Math/README.md) | Medium | Solved | 1 | 2026-09-01 | 2026-09-01 |

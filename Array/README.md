@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 262 | 262 | 0 | 94 | 141 | 27 |
+| 263 | 263 | 0 | 94 | 142 | 27 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -79,6 +79,7 @@
 | 287 | [Find the Duplicate Number](../Array/0287-find-the-duplicate-number/README.md) | Medium | Solved | 1 | cpp | 2026-12-25 |
 | 315 | [Count of Smaller Numbers After Self](../Array/0315-count-of-smaller-numbers-after-self/README.md) | Hard | Solved | 1 | cpp | 2026-12-23 |
 | 334 | [Increasing Triplet Subsequence](../Array/0334-increasing-triplet-subsequence/README.md) | Medium | Solved | 1 | c | 2025-10-11 |
+| 347 | [Top K Frequent Elements](../Array/0347-top-k-frequent-elements/README.md) | Medium | Solved | 1 | cpp | 2026-12-29 |
 | 410 | [Split Array Largest Sum](../Array/0410-split-array-largest-sum/README.md) | Hard | Solved | 1 | cpp | 2026-06-30 |
 | 414 | [Third Maximum Number](../Array/0414-third-maximum-number/README.md) | Easy | Solved | 1 | cpp | 2026-12-24 |
 | 435 | [Non-overlapping Intervals](../Array/0435-non-overlapping-intervals/README.md) | Medium | Solved | 1 | cpp | 2026-10-15 |
