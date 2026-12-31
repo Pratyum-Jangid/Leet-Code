@@ -61,6 +61,7 @@ Filed under their main topic, but they use this one too.
 | 13 | [Roman to Integer](../Hash-Table/0013-roman-to-integer/README.md) | Hash Table | Easy | Solved |
 | 14 | [Longest Common Prefix](../Array/0014-longest-common-prefix/README.md) | Array | Easy | Solved |
 | 17 | [Letter Combinations of a Phone Number](../Hash-Table/0017-letter-combinations-of-a-phone-number/README.md) | Hash Table | Medium | Solved |
+| 30 | [Substring with Concatenation of All Words](../Hash-Table/0030-substring-with-concatenation-of-all-words/README.md) | Hash Table | Hard | Solved |
 | 43 | [Multiply Strings](../Math/0043-multiply-strings/README.md) | Math | Medium | Solved |
 | 49 | [Group Anagrams](../Array/0049-group-anagrams/README.md) | Array | Medium | Solved |
 | 67 | [Add Binary](../Math/0067-add-binary/README.md) | Math | Medium | Solved |

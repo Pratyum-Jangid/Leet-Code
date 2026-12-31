@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 48 | 48 | 0 | 26 | 20 | 2 |
+| 49 | 49 | 0 | 27 | 20 | 2 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -24,6 +24,7 @@
 | 326 | [Power of Three](../Math/0326-power-of-three/README.md) | Easy | Solved | 1 | c | 2025-08-13 |
 | 390 | [Elimination Game](../Math/0390-elimination-game/README.md) | Medium | Solved | 1 | cpp | 2026-09-01 |
 | 405 | [Convert a Number to Hexadecimal](../Math/0405-convert-a-number-to-hexadecimal/README.md) | Easy | Solved | 1 | cpp | 2026-08-14 |
+| 441 | [Arranging Coins](../Math/0441-arranging-coins/README.md) | Easy | Solved | 1 | cpp | 2026-12-31 |
 | 507 | [Perfect Number](../Math/0507-perfect-number/README.md) | Easy | Solved | 1 | cpp | 2026-10-03 |
 | 509 | [Fibonacci Number](../Math/0509-fibonacci-number/README.md) | Easy | Solved | 1 | cpp | 2026-08-27 |
 | 672 | [Bulb Switcher II](../Math/0672-bulb-switcher-ii/README.md) | Medium | Solved | 1 | cpp | 2026-12-25 |

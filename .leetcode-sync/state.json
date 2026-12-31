@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_through": 2228405261,
+  "synced_through": 2228891692,
   "problems": {
     "two-sum": {
       "id": "1",
@@ -8309,6 +8309,79 @@
       },
       "submissions": [
         {"id":2228405261,"status":"Accepted","lang":"cpp","timestamp":1798655908,"runtime":"5 ms","memory":"18.5 MB"}
+      ]
+    },
+    "find-center-of-star-graph": {
+      "id": "1791",
+      "title": "Find Center of Star Graph",
+      "slug": "find-center-of-star-graph",
+      "difficulty": "Easy",
+      "tags": ["Graph Theory"],
+      "topic": "Graph Theory",
+      "dir": "Graph-Theory/1791-find-center-of-star-graph",
+      "first_attempt_at": 1798711110,
+      "last_attempt_at": 1798711110,
+      "solved_at": 1798711110,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2228793299,"status":"Accepted","lang":"cpp","timestamp":1798711110,"runtime":"0 ms","memory":"99.1 MB"}
+      },
+      "submissions": [
+        {"id":2228793299,"status":"Accepted","lang":"cpp","timestamp":1798711110,"runtime":"0 ms","memory":"99.1 MB"}
+      ]
+    },
+    "substring-with-concatenation-of-all-words": {
+      "id": "30",
+      "title": "Substring with Concatenation of All Words",
+      "slug": "substring-with-concatenation-of-all-words",
+      "difficulty": "Hard",
+      "tags": ["Hash Table","String","Sliding Window"],
+      "topic": "Hash Table",
+      "dir": "Hash-Table/0030-substring-with-concatenation-of-all-words",
+      "first_attempt_at": 1798718811,
+      "last_attempt_at": 1798718879,
+      "solved_at": 1798718811,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2228859093,"status":"Accepted","lang":"cpp","timestamp":1798718879,"runtime":"27 ms","memory":"24 MB"}
+      },
+      "submissions": [
+        {"id":2228858598,"status":"Accepted","lang":"cpp","timestamp":1798718811,"runtime":null,"memory":null},
+        {"id":2228859093,"status":"Accepted","lang":"cpp","timestamp":1798718879,"runtime":"27 ms","memory":"24 MB"}
+      ]
+    },
+    "guess-number-higher-or-lower": {
+      "id": "374",
+      "title": "Guess Number Higher or Lower",
+      "slug": "guess-number-higher-or-lower",
+      "difficulty": "Easy",
+      "tags": ["Binary Search","Interactive"],
+      "topic": "Binary Search",
+      "dir": "Binary-Search/0374-guess-number-higher-or-lower",
+      "first_attempt_at": 1798720168,
+      "last_attempt_at": 1798720168,
+      "solved_at": 1798720168,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2228868987,"status":"Accepted","lang":"cpp","timestamp":1798720168,"runtime":"0 ms","memory":"7.6 MB"}
+      },
+      "submissions": [
+        {"id":2228868987,"status":"Accepted","lang":"cpp","timestamp":1798720168,"runtime":"0 ms","memory":"7.6 MB"}
+      ]
+    },
+    "arranging-coins": {
+      "id": "441",
+      "title": "Arranging Coins",
+      "slug": "arranging-coins",
+      "difficulty": "Easy",
+      "tags": ["Math","Binary Search"],
+      "topic": "Math",
+      "dir": "Math/0441-arranging-coins",
+      "first_attempt_at": 1798722875,
+      "last_attempt_at": 1798722875,
+      "solved_at": 1798722875,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2228891692,"status":"Accepted","lang":"cpp","timestamp":1798722875,"runtime":"0 ms","memory":"8.7 MB"}
+      },
+      "submissions": [
+        {"id":2228891692,"status":"Accepted","lang":"cpp","timestamp":1798722875,"runtime":"0 ms","memory":"8.7 MB"}
       ]
     }
   }

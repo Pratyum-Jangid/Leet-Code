@@ -4,10 +4,11 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 1 | 0 | 0 | 1 | 0 |
+| 2 | 2 | 0 | 1 | 1 | 0 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
+| 1791 | [Find Center of Star Graph](../Graph-Theory/1791-find-center-of-star-graph/README.md) | Easy | Solved | 1 | cpp | 2026-12-31 |
 | 3650 | [Minimum Cost Path with Edge Reversals](../Graph-Theory/3650-minimum-cost-path-with-edge-reversals/README.md) | Medium | Solved | 1 | cpp | 2026-01-27 |
 
 ## Also tagged Graph Theory

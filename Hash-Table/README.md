@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 34 | 34 | 0 | 13 | 18 | 3 |
+| 35 | 35 | 0 | 13 | 18 | 4 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12,6 +12,7 @@
 | 12 | [Integer to Roman](../Hash-Table/0012-integer-to-roman/README.md) | Medium | Solved | 1 | cpp | 2026-12-23 |
 | 13 | [Roman to Integer](../Hash-Table/0013-roman-to-integer/README.md) | Easy | Solved | 2 | cpp | 2026-03-31 |
 | 17 | [Letter Combinations of a Phone Number](../Hash-Table/0017-letter-combinations-of-a-phone-number/README.md) | Medium | Solved | 2 | cpp | 2026-07-17 |
+| 30 | [Substring with Concatenation of All Words](../Hash-Table/0030-substring-with-concatenation-of-all-words/README.md) | Hard | Solved | 2 | cpp | 2026-12-31 |
 | 76 | [Minimum Window Substring](../Hash-Table/0076-minimum-window-substring/README.md) | Hard | Solved | 1 | cpp | 2026-09-14 |
 | 138 | [Copy List with Random Pointer](../Hash-Table/0138-copy-list-with-random-pointer/README.md) | Medium | Solved | 1 | cpp | 2026-07-11 |
 | 141 | [Linked List Cycle](../Hash-Table/0141-linked-list-cycle/README.md) | Easy | Solved | 1 | cpp | 2026-07-08 |
