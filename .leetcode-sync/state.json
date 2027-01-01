@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_through": 2229344820,
+  "synced_through": 2229399942,
   "problems": {
     "two-sum": {
       "id": "1",
@@ -3102,13 +3102,14 @@
       "topic": "Array",
       "dir": "Array/0152-maximum-product-subarray",
       "first_attempt_at": 1780773398,
-      "last_attempt_at": 1780773398,
+      "last_attempt_at": 1798800332,
       "solved_at": 1780773398,
       "languages": {
-        "cpp": {"file":"solution.cpp","id":2024688380,"status":"Accepted","lang":"cpp","timestamp":1780773398,"runtime":"0 ms","memory":"17.8 MB"}
+        "cpp": {"file":"solution.cpp","id":2229394033,"status":"Accepted","lang":"cpp","timestamp":1798800332,"runtime":"0 ms","memory":"17.8 MB"}
       },
       "submissions": [
-        {"id":2024688380,"status":"Accepted","lang":"cpp","timestamp":1780773398,"runtime":"0 ms","memory":"17.8 MB"}
+        {"id":2024688380,"status":"Accepted","lang":"cpp","timestamp":1780773398,"runtime":"0 ms","memory":"17.8 MB"},
+        {"id":2229394033,"status":"Accepted","lang":"cpp","timestamp":1798800332,"runtime":"0 ms","memory":"17.8 MB"}
       ]
     },
     "partition-array-according-to-given-pivot": {
@@ -8385,6 +8386,24 @@
       },
       "submissions": [
         {"id":2228891692,"status":"Accepted","lang":"cpp","timestamp":1798722875,"runtime":"0 ms","memory":"8.7 MB"}
+      ]
+    },
+    "first-bad-version": {
+      "id": "278",
+      "title": "First Bad Version",
+      "slug": "first-bad-version",
+      "difficulty": "Easy",
+      "tags": ["Binary Search","Interactive"],
+      "topic": "Binary Search",
+      "dir": "Binary-Search/0278-first-bad-version",
+      "first_attempt_at": 1798801001,
+      "last_attempt_at": 1798801001,
+      "solved_at": 1798801001,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2229399942,"status":"Accepted","lang":"cpp","timestamp":1798801001,"runtime":"1 ms","memory":"7.9 MB"}
+      },
+      "submissions": [
+        {"id":2229399942,"status":"Accepted","lang":"cpp","timestamp":1798801001,"runtime":"1 ms","memory":"7.9 MB"}
       ]
     }
   }

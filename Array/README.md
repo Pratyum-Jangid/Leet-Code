@@ -55,7 +55,7 @@
 | 135 | [Candy](../Array/0135-candy/README.md) | Hard | Solved | 1 | cpp | 2026-10-20 |
 | 136 | [Single Number](../Array/0136-single-number/README.md) | Easy | Solved | 3 | cpp | 2026-05-23 |
 | 150 | [Evaluate Reverse Polish Notation](../Array/0150-evaluate-reverse-polish-notation/README.md) | Medium | Solved | 1 | cpp | 2026-08-28 |
-| 152 | [Maximum Product Subarray](../Array/0152-maximum-product-subarray/README.md) | Medium | Solved | 1 | cpp | 2026-06-07 |
+| 152 | [Maximum Product Subarray](../Array/0152-maximum-product-subarray/README.md) | Medium | Solved | 2 | cpp | 2026-06-07 |
 | 153 | [Find Minimum in Rotated Sorted Array](../Array/0153-find-minimum-in-rotated-sorted-array/README.md) | Medium | Solved | 1 | cpp | 2026-06-15 |
 | 162 | [Find Peak Element](../Array/0162-find-peak-element/README.md) | Medium | Solved | 1 | cpp | 2026-06-18 |
 | 164 | [Maximum Gap](../Array/0164-maximum-gap/README.md) | Medium | Solved | 1 | cpp | 2025-11-11 |

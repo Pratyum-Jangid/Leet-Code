@@ -4,10 +4,11 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 1 | 0 | 1 | 0 | 0 |
+| 2 | 2 | 0 | 2 | 0 | 0 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
+| 278 | [First Bad Version](../Binary-Search/0278-first-bad-version/README.md) | Easy | Solved | 1 | cpp | 2027-01-01 |
 | 374 | [Guess Number Higher or Lower](../Binary-Search/0374-guess-number-higher-or-lower/README.md) | Easy | Solved | 1 | cpp | 2026-12-31 |
 
 ## Also tagged Binary Search

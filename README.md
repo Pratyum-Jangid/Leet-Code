@@ -4,7 +4,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Problems | Solved | Attempted | Easy solved | Medium solved | Hard solved | Last activity |
 | --- | --- | --- | --- | --- | --- | --- |
-| 459 | 459 | 0 | 183 | 234 | 42 | 2027-01-01 |
+| 460 | 460 | 0 | 184 | 234 | 42 | 2027-01-01 |
 
 ## Topics
 
@@ -22,16 +22,18 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | [Design](Design/README.md) | 3 | 3 | 0 | 1 | 0 | 2 |
 | [Dynamic Programming](Dynamic-Programming/README.md) | 3 | 3 | 0 | 1 | 1 | 1 |
 | [Other](Other/README.md) | 3 | 3 | 0 | 3 | 0 | 0 |
+| [Binary Search](Binary-Search/README.md) | 2 | 2 | 0 | 2 | 0 | 0 |
 | [Depth-First Search](Depth-First-Search/README.md) | 2 | 2 | 0 | 0 | 2 | 0 |
 | [Graph Theory](Graph-Theory/README.md) | 2 | 2 | 0 | 1 | 1 | 0 |
 | [Backtracking](Backtracking/README.md) | 1 | 1 | 0 | 0 | 0 | 1 |
-| [Binary Search](Binary-Search/README.md) | 1 | 1 | 0 | 1 | 0 | 0 |
 | [Enumeration](Enumeration/README.md) | 1 | 1 | 0 | 0 | 1 | 0 |
 
 ## Recent activity
 
 | Date | Problem | Result | Language |
 | --- | --- | --- | --- |
+| 2027-01-01 | [278. First Bad Version](Binary-Search/0278-first-bad-version/README.md) | Accepted | cpp |
+| 2027-01-01 | [152. Maximum Product Subarray](Array/0152-maximum-product-subarray/README.md) | Accepted | cpp |
 | 2027-01-01 | [229. Majority Element II](Array/0229-majority-element-ii/README.md) | Accepted | cpp |
 | 2027-01-01 | [53. Maximum Subarray](Array/0053-maximum-subarray/README.md) | Accepted | cpp |
 | 2027-01-01 | [169. Majority Element](Array/0169-majority-element/README.md) | Accepted | cpp |
@@ -45,14 +47,12 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 2026-12-29 | [49. Group Anagrams](Array/0049-group-anagrams/README.md) | Accepted | cpp |
 | 2026-12-29 | [771. Jewels and Stones](Hash-Table/0771-jewels-and-stones/README.md) | Accepted | cpp |
 | 2026-12-29 | [290. Word Pattern](Hash-Table/0290-word-pattern/README.md) | Accepted | cpp |
-| 2026-12-29 | [3530. Maximum Profit from Valid Topological Order in DAG](Array/3530-maximum-profit-from-valid-topological-order-in-dag/README.md) | Accepted | cpp |
-| 2026-12-28 | [3964. Minimum Lights to Illuminate a Road](Array/3964-minimum-lights-to-illuminate-a-road/README.md) | Accepted | cpp |
 
 ## Progress by month
 
 | Month | Problems solved | Submissions |
 | --- | --- | --- |
-| 2027-01 | 0 | 3 |
+| 2027-01 | 1 | 5 |
 | 2026-12 | 34 | 40 |
 | 2026-11 | 1 | 5 |
 | 2026-10 | 63 | 70 |
@@ -168,7 +168,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 148 | [Sort List](Linked-List/0148-sort-list/README.md) | [Linked List](Linked-List/README.md) | Medium | Solved | 1 | 2026-07-09 | 2026-07-09 |
 | 150 | [Evaluate Reverse Polish Notation](Array/0150-evaluate-reverse-polish-notation/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-08-28 | 2026-08-28 |
 | 151 | [Reverse Words in a String](Two-Pointers/0151-reverse-words-in-a-string/README.md) | [Two Pointers](Two-Pointers/README.md) | Medium | Solved | 3 | 2025-09-16 | 2025-09-16 |
-| 152 | [Maximum Product Subarray](Array/0152-maximum-product-subarray/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-06-07 | 2026-06-07 |
+| 152 | [Maximum Product Subarray](Array/0152-maximum-product-subarray/README.md) | [Array](Array/README.md) | Medium | Solved | 2 | 2026-06-07 | 2026-06-07 |
 | 153 | [Find Minimum in Rotated Sorted Array](Array/0153-find-minimum-in-rotated-sorted-array/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-06-15 | 2026-06-15 |
 | 155 | [Min Stack](Stack/0155-min-stack/README.md) | [Stack](Stack/README.md) | Medium | Solved | 1 | 2026-08-17 | 2026-08-17 |
 | 160 | [Intersection of Two Linked Lists](Hash-Table/0160-intersection-of-two-linked-lists/README.md) | [Hash Table](Hash-Table/README.md) | Easy | Solved | 1 | 2026-07-10 | 2026-07-10 |
@@ -206,6 +206,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 242 | [Valid Anagram](Hash-Table/0242-valid-anagram/README.md) | [Hash Table](Hash-Table/README.md) | Easy | Solved | 1 | 2026-07-02 | 2026-07-02 |
 | 263 | [Ugly Number](Math/0263-ugly-number/README.md) | [Math](Math/README.md) | Easy | Solved | 1 | 2026-10-10 | 2026-10-10 |
 | 268 | [Missing Number](Array/0268-missing-number/README.md) | [Array](Array/README.md) | Easy | Solved | 2 | 2026-12-26 | 2026-12-26 |
+| 278 | [First Bad Version](Binary-Search/0278-first-bad-version/README.md) | [Binary Search](Binary-Search/README.md) | Easy | Solved | 1 | 2027-01-01 | 2027-01-01 |
 | 282 | [Expression Add Operators](Math/0282-expression-add-operators/README.md) | [Math](Math/README.md) | Hard | Solved | 1 | 2026-08-05 | 2026-08-05 |
 | 283 | [Move Zeroes](Array/0283-move-zeroes/README.md) | [Array](Array/README.md) | Easy | Solved | 3 | 2026-03-09 | 2026-03-09 |
 | 287 | [Find the Duplicate Number](Array/0287-find-the-duplicate-number/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-12-25 | 2026-12-25 |
