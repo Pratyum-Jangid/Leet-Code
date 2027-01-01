@@ -4,7 +4,7 @@
 
 | Difficulty | Status | Submissions | First tried | Solved on |
 | --- | --- | --- | --- | --- |
-| Medium | Solved | 1 | 2026-05-30 | 2026-05-30 |
+| Medium | Solved | 2 | 2026-05-30 | 2026-05-30 |
 
 **Topics:** Array, Divide and Conquer, Dynamic Programming
 
@@ -12,12 +12,13 @@
 
 | Language | Result | Runtime | Memory | Date |
 | --- | --- | --- | --- | --- |
-| [cpp](solution.cpp) | Accepted | 0 ms | 71.6 MB | 2026-05-30 |
+| [cpp](solution.cpp) | Accepted | 2 ms | 71.6 MB | 2027-01-01 |
 
 ## Submission history
 
 | Date | Result | Language | Runtime | Memory |
 | --- | --- | --- | --- | --- |
+| 2027-01-01 | Accepted | cpp | 2 ms | 71.6 MB |
 | 2026-05-30 | Accepted | cpp | 0 ms | 71.6 MB |
 
 ## Problem

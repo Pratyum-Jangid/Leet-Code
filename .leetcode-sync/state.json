@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_through": 2228891692,
+  "synced_through": 2229344820,
   "problems": {
     "two-sum": {
       "id": "1",
@@ -1839,14 +1839,15 @@
       "topic": "Array",
       "dir": "Array/0229-majority-element-ii",
       "first_attempt_at": 1774898107,
-      "last_attempt_at": 1780494085,
+      "last_attempt_at": 1798794552,
       "solved_at": 1774898107,
       "languages": {
-        "cpp": {"file":"solution.cpp","id":2021290450,"status":"Accepted","lang":"cpp","timestamp":1780494085,"runtime":"7 ms","memory":"26.4 MB"}
+        "cpp": {"file":"solution.cpp","id":2229344820,"status":"Accepted","lang":"cpp","timestamp":1798794552,"runtime":"8 ms","memory":"26.6 MB"}
       },
       "submissions": [
         {"id":1964206708,"status":"Accepted","lang":"cpp","timestamp":1774898107,"runtime":null,"memory":null},
-        {"id":2021290450,"status":"Accepted","lang":"cpp","timestamp":1780494085,"runtime":"7 ms","memory":"26.4 MB"}
+        {"id":2021290450,"status":"Accepted","lang":"cpp","timestamp":1780494085,"runtime":"7 ms","memory":"26.4 MB"},
+        {"id":2229344820,"status":"Accepted","lang":"cpp","timestamp":1798794552,"runtime":"8 ms","memory":"26.6 MB"}
       ]
     },
     "can-make-arithmetic-progression-from-sequence": {
@@ -1876,14 +1877,15 @@
       "topic": "Array",
       "dir": "Array/0169-majority-element",
       "first_attempt_at": 1774952265,
-      "last_attempt_at": 1780160817,
+      "last_attempt_at": 1798794125,
       "solved_at": 1774952265,
       "languages": {
-        "cpp": {"file":"solution.cpp","id":2017432458,"status":"Accepted","lang":"cpp","timestamp":1780160817,"runtime":"0 ms","memory":"28.4 MB"}
+        "cpp": {"file":"solution.cpp","id":2229341459,"status":"Accepted","lang":"cpp","timestamp":1798794125,"runtime":"3 ms","memory":"42.2 MB"}
       },
       "submissions": [
         {"id":1964731534,"status":"Accepted","lang":"cpp","timestamp":1774952265,"runtime":null,"memory":null},
-        {"id":2017432458,"status":"Accepted","lang":"cpp","timestamp":1780160817,"runtime":"0 ms","memory":"28.4 MB"}
+        {"id":2017432458,"status":"Accepted","lang":"cpp","timestamp":1780160817,"runtime":"0 ms","memory":"28.4 MB"},
+        {"id":2229341459,"status":"Accepted","lang":"cpp","timestamp":1798794125,"runtime":"3 ms","memory":"42.2 MB"}
       ]
     },
     "design-twitter": {
@@ -2826,13 +2828,14 @@
       "topic": "Array",
       "dir": "Array/0053-maximum-subarray",
       "first_attempt_at": 1780162245,
-      "last_attempt_at": 1780162245,
+      "last_attempt_at": 1798794363,
       "solved_at": 1780162245,
       "languages": {
-        "cpp": {"file":"solution.cpp","id":2017452377,"status":"Accepted","lang":"cpp","timestamp":1780162245,"runtime":"0 ms","memory":"71.6 MB"}
+        "cpp": {"file":"solution.cpp","id":2229343257,"status":"Accepted","lang":"cpp","timestamp":1798794363,"runtime":"2 ms","memory":"71.6 MB"}
       },
       "submissions": [
-        {"id":2017452377,"status":"Accepted","lang":"cpp","timestamp":1780162245,"runtime":"0 ms","memory":"71.6 MB"}
+        {"id":2017452377,"status":"Accepted","lang":"cpp","timestamp":1780162245,"runtime":"0 ms","memory":"71.6 MB"},
+        {"id":2229343257,"status":"Accepted","lang":"cpp","timestamp":1798794363,"runtime":"2 ms","memory":"71.6 MB"}
       ]
     },
     "best-time-to-buy-and-sell-stock": {

@@ -4,7 +4,7 @@
 
 | Difficulty | Status | Submissions | First tried | Solved on |
 | --- | --- | --- | --- | --- |
-| Medium | Solved | 2 | 2026-03-31 | 2026-03-31 |
+| Medium | Solved | 3 | 2026-03-31 | 2026-03-31 |
 
 **Topics:** Array, Hash Table, Sorting, Counting, Boyer–Moore Majority Vote Algorithm
 
@@ -12,12 +12,13 @@
 
 | Language | Result | Runtime | Memory | Date |
 | --- | --- | --- | --- | --- |
-| [cpp](solution.cpp) | Accepted | 7 ms | 26.4 MB | 2026-06-03 |
+| [cpp](solution.cpp) | Accepted | 8 ms | 26.6 MB | 2027-01-01 |
 
 ## Submission history
 
 | Date | Result | Language | Runtime | Memory |
 | --- | --- | --- | --- | --- |
+| 2027-01-01 | Accepted | cpp | 8 ms | 26.6 MB |
 | 2026-06-03 | Accepted | cpp | 7 ms | 26.4 MB |
 | 2026-03-31 | Accepted | cpp | - | - |
 

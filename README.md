@@ -4,7 +4,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Problems | Solved | Attempted | Easy solved | Medium solved | Hard solved | Last activity |
 | --- | --- | --- | --- | --- | --- | --- |
-| 459 | 459 | 0 | 183 | 234 | 42 | 2026-12-31 |
+| 459 | 459 | 0 | 183 | 234 | 42 | 2027-01-01 |
 
 ## Topics
 
@@ -32,6 +32,9 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Date | Problem | Result | Language |
 | --- | --- | --- | --- |
+| 2027-01-01 | [229. Majority Element II](Array/0229-majority-element-ii/README.md) | Accepted | cpp |
+| 2027-01-01 | [53. Maximum Subarray](Array/0053-maximum-subarray/README.md) | Accepted | cpp |
+| 2027-01-01 | [169. Majority Element](Array/0169-majority-element/README.md) | Accepted | cpp |
 | 2026-12-31 | [441. Arranging Coins](Math/0441-arranging-coins/README.md) | Accepted | cpp |
 | 2026-12-31 | [374. Guess Number Higher or Lower](Binary-Search/0374-guess-number-higher-or-lower/README.md) | Accepted | cpp |
 | 2026-12-31 | [30. Substring with Concatenation of All Words](Hash-Table/0030-substring-with-concatenation-of-all-words/README.md) | Accepted | cpp |
@@ -44,14 +47,12 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 2026-12-29 | [290. Word Pattern](Hash-Table/0290-word-pattern/README.md) | Accepted | cpp |
 | 2026-12-29 | [3530. Maximum Profit from Valid Topological Order in DAG](Array/3530-maximum-profit-from-valid-topological-order-in-dag/README.md) | Accepted | cpp |
 | 2026-12-28 | [3964. Minimum Lights to Illuminate a Road](Array/3964-minimum-lights-to-illuminate-a-road/README.md) | Accepted | cpp |
-| 2026-12-27 | [41. First Missing Positive](Array/0041-first-missing-positive/README.md) | Accepted | cpp |
-| 2026-12-27 | [3894. Traffic Signal Color](Math/3894-traffic-signal-color/README.md) | Accepted | cpp |
-| 2026-12-26 | [268. Missing Number](Array/0268-missing-number/README.md) | Accepted | cpp |
 
 ## Progress by month
 
 | Month | Problems solved | Submissions |
 | --- | --- | --- |
+| 2027-01 | 0 | 3 |
 | 2026-12 | 34 | 40 |
 | 2026-11 | 1 | 5 |
 | 2026-10 | 63 | 70 |
@@ -122,7 +123,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 50 | [Pow(x, n)](Math/0050-powx-n/README.md) | [Math](Math/README.md) | Medium | Solved | 2 | 2026-07-13 | 2026-07-13 |
 | 51 | [N-Queens](Array/0051-n-queens/README.md) | [Array](Array/README.md) | Hard | Solved | 2 | 2026-08-04 | 2026-08-04 |
 | 52 | [N-Queens II](Backtracking/0052-n-queens-ii/README.md) | [Backtracking](Backtracking/README.md) | Hard | Solved | 1 | 2026-08-04 | 2026-08-04 |
-| 53 | [Maximum Subarray](Array/0053-maximum-subarray/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-05-30 | 2026-05-30 |
+| 53 | [Maximum Subarray](Array/0053-maximum-subarray/README.md) | [Array](Array/README.md) | Medium | Solved | 2 | 2026-05-30 | 2026-05-30 |
 | 54 | [Spiral Matrix](Array/0054-spiral-matrix/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-06-03 | 2026-06-03 |
 | 55 | [Jump Game](Array/0055-jump-game/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-10-12 | 2026-10-12 |
 | 56 | [Merge Intervals](Array/0056-merge-intervals/README.md) | [Array](Array/README.md) | Medium | Solved | 3 | 2026-06-05 | 2026-06-05 |
@@ -174,7 +175,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 162 | [Find Peak Element](Array/0162-find-peak-element/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-06-18 | 2026-06-18 |
 | 164 | [Maximum Gap](Array/0164-maximum-gap/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2025-11-11 | 2025-11-11 |
 | 167 | [Two Sum II - Input Array Is Sorted](Array/0167-two-sum-ii-input-array-is-sorted/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-09-06 | 2026-09-06 |
-| 169 | [Majority Element](Array/0169-majority-element/README.md) | [Array](Array/README.md) | Easy | Solved | 2 | 2026-03-31 | 2026-03-31 |
+| 169 | [Majority Element](Array/0169-majority-element/README.md) | [Array](Array/README.md) | Easy | Solved | 3 | 2026-03-31 | 2026-03-31 |
 | 174 | [Dungeon Game](Array/0174-dungeon-game/README.md) | [Array](Array/README.md) | Hard | Solved | 1 | 2026-02-03 | 2026-02-03 |
 | 179 | [Largest Number](Array/0179-largest-number/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-12-23 | 2026-12-23 |
 | 187 | [Repeated DNA Sequences](Hash-Table/0187-repeated-dna-sequences/README.md) | [Hash Table](Hash-Table/README.md) | Medium | Solved | 2 | 2026-09-07 | 2026-09-07 |
@@ -193,7 +194,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 224 | [Basic Calculator](Math/0224-basic-calculator/README.md) | [Math](Math/README.md) | Hard | Solved | 2 | 2026-08-28 | 2026-08-28 |
 | 225 | [Implement Stack using Queues](Stack/0225-implement-stack-using-queues/README.md) | [Stack](Stack/README.md) | Easy | Solved | 2 | 2026-08-15 | 2026-08-15 |
 | 227 | [Basic Calculator II](Math/0227-basic-calculator-ii/README.md) | [Math](Math/README.md) | Medium | Solved | 2 | 2026-08-28 | 2026-08-28 |
-| 229 | [Majority Element II](Array/0229-majority-element-ii/README.md) | [Array](Array/README.md) | Medium | Solved | 2 | 2026-03-31 | 2026-03-31 |
+| 229 | [Majority Element II](Array/0229-majority-element-ii/README.md) | [Array](Array/README.md) | Medium | Solved | 3 | 2026-03-31 | 2026-03-31 |
 | 231 | [Power of Two](Math/0231-power-of-two/README.md) | [Math](Math/README.md) | Easy | Solved | 1 | 2026-08-10 | 2026-08-10 |
 | 232 | [Implement Queue using Stacks](Stack/0232-implement-queue-using-stacks/README.md) | [Stack](Stack/README.md) | Easy | Solved | 1 | 2026-08-17 | 2026-08-17 |
 | 234 | [Palindrome Linked List](Linked-List/0234-palindrome-linked-list/README.md) | [Linked List](Linked-List/README.md) | Easy | Solved | 1 | 2026-07-08 | 2026-07-08 |

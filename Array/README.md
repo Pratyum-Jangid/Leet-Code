@@ -32,7 +32,7 @@
 | 48 | [Rotate Image](../Array/0048-rotate-image/README.md) | Medium | Solved | 1 | cpp | 2026-06-02 |
 | 49 | [Group Anagrams](../Array/0049-group-anagrams/README.md) | Medium | Solved | 1 | cpp | 2026-12-29 |
 | 51 | [N-Queens](../Array/0051-n-queens/README.md) | Hard | Solved | 2 | cpp | 2026-08-04 |
-| 53 | [Maximum Subarray](../Array/0053-maximum-subarray/README.md) | Medium | Solved | 1 | cpp | 2026-05-30 |
+| 53 | [Maximum Subarray](../Array/0053-maximum-subarray/README.md) | Medium | Solved | 2 | cpp | 2026-05-30 |
 | 54 | [Spiral Matrix](../Array/0054-spiral-matrix/README.md) | Medium | Solved | 1 | cpp | 2026-06-03 |
 | 55 | [Jump Game](../Array/0055-jump-game/README.md) | Medium | Solved | 1 | cpp | 2026-10-12 |
 | 56 | [Merge Intervals](../Array/0056-merge-intervals/README.md) | Medium | Solved | 3 | cpp | 2026-06-05 |
@@ -60,7 +60,7 @@
 | 162 | [Find Peak Element](../Array/0162-find-peak-element/README.md) | Medium | Solved | 1 | cpp | 2026-06-18 |
 | 164 | [Maximum Gap](../Array/0164-maximum-gap/README.md) | Medium | Solved | 1 | cpp | 2025-11-11 |
 | 167 | [Two Sum II - Input Array Is Sorted](../Array/0167-two-sum-ii-input-array-is-sorted/README.md) | Medium | Solved | 1 | cpp | 2026-09-06 |
-| 169 | [Majority Element](../Array/0169-majority-element/README.md) | Easy | Solved | 2 | cpp | 2026-03-31 |
+| 169 | [Majority Element](../Array/0169-majority-element/README.md) | Easy | Solved | 3 | cpp | 2026-03-31 |
 | 174 | [Dungeon Game](../Array/0174-dungeon-game/README.md) | Hard | Solved | 1 | cpp | 2026-02-03 |
 | 179 | [Largest Number](../Array/0179-largest-number/README.md) | Medium | Solved | 1 | cpp | 2026-12-23 |
 | 189 | [Rotate Array](../Array/0189-rotate-array/README.md) | Medium | Solved | 1 | cpp | 2026-05-23 |
@@ -70,7 +70,7 @@
 | 217 | [Contains Duplicate](../Array/0217-contains-duplicate/README.md) | Easy | Solved | 1 | cpp | 2026-09-08 |
 | 219 | [Contains Duplicate II](../Array/0219-contains-duplicate-ii/README.md) | Easy | Solved | 1 | cpp | 2026-09-08 |
 | 220 | [Contains Duplicate III](../Array/0220-contains-duplicate-iii/README.md) | Hard | Solved | 1 | cpp | 2026-09-08 |
-| 229 | [Majority Element II](../Array/0229-majority-element-ii/README.md) | Medium | Solved | 2 | cpp | 2026-03-31 |
+| 229 | [Majority Element II](../Array/0229-majority-element-ii/README.md) | Medium | Solved | 3 | cpp | 2026-03-31 |
 | 238 | [Product of Array Except Self](../Array/0238-product-of-array-except-self/README.md) | Medium | Solved | 1 | c | 2025-10-11 |
 | 239 | [Sliding Window Maximum](../Array/0239-sliding-window-maximum/README.md) | Hard | Solved | 1 | cpp | 2026-09-01 |
 | 240 | [Search a 2D Matrix II](../Array/0240-search-a-2d-matrix-ii/README.md) | Medium | Solved | 1 | cpp | 2026-07-01 |
