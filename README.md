@@ -4,7 +4,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Problems | Solved | Attempted | Easy solved | Medium solved | Hard solved | Last activity |
 | --- | --- | --- | --- | --- | --- | --- |
-| 463 | 463 | 0 | 185 | 235 | 43 | 2027-01-01 |
+| 463 | 463 | 0 | 185 | 235 | 43 | 2027-01-02 |
 
 ## Topics
 
@@ -32,6 +32,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Date | Problem | Result | Language |
 | --- | --- | --- | --- |
+| 2027-01-02 | [15. 3Sum](Array/0015-3sum/README.md) | Accepted | cpp |
 | 2027-01-01 | [1095. Find in Mountain Array](Array/1095-find-in-mountain-array/README.md) | Accepted | cpp |
 | 2027-01-01 | [658. Find K Closest Elements](Array/0658-find-k-closest-elements/README.md) | Accepted | cpp |
 | 2027-01-01 | [744. Find Smallest Letter Greater Than Target](Array/0744-find-smallest-letter-greater-than-target/README.md) | Accepted | cpp |
@@ -46,13 +47,12 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 2026-12-31 | [30. Substring with Concatenation of All Words](Hash-Table/0030-substring-with-concatenation-of-all-words/README.md) | Accepted | cpp |
 | 2026-12-31 | [1791. Find Center of Star Graph](Graph-Theory/1791-find-center-of-star-graph/README.md) | Accepted | cpp |
 | 2026-12-31 | [2053. Kth Distinct String in an Array](Array/2053-kth-distinct-string-in-an-array/README.md) | Accepted | cpp |
-| 2026-12-29 | [347. Top K Frequent Elements](Array/0347-top-k-frequent-elements/README.md) | Accepted | cpp |
 
 ## Progress by month
 
 | Month | Problems solved | Submissions |
 | --- | --- | --- |
-| 2027-01 | 4 | 8 |
+| 2027-01 | 4 | 9 |
 | 2026-12 | 34 | 40 |
 | 2026-11 | 1 | 5 |
 | 2026-10 | 63 | 70 |
@@ -90,7 +90,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 12 | [Integer to Roman](Hash-Table/0012-integer-to-roman/README.md) | [Hash Table](Hash-Table/README.md) | Medium | Solved | 1 | 2026-12-23 | 2026-12-23 |
 | 13 | [Roman to Integer](Hash-Table/0013-roman-to-integer/README.md) | [Hash Table](Hash-Table/README.md) | Easy | Solved | 2 | 2026-03-31 | 2026-03-31 |
 | 14 | [Longest Common Prefix](Array/0014-longest-common-prefix/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2026-07-02 | 2026-07-02 |
-| 15 | [3Sum](Array/0015-3sum/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-06-03 | 2026-06-03 |
+| 15 | [3Sum](Array/0015-3sum/README.md) | [Array](Array/README.md) | Medium | Solved | 2 | 2026-06-03 | 2026-06-03 |
 | 16 | [3Sum Closest](Array/0016-3sum-closest/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-09-07 | 2026-09-07 |
 | 17 | [Letter Combinations of a Phone Number](Hash-Table/0017-letter-combinations-of-a-phone-number/README.md) | [Hash Table](Hash-Table/README.md) | Medium | Solved | 2 | 2026-07-17 | 2026-07-17 |
 | 18 | [4Sum](Array/0018-4sum/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-06-03 | 2026-06-03 |

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_through": 2229580493,
+  "synced_through": 2230053376,
   "problems": {
     "two-sum": {
       "id": "1",
@@ -2992,13 +2992,14 @@
       "topic": "Array",
       "dir": "Array/0015-3sum",
       "first_attempt_at": 1780495080,
-      "last_attempt_at": 1780495080,
+      "last_attempt_at": 1798876144,
       "solved_at": 1780495080,
       "languages": {
-        "cpp": {"file":"solution.cpp","id":2021304745,"status":"Accepted","lang":"cpp","timestamp":1780495080,"runtime":"43 ms","memory":"29.2 MB"}
+        "cpp": {"file":"solution.cpp","id":2230053376,"status":"Accepted","lang":"cpp","timestamp":1798876144,"runtime":"44 ms","memory":"29 MB"}
       },
       "submissions": [
-        {"id":2021304745,"status":"Accepted","lang":"cpp","timestamp":1780495080,"runtime":"43 ms","memory":"29.2 MB"}
+        {"id":2021304745,"status":"Accepted","lang":"cpp","timestamp":1780495080,"runtime":"43 ms","memory":"29.2 MB"},
+        {"id":2230053376,"status":"Accepted","lang":"cpp","timestamp":1798876144,"runtime":"44 ms","memory":"29 MB"}
       ]
     },
     "4sum": {

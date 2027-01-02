@@ -12,7 +12,7 @@
 | 4 | [Median of Two Sorted Arrays](../Array/0004-median-of-two-sorted-arrays/README.md) | Hard | Solved | 3 | c | 2025-07-18 |
 | 11 | [Container With Most Water](../Array/0011-container-with-most-water/README.md) | Medium | Solved | 1 | cpp | 2026-03-10 |
 | 14 | [Longest Common Prefix](../Array/0014-longest-common-prefix/README.md) | Easy | Solved | 1 | cpp | 2026-07-02 |
-| 15 | [3Sum](../Array/0015-3sum/README.md) | Medium | Solved | 1 | cpp | 2026-06-03 |
+| 15 | [3Sum](../Array/0015-3sum/README.md) | Medium | Solved | 2 | cpp | 2026-06-03 |
 | 16 | [3Sum Closest](../Array/0016-3sum-closest/README.md) | Medium | Solved | 1 | cpp | 2026-09-07 |
 | 18 | [4Sum](../Array/0018-4sum/README.md) | Medium | Solved | 1 | cpp | 2026-06-03 |
 | 26 | [Remove Duplicates from Sorted Array](../Array/0026-remove-duplicates-from-sorted-array/README.md) | Easy | Solved | 2 | cpp | 2026-05-23 |
