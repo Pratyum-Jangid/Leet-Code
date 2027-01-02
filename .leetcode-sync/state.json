@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_through": 2229399942,
+  "synced_through": 2229580493,
   "problems": {
     "two-sum": {
       "id": "1",
@@ -8404,6 +8404,60 @@
       },
       "submissions": [
         {"id":2229399942,"status":"Accepted","lang":"cpp","timestamp":1798801001,"runtime":"1 ms","memory":"7.9 MB"}
+      ]
+    },
+    "find-smallest-letter-greater-than-target": {
+      "id": "744",
+      "title": "Find Smallest Letter Greater Than Target",
+      "slug": "find-smallest-letter-greater-than-target",
+      "difficulty": "Easy",
+      "tags": ["Array","Binary Search"],
+      "topic": "Array",
+      "dir": "Array/0744-find-smallest-letter-greater-than-target",
+      "first_attempt_at": 1798812543,
+      "last_attempt_at": 1798812543,
+      "solved_at": 1798812543,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2229516068,"status":"Accepted","lang":"cpp","timestamp":1798812543,"runtime":"0 ms","memory":"19.6 MB"}
+      },
+      "submissions": [
+        {"id":2229516068,"status":"Accepted","lang":"cpp","timestamp":1798812543,"runtime":"0 ms","memory":"19.6 MB"}
+      ]
+    },
+    "find-k-closest-elements": {
+      "id": "658",
+      "title": "Find K Closest Elements",
+      "slug": "find-k-closest-elements",
+      "difficulty": "Medium",
+      "tags": ["Array","Two Pointers","Binary Search","Sliding Window","Sorting","Heap (Priority Queue)"],
+      "topic": "Array",
+      "dir": "Array/0658-find-k-closest-elements",
+      "first_attempt_at": 1798813315,
+      "last_attempt_at": 1798813315,
+      "solved_at": 1798813315,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2229525695,"status":"Accepted","lang":"cpp","timestamp":1798813315,"runtime":"1 ms","memory":"36.4 MB"}
+      },
+      "submissions": [
+        {"id":2229525695,"status":"Accepted","lang":"cpp","timestamp":1798813315,"runtime":"1 ms","memory":"36.4 MB"}
+      ]
+    },
+    "find-in-mountain-array": {
+      "id": "1095",
+      "title": "Find in Mountain Array",
+      "slug": "find-in-mountain-array",
+      "difficulty": "Hard",
+      "tags": ["Array","Binary Search","Interactive","Ternary Search"],
+      "topic": "Array",
+      "dir": "Array/1095-find-in-mountain-array",
+      "first_attempt_at": 1798817743,
+      "last_attempt_at": 1798817743,
+      "solved_at": 1798817743,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2229580493,"status":"Accepted","lang":"cpp","timestamp":1798817743,"runtime":"3 ms","memory":"9.6 MB"}
+      },
+      "submissions": [
+        {"id":2229580493,"status":"Accepted","lang":"cpp","timestamp":1798817743,"runtime":"3 ms","memory":"9.6 MB"}
       ]
     }
   }

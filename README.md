@@ -4,13 +4,13 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Problems | Solved | Attempted | Easy solved | Medium solved | Hard solved | Last activity |
 | --- | --- | --- | --- | --- | --- | --- |
-| 460 | 460 | 0 | 184 | 234 | 42 | 2027-01-01 |
+| 463 | 463 | 0 | 185 | 235 | 43 | 2027-01-01 |
 
 ## Topics
 
 | Topic | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Array](Array/README.md) | 264 | 264 | 0 | 95 | 142 | 27 |
+| [Array](Array/README.md) | 267 | 267 | 0 | 96 | 143 | 28 |
 | [Math](Math/README.md) | 49 | 49 | 0 | 27 | 20 | 2 |
 | [String](String/README.md) | 40 | 40 | 0 | 14 | 23 | 3 |
 | [Hash Table](Hash-Table/README.md) | 35 | 35 | 0 | 13 | 18 | 4 |
@@ -32,6 +32,9 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Date | Problem | Result | Language |
 | --- | --- | --- | --- |
+| 2027-01-01 | [1095. Find in Mountain Array](Array/1095-find-in-mountain-array/README.md) | Accepted | cpp |
+| 2027-01-01 | [658. Find K Closest Elements](Array/0658-find-k-closest-elements/README.md) | Accepted | cpp |
+| 2027-01-01 | [744. Find Smallest Letter Greater Than Target](Array/0744-find-smallest-letter-greater-than-target/README.md) | Accepted | cpp |
 | 2027-01-01 | [278. First Bad Version](Binary-Search/0278-first-bad-version/README.md) | Accepted | cpp |
 | 2027-01-01 | [152. Maximum Product Subarray](Array/0152-maximum-product-subarray/README.md) | Accepted | cpp |
 | 2027-01-01 | [229. Majority Element II](Array/0229-majority-element-ii/README.md) | Accepted | cpp |
@@ -44,15 +47,12 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 2026-12-31 | [1791. Find Center of Star Graph](Graph-Theory/1791-find-center-of-star-graph/README.md) | Accepted | cpp |
 | 2026-12-31 | [2053. Kth Distinct String in an Array](Array/2053-kth-distinct-string-in-an-array/README.md) | Accepted | cpp |
 | 2026-12-29 | [347. Top K Frequent Elements](Array/0347-top-k-frequent-elements/README.md) | Accepted | cpp |
-| 2026-12-29 | [49. Group Anagrams](Array/0049-group-anagrams/README.md) | Accepted | cpp |
-| 2026-12-29 | [771. Jewels and Stones](Hash-Table/0771-jewels-and-stones/README.md) | Accepted | cpp |
-| 2026-12-29 | [290. Word Pattern](Hash-Table/0290-word-pattern/README.md) | Accepted | cpp |
 
 ## Progress by month
 
 | Month | Problems solved | Submissions |
 | --- | --- | --- |
-| 2027-01 | 1 | 5 |
+| 2027-01 | 4 | 8 |
 | 2026-12 | 34 | 40 |
 | 2026-11 | 1 | 5 |
 | 2026-10 | 63 | 70 |
@@ -259,6 +259,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 628 | [Maximum Product of Three Numbers](Array/0628-maximum-product-of-three-numbers/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2026-07-27 | 2026-07-27 |
 | 643 | [Maximum Average Subarray I](Array/0643-maximum-average-subarray-i/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2026-03-12 | 2026-03-12 |
 | 649 | [Dota2 Senate](String/0649-dota2-senate/README.md) | [String](String/README.md) | Medium | Solved | 2 | 2026-04-12 | 2026-04-12 |
+| 658 | [Find K Closest Elements](Array/0658-find-k-closest-elements/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2027-01-01 | 2027-01-01 |
 | 662 | [Maximum Width of Binary Tree](Tree/0662-maximum-width-of-binary-tree/README.md) | [Tree](Tree/README.md) | Medium | Solved | 1 | 2026-10-27 | 2026-10-27 |
 | 672 | [Bulb Switcher II](Math/0672-bulb-switcher-ii/README.md) | [Math](Math/README.md) | Medium | Solved | 1 | 2026-12-25 | 2026-12-25 |
 | 678 | [Valid Parenthesis String](String/0678-valid-parenthesis-string/README.md) | [String](String/README.md) | Medium | Solved | 1 | 2026-10-04 | 2026-10-04 |
@@ -271,6 +272,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 725 | [Split Linked List in Parts](Linked-List/0725-split-linked-list-in-parts/README.md) | [Linked List](Linked-List/README.md) | Medium | Solved | 1 | 2026-10-08 | 2026-10-08 |
 | 735 | [Asteroid Collision](Array/0735-asteroid-collision/README.md) | [Array](Array/README.md) | Medium | Solved | 2 | 2026-04-06 | 2026-04-06 |
 | 739 | [Daily Temperatures](Array/0739-daily-temperatures/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-08-26 | 2026-08-26 |
+| 744 | [Find Smallest Letter Greater Than Target](Array/0744-find-smallest-letter-greater-than-target/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2027-01-01 | 2027-01-01 |
 | 761 | [Special Binary String](String/0761-special-binary-string/README.md) | [String](String/README.md) | Hard | Solved | 1 | 2026-10-20 | 2026-10-20 |
 | 771 | [Jewels and Stones](Hash-Table/0771-jewels-and-stones/README.md) | [Hash Table](Hash-Table/README.md) | Easy | Solved | 1 | 2026-12-29 | 2026-12-29 |
 | 796 | [Rotate String](String/0796-rotate-string/README.md) | [String](String/README.md) | Easy | Solved | 1 | 2026-07-02 | 2026-07-02 |
@@ -313,6 +315,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 1047 | [Remove All Adjacent Duplicates In String](String/1047-remove-all-adjacent-duplicates-in-string/README.md) | [String](String/README.md) | Easy | Solved | 1 | 2026-08-18 | 2026-08-18 |
 | 1071 | [Greatest Common Divisor of Strings](Math/1071-greatest-common-divisor-of-strings/README.md) | [Math](Math/README.md) | Easy | Solved | 1 | 2025-08-21 | 2025-08-21 |
 | 1081 | [Smallest Subsequence of Distinct Characters](String/1081-smallest-subsequence-of-distinct-characters/README.md) | [String](String/README.md) | Medium | Solved | 2 | 2026-07-19 | 2026-07-19 |
+| 1095 | [Find in Mountain Array](Array/1095-find-in-mountain-array/README.md) | [Array](Array/README.md) | Hard | Solved | 1 | 2027-01-01 | 2027-01-01 |
 | 1110 | [Delete Nodes And Return Forest](Array/1110-delete-nodes-and-return-forest/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-02-04 | 2026-02-04 |
 | 1122 | [Relative Sort Array](Array/1122-relative-sort-array/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2026-12-23 | 2026-12-23 |
 | 1189 | [Maximum Number of Balloons](Hash-Table/1189-maximum-number-of-balloons/README.md) | [Hash Table](Hash-Table/README.md) | Easy | Solved | 1 | 2026-06-22 | 2026-06-22 |

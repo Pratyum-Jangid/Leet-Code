@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 264 | 264 | 0 | 95 | 142 | 27 |
+| 267 | 267 | 0 | 96 | 143 | 28 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -100,12 +100,14 @@
 | 622 | [Design Circular Queue](../Array/0622-design-circular-queue/README.md) | Medium | Solved | 1 | cpp | 2026-08-25 |
 | 628 | [Maximum Product of Three Numbers](../Array/0628-maximum-product-of-three-numbers/README.md) | Easy | Solved | 1 | cpp | 2026-07-27 |
 | 643 | [Maximum Average Subarray I](../Array/0643-maximum-average-subarray-i/README.md) | Easy | Solved | 1 | cpp | 2026-03-12 |
+| 658 | [Find K Closest Elements](../Array/0658-find-k-closest-elements/README.md) | Medium | Solved | 1 | cpp | 2027-01-01 |
 | 682 | [Baseball Game](../Array/0682-baseball-game/README.md) | Easy | Solved | 1 | cpp | 2026-08-17 |
 | 704 | [Binary Search](../Array/0704-binary-search/README.md) | Easy | Solved | 1 | cpp | 2026-06-09 |
 | 713 | [Subarray Product Less Than K](../Array/0713-subarray-product-less-than-k/README.md) | Medium | Solved | 1 | cpp | 2026-08-05 |
 | 724 | [Find Pivot Index](../Array/0724-find-pivot-index/README.md) | Easy | Solved | 1 | cpp | 2026-03-17 |
 | 735 | [Asteroid Collision](../Array/0735-asteroid-collision/README.md) | Medium | Solved | 2 | cpp | 2026-04-06 |
 | 739 | [Daily Temperatures](../Array/0739-daily-temperatures/README.md) | Medium | Solved | 1 | cpp | 2026-08-26 |
+| 744 | [Find Smallest Letter Greater Than Target](../Array/0744-find-smallest-letter-greater-than-target/README.md) | Easy | Solved | 1 | cpp | 2027-01-01 |
 | 806 | [Number of Lines To Write String](../Array/0806-number-of-lines-to-write-string/README.md) | Easy | Solved | 1 | cpp | 2026-01-24 |
 | 832 | [Flipping an Image](../Array/0832-flipping-an-image/README.md) | Easy | Solved | 1 | cpp | 2026-08-12 |
 | 835 | [Image Overlap](../Array/0835-image-overlap/README.md) | Medium | Solved | 1 | cpp | 2026-09-13 |
@@ -130,6 +132,7 @@
 | 1011 | [Capacity To Ship Packages Within D Days](../Array/1011-capacity-to-ship-packages-within-d-days/README.md) | Medium | Solved | 1 | cpp | 2026-06-27 |
 | 1018 | [Binary Prefix Divisible By 5](../Array/1018-binary-prefix-divisible-by-5/README.md) | Easy | Solved | 1 | cpp | 2026-08-10 |
 | 1019 | [Next Greater Node In Linked List](../Array/1019-next-greater-node-in-linked-list/README.md) | Medium | Solved | 1 | cpp | 2026-08-27 |
+| 1095 | [Find in Mountain Array](../Array/1095-find-in-mountain-array/README.md) | Hard | Solved | 1 | cpp | 2027-01-01 |
 | 1110 | [Delete Nodes And Return Forest](../Array/1110-delete-nodes-and-return-forest/README.md) | Medium | Solved | 1 | cpp | 2026-02-04 |
 | 1122 | [Relative Sort Array](../Array/1122-relative-sort-array/README.md) | Easy | Solved | 1 | cpp | 2026-12-23 |
 | 1200 | [Minimum Absolute Difference](../Array/1200-minimum-absolute-difference/README.md) | Easy | Solved | 1 | cpp | 2026-01-26 |

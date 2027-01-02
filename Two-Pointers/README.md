@@ -50,6 +50,7 @@ Filed under their main topic, but they use this one too.
 | 455 | [Assign Cookies](../Array/0455-assign-cookies/README.md) | Array | Easy | Solved |
 | 567 | [Permutation in String](../Hash-Table/0567-permutation-in-string/README.md) | Hash Table | Medium | Solved |
 | 611 | [Valid Triangle Number](../Array/0611-valid-triangle-number/README.md) | Array | Medium | Solved |
+| 658 | [Find K Closest Elements](../Array/0658-find-k-closest-elements/README.md) | Array | Medium | Solved |
 | 832 | [Flipping an Image](../Array/0832-flipping-an-image/README.md) | Array | Easy | Solved |
 | 845 | [Longest Mountain in Array](../Array/0845-longest-mountain-in-array/README.md) | Array | Medium | Solved |
 | 876 | [Middle of the Linked List](../Linked-List/0876-middle-of-the-linked-list/README.md) | Linked List | Easy | Solved |

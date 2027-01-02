@@ -37,13 +37,16 @@ Filed under their main topic, but they use this one too.
 | 493 | [Reverse Pairs](../Array/0493-reverse-pairs/README.md) | Array | Hard | Solved |
 | 540 | [Single Element in a Sorted Array](../Array/0540-single-element-in-a-sorted-array/README.md) | Array | Medium | Solved |
 | 611 | [Valid Triangle Number](../Array/0611-valid-triangle-number/README.md) | Array | Medium | Solved |
+| 658 | [Find K Closest Elements](../Array/0658-find-k-closest-elements/README.md) | Array | Medium | Solved |
 | 704 | [Binary Search](../Array/0704-binary-search/README.md) | Array | Easy | Solved |
 | 713 | [Subarray Product Less Than K](../Array/0713-subarray-product-less-than-k/README.md) | Array | Medium | Solved |
+| 744 | [Find Smallest Letter Greater Than Target](../Array/0744-find-smallest-letter-greater-than-target/README.md) | Array | Easy | Solved |
 | 862 | [Shortest Subarray with Sum at Least K](../Array/0862-shortest-subarray-with-sum-at-least-k/README.md) | Array | Hard | Solved |
 | 875 | [Koko Eating Bananas](../Array/0875-koko-eating-bananas/README.md) | Array | Medium | Solved |
 | 888 | [Fair Candy Swap](../Array/0888-fair-candy-swap/README.md) | Array | Easy | Solved |
 | 1004 | [Max Consecutive Ones III](../Array/1004-max-consecutive-ones-iii/README.md) | Array | Medium | Solved |
 | 1011 | [Capacity To Ship Packages Within D Days](../Array/1011-capacity-to-ship-packages-within-d-days/README.md) | Array | Medium | Solved |
+| 1095 | [Find in Mountain Array](../Array/1095-find-in-mountain-array/README.md) | Array | Hard | Solved |
 | 1283 | [Find the Smallest Divisor Given a Threshold](../Array/1283-find-the-smallest-divisor-given-a-threshold/README.md) | Array | Medium | Solved |
 | 1385 | [Find the Distance Value Between Two Arrays](../Array/1385-find-the-distance-value-between-two-arrays/README.md) | Array | Easy | Solved |
 | 1482 | [Minimum Number of Days to Make m Bouquets](../Array/1482-minimum-number-of-days-to-make-m-bouquets/README.md) | Array | Medium | Solved |
