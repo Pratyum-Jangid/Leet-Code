@@ -17,7 +17,7 @@
 | 18 | [4Sum](../Array/0018-4sum/README.md) | Medium | Solved | 1 | cpp | 2026-06-03 |
 | 26 | [Remove Duplicates from Sorted Array](../Array/0026-remove-duplicates-from-sorted-array/README.md) | Easy | Solved | 2 | cpp | 2026-05-23 |
 | 27 | [Remove Element](../Array/0027-remove-element/README.md) | Easy | Solved | 1 | cpp | 2026-09-06 |
-| 31 | [Next Permutation](../Array/0031-next-permutation/README.md) | Medium | Solved | 1 | cpp | 2026-05-31 |
+| 31 | [Next Permutation](../Array/0031-next-permutation/README.md) | Medium | Solved | 2 | cpp | 2026-05-31 |
 | 33 | [Search in Rotated Sorted Array](../Array/0033-search-in-rotated-sorted-array/README.md) | Medium | Solved | 2 | cpp | 2026-06-09 |
 | 34 | [Find First and Last Position of Element in Sorted Array](../Array/0034-find-first-and-last-position-of-element-in-sorted-array/README.md) | Medium | Solved | 1 | cpp | 2026-06-09 |
 | 35 | [Search Insert Position](../Array/0035-search-insert-position/README.md) | Easy | Solved | 2 | cpp | 2026-06-09 |

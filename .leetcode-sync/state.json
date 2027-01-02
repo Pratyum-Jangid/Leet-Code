@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_through": 2230053376,
+  "synced_through": 2230172399,
   "problems": {
     "two-sum": {
       "id": "1",
@@ -2884,13 +2884,14 @@
       "topic": "Array",
       "dir": "Array/0031-next-permutation",
       "first_attempt_at": 1780220076,
-      "last_attempt_at": 1780220076,
+      "last_attempt_at": 1798887398,
       "solved_at": 1780220076,
       "languages": {
-        "cpp": {"file":"solution.cpp","id":2018027867,"status":"Accepted","lang":"cpp","timestamp":1780220076,"runtime":"0 ms","memory":"15.8 MB"}
+        "cpp": {"file":"solution.cpp","id":2230172399,"status":"Accepted","lang":"cpp","timestamp":1798887398,"runtime":"0 ms","memory":"15.8 MB"}
       },
       "submissions": [
-        {"id":2018027867,"status":"Accepted","lang":"cpp","timestamp":1780220076,"runtime":"0 ms","memory":"15.8 MB"}
+        {"id":2018027867,"status":"Accepted","lang":"cpp","timestamp":1780220076,"runtime":"0 ms","memory":"15.8 MB"},
+        {"id":2230172399,"status":"Accepted","lang":"cpp","timestamp":1798887398,"runtime":"0 ms","memory":"15.8 MB"}
       ]
     },
     "set-matrix-zeroes": {

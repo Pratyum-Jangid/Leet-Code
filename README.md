@@ -32,6 +32,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Date | Problem | Result | Language |
 | --- | --- | --- | --- |
+| 2027-01-02 | [31. Next Permutation](Array/0031-next-permutation/README.md) | Accepted | cpp |
 | 2027-01-02 | [15. 3Sum](Array/0015-3sum/README.md) | Accepted | cpp |
 | 2027-01-01 | [1095. Find in Mountain Array](Array/1095-find-in-mountain-array/README.md) | Accepted | cpp |
 | 2027-01-01 | [658. Find K Closest Elements](Array/0658-find-k-closest-elements/README.md) | Accepted | cpp |
@@ -46,13 +47,12 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 2026-12-31 | [30. Substring with Concatenation of All Words](Hash-Table/0030-substring-with-concatenation-of-all-words/README.md) | Accepted | cpp |
 | 2026-12-31 | [30. Substring with Concatenation of All Words](Hash-Table/0030-substring-with-concatenation-of-all-words/README.md) | Accepted | cpp |
 | 2026-12-31 | [1791. Find Center of Star Graph](Graph-Theory/1791-find-center-of-star-graph/README.md) | Accepted | cpp |
-| 2026-12-31 | [2053. Kth Distinct String in an Array](Array/2053-kth-distinct-string-in-an-array/README.md) | Accepted | cpp |
 
 ## Progress by month
 
 | Month | Problems solved | Submissions |
 | --- | --- | --- |
-| 2027-01 | 4 | 9 |
+| 2027-01 | 4 | 10 |
 | 2026-12 | 34 | 40 |
 | 2026-11 | 1 | 5 |
 | 2026-10 | 63 | 70 |
@@ -105,7 +105,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 27 | [Remove Element](Array/0027-remove-element/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2026-09-06 | 2026-09-06 |
 | 29 | [Divide Two Integers](Math/0029-divide-two-integers/README.md) | [Math](Math/README.md) | Medium | Solved | 2 | 2026-08-10 | 2026-08-10 |
 | 30 | [Substring with Concatenation of All Words](Hash-Table/0030-substring-with-concatenation-of-all-words/README.md) | [Hash Table](Hash-Table/README.md) | Hard | Solved | 2 | 2026-12-31 | 2026-12-31 |
-| 31 | [Next Permutation](Array/0031-next-permutation/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-05-31 | 2026-05-31 |
+| 31 | [Next Permutation](Array/0031-next-permutation/README.md) | [Array](Array/README.md) | Medium | Solved | 2 | 2026-05-31 | 2026-05-31 |
 | 33 | [Search in Rotated Sorted Array](Array/0033-search-in-rotated-sorted-array/README.md) | [Array](Array/README.md) | Medium | Solved | 2 | 2026-06-09 | 2026-06-09 |
 | 34 | [Find First and Last Position of Element in Sorted Array](Array/0034-find-first-and-last-position-of-element-in-sorted-array/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-06-09 | 2026-06-09 |
 | 35 | [Search Insert Position](Array/0035-search-insert-position/README.md) | [Array](Array/README.md) | Easy | Solved | 2 | 2026-06-09 | 2026-06-09 |
